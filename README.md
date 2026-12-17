@@ -32,6 +32,7 @@ In `street-in-motion` one line, `expr /geo/street/time "$T"`, sets the street's 
   <tr>
     <td align="center" width="33%"><a href="scenes/square.vim3d"><img src="scenes/square.jpg" alt="A garden square" width="280" /></a><br /><sub>A garden square · <code>square</code></sub></td>
     <td align="center" width="33%"><a href="scenes/street-in-motion.vim3d"><img src="scenes/street-in-motion.jpg" alt="A street in motion" width="280" /></a><br /><sub>A street in motion · <code>street-in-motion</code></sub></td>
+    <td align="center" width="33%"><a href="scenes/town-from-outlines.vim3d"><img src="scenes/town-from-outlines.jpg" alt="A town from outlines" width="280" /></a><br /><sub>A town from outlines · <code>town-from-outlines</code></sub></td>
   </tr>
 </table>
 
@@ -61,9 +62,10 @@ Ten scenes to begin from. The last of them moves:
   <tr>
     <td align="center" width="33%"><a href="https://github.com/vim3d/vim3d/blob/master/starter/scenes/people.vim3d"><img src="starter/people.jpg" alt="people" width="280" /></a><br /><sub><code>people</code></sub></td>
     <td align="center" width="33%"><a href="https://github.com/vim3d/vim3d/blob/master/starter/scenes/street.vim3d"><img src="starter/street.jpg" alt="street" width="280" /></a><br /><sub><code>street</code></sub></td>
-    <td align="center" width="33%"><a href="https://github.com/vim3d/vim3d/blob/master/starter/scenes/walkers.vim3d"><img src="starter/walkers.jpg" alt="walkers" width="280" /></a><br /><sub><code>walkers</code></sub></td>
+    <td align="center" width="33%"><a href="https://github.com/vim3d/vim3d/blob/master/starter/scenes/town.vim3d"><img src="starter/town.jpg" alt="town" width="280" /></a><br /><sub><code>town</code></sub></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="https://github.com/vim3d/vim3d/blob/master/starter/scenes/walkers.vim3d"><img src="starter/walkers.jpg" alt="walkers" width="280" /></a><br /><sub><code>walkers</code></sub></td>
     <td align="center" width="33%"><a href="https://github.com/vim3d/vim3d/blob/master/starter/scenes/waterfront.vim3d"><img src="starter/waterfront.jpg" alt="waterfront" width="280" /></a><br /><sub><code>waterfront</code></sub></td>
   </tr>
 </table>
@@ -260,95 +262,96 @@ Every kind of every asset. Each package's page says what each setting does.
 
 ### Buildings
 
-[The page](https://github.com/vim3d/vim3d/blob/master/docs/buildings/README.md) · 53 pictures
+[The page](https://github.com/vim3d/vim3d/blob/master/docs/buildings/README.md) · 54 pictures
 
 <table>
   <tr>
+    <td align="center" width="33%"><a href="catalog/buildings/blocks.jpg"><img src="catalog/buildings/blocks.jpg" alt="blocks" width="280" /></a><br /><sub><code>blocks</code></sub></td>
     <td align="center" width="33%"><a href="catalog/buildings/detail.vim3d"><img src="catalog/buildings/detail.jpg" alt="detail" width="280" /></a><br /><sub><code>detail</code></sub></td>
     <td align="center" width="33%"><a href="catalog/buildings/kind-contemporary.vim3d"><img src="catalog/buildings/kind-contemporary.jpg" alt="kind-contemporary" width="280" /></a><br /><sub><code>kind-contemporary</code></sub></td>
-    <td align="center" width="33%"><a href="catalog/buildings/kind-edwardian.vim3d"><img src="catalog/buildings/kind-edwardian.jpg" alt="kind-edwardian" width="280" /></a><br /><sub><code>kind-edwardian</code></sub></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="catalog/buildings/kind-edwardian.vim3d"><img src="catalog/buildings/kind-edwardian.jpg" alt="kind-edwardian" width="280" /></a><br /><sub><code>kind-edwardian</code></sub></td>
     <td align="center" width="33%"><a href="catalog/buildings/kind-georgian.vim3d"><img src="catalog/buildings/kind-georgian.jpg" alt="kind-georgian" width="280" /></a><br /><sub><code>kind-georgian</code></sub></td>
     <td align="center" width="33%"><a href="catalog/buildings/kind-italianate.vim3d"><img src="catalog/buildings/kind-italianate.jpg" alt="kind-italianate" width="280" /></a><br /><sub><code>kind-italianate</code></sub></td>
-    <td align="center" width="33%"><a href="catalog/buildings/kind-modern.vim3d"><img src="catalog/buildings/kind-modern.jpg" alt="kind-modern" width="280" /></a><br /><sub><code>kind-modern</code></sub></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="catalog/buildings/kind-modern.vim3d"><img src="catalog/buildings/kind-modern.jpg" alt="kind-modern" width="280" /></a><br /><sub><code>kind-modern</code></sub></td>
     <td align="center" width="33%"><a href="catalog/buildings/kind-queenanne.vim3d"><img src="catalog/buildings/kind-queenanne.jpg" alt="kind-queenanne" width="280" /></a><br /><sub><code>kind-queenanne</code></sub></td>
     <td align="center" width="33%"><a href="catalog/buildings/kind-tower.vim3d"><img src="catalog/buildings/kind-tower.jpg" alt="kind-tower" width="280" /></a><br /><sub><code>kind-tower</code></sub></td>
-    <td align="center" width="33%"><a href="catalog/buildings/kind-victorian.vim3d"><img src="catalog/buildings/kind-victorian.jpg" alt="kind-victorian" width="280" /></a><br /><sub><code>kind-victorian</code></sub></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="catalog/buildings/kind-victorian.vim3d"><img src="catalog/buildings/kind-victorian.jpg" alt="kind-victorian" width="280" /></a><br /><sub><code>kind-victorian</code></sub></td>
     <td align="center" width="33%"><a href="catalog/buildings/kind-warehouse.vim3d"><img src="catalog/buildings/kind-warehouse.jpg" alt="kind-warehouse" width="280" /></a><br /><sub><code>kind-warehouse</code></sub></td>
     <td align="center" width="33%"><a href="catalog/buildings/lit.jpg"><img src="catalog/buildings/lit.jpg" alt="lit" width="280" /></a><br /><sub><code>lit</code></sub></td>
-    <td align="center" width="33%"><a href="catalog/buildings/paints-contemporary.vim3d"><img src="catalog/buildings/paints-contemporary.jpg" alt="paints-contemporary" width="280" /></a><br /><sub><code>paints-contemporary</code></sub></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="catalog/buildings/paints-contemporary.vim3d"><img src="catalog/buildings/paints-contemporary.jpg" alt="paints-contemporary" width="280" /></a><br /><sub><code>paints-contemporary</code></sub></td>
     <td align="center" width="33%"><a href="catalog/buildings/paints-contemporary.vim3d"><img src="catalog/buildings/paints-contemporary.svg" alt="paints-contemporary" width="280" /></a><br /><sub><code>paints-contemporary</code></sub></td>
     <td align="center" width="33%"><a href="catalog/buildings/paints-edwardian.vim3d"><img src="catalog/buildings/paints-edwardian.jpg" alt="paints-edwardian" width="280" /></a><br /><sub><code>paints-edwardian</code></sub></td>
-    <td align="center" width="33%"><a href="catalog/buildings/paints-edwardian.vim3d"><img src="catalog/buildings/paints-edwardian.svg" alt="paints-edwardian" width="280" /></a><br /><sub><code>paints-edwardian</code></sub></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="catalog/buildings/paints-edwardian.vim3d"><img src="catalog/buildings/paints-edwardian.svg" alt="paints-edwardian" width="280" /></a><br /><sub><code>paints-edwardian</code></sub></td>
     <td align="center" width="33%"><a href="catalog/buildings/paints-georgian.vim3d"><img src="catalog/buildings/paints-georgian.jpg" alt="paints-georgian" width="280" /></a><br /><sub><code>paints-georgian</code></sub></td>
     <td align="center" width="33%"><a href="catalog/buildings/paints-georgian.vim3d"><img src="catalog/buildings/paints-georgian.svg" alt="paints-georgian" width="280" /></a><br /><sub><code>paints-georgian</code></sub></td>
-    <td align="center" width="33%"><a href="catalog/buildings/paints-modern.vim3d"><img src="catalog/buildings/paints-modern.jpg" alt="paints-modern" width="280" /></a><br /><sub><code>paints-modern</code></sub></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="catalog/buildings/paints-modern.vim3d"><img src="catalog/buildings/paints-modern.jpg" alt="paints-modern" width="280" /></a><br /><sub><code>paints-modern</code></sub></td>
     <td align="center" width="33%"><a href="catalog/buildings/paints-modern.vim3d"><img src="catalog/buildings/paints-modern.svg" alt="paints-modern" width="280" /></a><br /><sub><code>paints-modern</code></sub></td>
     <td align="center" width="33%"><a href="catalog/buildings/paints-painted-1.vim3d"><img src="catalog/buildings/paints-painted-1.jpg" alt="paints-painted-1" width="280" /></a><br /><sub><code>paints-painted-1</code></sub></td>
-    <td align="center" width="33%"><a href="catalog/buildings/paints-painted-2.vim3d"><img src="catalog/buildings/paints-painted-2.jpg" alt="paints-painted-2" width="280" /></a><br /><sub><code>paints-painted-2</code></sub></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="catalog/buildings/paints-painted-2.vim3d"><img src="catalog/buildings/paints-painted-2.jpg" alt="paints-painted-2" width="280" /></a><br /><sub><code>paints-painted-2</code></sub></td>
     <td align="center" width="33%"><a href="catalog/buildings/paints-painted.svg"><img src="catalog/buildings/paints-painted.svg" alt="paints-painted" width="280" /></a><br /><sub><code>paints-painted</code></sub></td>
     <td align="center" width="33%"><a href="catalog/buildings/paints-tower.vim3d"><img src="catalog/buildings/paints-tower.jpg" alt="paints-tower" width="280" /></a><br /><sub><code>paints-tower</code></sub></td>
-    <td align="center" width="33%"><a href="catalog/buildings/paints-tower.vim3d"><img src="catalog/buildings/paints-tower.svg" alt="paints-tower" width="280" /></a><br /><sub><code>paints-tower</code></sub></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="catalog/buildings/paints-tower.vim3d"><img src="catalog/buildings/paints-tower.svg" alt="paints-tower" width="280" /></a><br /><sub><code>paints-tower</code></sub></td>
     <td align="center" width="33%"><a href="catalog/buildings/paints-warehouse.vim3d"><img src="catalog/buildings/paints-warehouse.jpg" alt="paints-warehouse" width="280" /></a><br /><sub><code>paints-warehouse</code></sub></td>
     <td align="center" width="33%"><a href="catalog/buildings/paints-warehouse.vim3d"><img src="catalog/buildings/paints-warehouse.svg" alt="paints-warehouse" width="280" /></a><br /><sub><code>paints-warehouse</code></sub></td>
-    <td align="center" width="33%"><a href="catalog/buildings/part-balustrade.vim3d"><img src="catalog/buildings/part-balustrade.jpg" alt="part-balustrade" width="280" /></a><br /><sub><code>part-balustrade</code></sub></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="catalog/buildings/part-balustrade.vim3d"><img src="catalog/buildings/part-balustrade.jpg" alt="part-balustrade" width="280" /></a><br /><sub><code>part-balustrade</code></sub></td>
     <td align="center" width="33%"><a href="catalog/buildings/part-bracket.vim3d"><img src="catalog/buildings/part-bracket.jpg" alt="part-bracket" width="280" /></a><br /><sub><code>part-bracket</code></sub></td>
     <td align="center" width="33%"><a href="catalog/buildings/part-chimney.vim3d"><img src="catalog/buildings/part-chimney.jpg" alt="part-chimney" width="280" /></a><br /><sub><code>part-chimney</code></sub></td>
-    <td align="center" width="33%"><a href="catalog/buildings/part-column.vim3d"><img src="catalog/buildings/part-column.jpg" alt="part-column" width="280" /></a><br /><sub><code>part-column</code></sub></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="catalog/buildings/part-column.vim3d"><img src="catalog/buildings/part-column.jpg" alt="part-column" width="280" /></a><br /><sub><code>part-column</code></sub></td>
     <td align="center" width="33%"><a href="catalog/buildings/part-cornice.vim3d"><img src="catalog/buildings/part-cornice.jpg" alt="part-cornice" width="280" /></a><br /><sub><code>part-cornice</code></sub></td>
     <td align="center" width="33%"><a href="catalog/buildings/part-deck-1.vim3d"><img src="catalog/buildings/part-deck-1.jpg" alt="part-deck-1" width="280" /></a><br /><sub><code>part-deck-1</code></sub></td>
-    <td align="center" width="33%"><a href="catalog/buildings/part-deck-2.vim3d"><img src="catalog/buildings/part-deck-2.jpg" alt="part-deck-2" width="280" /></a><br /><sub><code>part-deck-2</code></sub></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="catalog/buildings/part-deck-2.vim3d"><img src="catalog/buildings/part-deck-2.jpg" alt="part-deck-2" width="280" /></a><br /><sub><code>part-deck-2</code></sub></td>
     <td align="center" width="33%"><a href="catalog/buildings/part-door.vim3d"><img src="catalog/buildings/part-door.jpg" alt="part-door" width="280" /></a><br /><sub><code>part-door</code></sub></td>
     <td align="center" width="33%"><a href="catalog/buildings/part-fence-1.vim3d"><img src="catalog/buildings/part-fence-1.jpg" alt="part-fence-1" width="280" /></a><br /><sub><code>part-fence-1</code></sub></td>
-    <td align="center" width="33%"><a href="catalog/buildings/part-fence-2.vim3d"><img src="catalog/buildings/part-fence-2.jpg" alt="part-fence-2" width="280" /></a><br /><sub><code>part-fence-2</code></sub></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="catalog/buildings/part-fence-2.vim3d"><img src="catalog/buildings/part-fence-2.jpg" alt="part-fence-2" width="280" /></a><br /><sub><code>part-fence-2</code></sub></td>
     <td align="center" width="33%"><a href="catalog/buildings/part-frieze.vim3d"><img src="catalog/buildings/part-frieze.jpg" alt="part-frieze" width="280" /></a><br /><sub><code>part-frieze</code></sub></td>
     <td align="center" width="33%"><a href="catalog/buildings/part-panel.vim3d"><img src="catalog/buildings/part-panel.jpg" alt="part-panel" width="280" /></a><br /><sub><code>part-panel</code></sub></td>
-    <td align="center" width="33%"><a href="catalog/buildings/part-pediment.vim3d"><img src="catalog/buildings/part-pediment.jpg" alt="part-pediment" width="280" /></a><br /><sub><code>part-pediment</code></sub></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="catalog/buildings/part-pediment.vim3d"><img src="catalog/buildings/part-pediment.jpg" alt="part-pediment" width="280" /></a><br /><sub><code>part-pediment</code></sub></td>
     <td align="center" width="33%"><a href="catalog/buildings/part-portico.vim3d"><img src="catalog/buildings/part-portico.jpg" alt="part-portico" width="280" /></a><br /><sub><code>part-portico</code></sub></td>
     <td align="center" width="33%"><a href="catalog/buildings/part-roof.vim3d"><img src="catalog/buildings/part-roof.jpg" alt="part-roof" width="280" /></a><br /><sub><code>part-roof</code></sub></td>
-    <td align="center" width="33%"><a href="catalog/buildings/part-shingles.vim3d"><img src="catalog/buildings/part-shingles.jpg" alt="part-shingles" width="280" /></a><br /><sub><code>part-shingles</code></sub></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="catalog/buildings/part-shingles.vim3d"><img src="catalog/buildings/part-shingles.jpg" alt="part-shingles" width="280" /></a><br /><sub><code>part-shingles</code></sub></td>
     <td align="center" width="33%"><a href="catalog/buildings/part-siding.vim3d"><img src="catalog/buildings/part-siding.jpg" alt="part-siding" width="280" /></a><br /><sub><code>part-siding</code></sub></td>
     <td align="center" width="33%"><a href="catalog/buildings/part-stairs.vim3d"><img src="catalog/buildings/part-stairs.jpg" alt="part-stairs" width="280" /></a><br /><sub><code>part-stairs</code></sub></td>
-    <td align="center" width="33%"><a href="catalog/buildings/part-storefront.vim3d"><img src="catalog/buildings/part-storefront.jpg" alt="part-storefront" width="280" /></a><br /><sub><code>part-storefront</code></sub></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="catalog/buildings/part-storefront.vim3d"><img src="catalog/buildings/part-storefront.jpg" alt="part-storefront" width="280" /></a><br /><sub><code>part-storefront</code></sub></td>
     <td align="center" width="33%"><a href="catalog/buildings/part-turret.vim3d"><img src="catalog/buildings/part-turret.jpg" alt="part-turret" width="280" /></a><br /><sub><code>part-turret</code></sub></td>
     <td align="center" width="33%"><a href="catalog/buildings/part-window.vim3d"><img src="catalog/buildings/part-window.jpg" alt="part-window" width="280" /></a><br /><sub><code>part-window</code></sub></td>
-    <td align="center" width="33%"><a href="catalog/buildings/row-edwardian.vim3d"><img src="catalog/buildings/row-edwardian.jpg" alt="row-edwardian" width="280" /></a><br /><sub><code>row-edwardian</code></sub></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="catalog/buildings/row-edwardian.vim3d"><img src="catalog/buildings/row-edwardian.jpg" alt="row-edwardian" width="280" /></a><br /><sub><code>row-edwardian</code></sub></td>
     <td align="center" width="33%"><a href="catalog/buildings/row-georgian.vim3d"><img src="catalog/buildings/row-georgian.jpg" alt="row-georgian" width="280" /></a><br /><sub><code>row-georgian</code></sub></td>
     <td align="center" width="33%"><a href="catalog/buildings/row-modern.vim3d"><img src="catalog/buildings/row-modern.jpg" alt="row-modern" width="280" /></a><br /><sub><code>row-modern</code></sub></td>
-    <td align="center" width="33%"><a href="catalog/buildings/row-shops.vim3d"><img src="catalog/buildings/row-shops.jpg" alt="row-shops" width="280" /></a><br /><sub><code>row-shops</code></sub></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="catalog/buildings/row-shops.vim3d"><img src="catalog/buildings/row-shops.jpg" alt="row-shops" width="280" /></a><br /><sub><code>row-shops</code></sub></td>
     <td align="center" width="33%"><a href="catalog/buildings/row-warehouse.vim3d"><img src="catalog/buildings/row-warehouse.jpg" alt="row-warehouse" width="280" /></a><br /><sub><code>row-warehouse</code></sub></td>
     <td align="center" width="33%"><a href="catalog/buildings/row.vim3d"><img src="catalog/buildings/row.jpg" alt="row" width="280" /></a><br /><sub><code>row</code></sub></td>
   </tr>
