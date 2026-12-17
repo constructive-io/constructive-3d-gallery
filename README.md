@@ -390,6 +390,7 @@ Every kind of every asset. Each package's page says what each setting does.
   (`node packages/<package>/scripts/catalog.mjs --render`, with `VIM3D_GALLERY` set to a checkout of this one).
   It writes each picture and its scene. Do not edit them here.
 - `starter/` holds the pictures of the starter's scenes.
+- `readme/` holds the pictures and logos of Vim3D's own front page.
 - `scenes/` is for larger examples: a scene, and its picture beside it under the same name.
 - `node index.mjs` writes this page again.
 
