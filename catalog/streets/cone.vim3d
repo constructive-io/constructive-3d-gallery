@@ -1,0 +1,56 @@
+vim3d 2
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T15:30:00-07:00
+include skies/fair.vim3d
+view transform agx
+display none
+
+# geo:cone: cone, tall, drum, post, from left to right.
+
+s Cam0
+position 0.4 1.1 4.6
+camera lookat 0 0.45 0
+fovy 28
+zfar 4000
+
+node /geo/ground geo:pattern
+set kind asphalt
+set width 600
+set depth 600
+add geo
+name ground
+position 0 -0.03 0
+connect /geo/ground/geometry /obj/ground/geometry
+
+node /geo/cone-cone geo:cone
+set kind cone
+add geo
+name cone-cone
+position -1.95 0 0
+rotate 20 0 1 0
+connect /geo/cone-cone/geometry /obj/cone-cone/geometry
+
+node /geo/cone-tall geo:cone
+set kind tall
+add geo
+name cone-tall
+position -0.65 0 0
+rotate 20 0 1 0
+connect /geo/cone-tall/geometry /obj/cone-tall/geometry
+
+node /geo/cone-drum geo:cone
+set kind drum
+add geo
+name cone-drum
+position 0.65 0 0
+rotate 20 0 1 0
+connect /geo/cone-drum/geometry /obj/cone-drum/geometry
+
+node /geo/cone-post geo:cone
+set kind post
+add geo
+name cone-post
+position 1.95 0 0
+rotate 20 0 1 0
+connect /geo/cone-post/geometry /obj/cone-post/geometry

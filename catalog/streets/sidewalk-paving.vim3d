@@ -1,0 +1,69 @@
+vim3d 2
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T15:30:00-07:00
+include skies/fair.vim3d
+view transform agx
+display none
+
+# geo:sidewalk, by paving: slabs, scored, plain, tinted, brick, from left to right.
+
+s Cam0
+position 0 6.6 -7
+camera lookat 0 0 1.2
+fovy 36
+zfar 4000
+
+node /geo/ground geo:pattern
+set kind asphalt
+set width 600
+set depth 600
+add geo
+name ground
+position 0 -0.03 0
+connect /geo/ground/geometry /obj/ground/geometry
+
+node /geo/sidewalk-slabs geo:sidewalk
+set paving slabs
+set length 3
+set width 2.4
+add geo
+name sidewalk-slabs
+position 7 0 0
+connect /geo/sidewalk-slabs/geometry /obj/sidewalk-slabs/geometry
+
+node /geo/sidewalk-scored geo:sidewalk
+set paving scored
+set length 3
+set width 2.4
+add geo
+name sidewalk-scored
+position 3.5 0 0
+connect /geo/sidewalk-scored/geometry /obj/sidewalk-scored/geometry
+
+node /geo/sidewalk-plain geo:sidewalk
+set paving plain
+set length 3
+set width 2.4
+add geo
+name sidewalk-plain
+position 0 0 0
+connect /geo/sidewalk-plain/geometry /obj/sidewalk-plain/geometry
+
+node /geo/sidewalk-tinted geo:sidewalk
+set paving tinted
+set length 3
+set width 2.4
+add geo
+name sidewalk-tinted
+position -3.5 0 0
+connect /geo/sidewalk-tinted/geometry /obj/sidewalk-tinted/geometry
+
+node /geo/sidewalk-brick geo:sidewalk
+set paving brick
+set length 3
+set width 2.4
+add geo
+name sidewalk-brick
+position -7 0 0
+connect /geo/sidewalk-brick/geometry /obj/sidewalk-brick/geometry

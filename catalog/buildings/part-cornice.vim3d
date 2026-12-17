@@ -1,0 +1,103 @@
+vim3d 2
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T10:30:00-07:00
+world sky on
+world sky lighting on
+world sky intensity 0.7
+world sun on
+view transform agx
+display none
+
+# part-cornice, from left to right: as it comes; brackets in pairs, garlands between; plain blocks, discs between; no brackets.
+
+s Cam0
+position 4.778 2.56 10.194
+camera lookat 8.544 0.345 -0.881
+fovy 30
+
+node /geo/ground geo:box
+set width 146
+set height 0.1
+set depth 146
+add geo
+name ground
+position 12.12 -0.05 0
+diffuse 0.62 0.6 0.55 1
+connect /geo/ground/geometry /obj/ground/geometry
+
+node /geo/a0 geo:grammar
+set rules ["Mass = comp { front: Front | side: Wall | top: Wall }","Front = split(x) { 0.88: Wall | 4: Bay | 0.88: Wall }","Bay = split(y) { 0.5: Wall | 1: Part | 0.3: Wall }"]
+set width 5.76
+set height 1.8
+set depth 0.3
+set colors {"Wall":"#c2ae8e"}
+set parts {"Part":{"type":"geo:cornice","color":"#f3ecd2","accentColor":"#2f6b73"}}
+add geo
+name a0
+position 2.88 0 0
+roughness 0.85
+connect /geo/a0/geometry /obj/a0/geometry
+add geo
+name g0
+position 2.88 0 0
+roughness 0.08
+metalness 0.35
+connect /geo/a0/glass /obj/g0/geometry
+
+node /geo/a1 geo:grammar
+set rules ["Mass = comp { front: Front | side: Wall | top: Wall }","Front = split(x) { 0.88: Wall | 4: Bay | 0.88: Wall }","Bay = split(y) { 0.5: Wall | 1: Part | 0.3: Wall }"]
+set width 5.76
+set height 1.8
+set depth 0.3
+set colors {"Wall":"#c2ae8e"}
+set parts {"Part":{"type":"geo:cornice","pairs":1,"frieze":"swags","color":"#f3ecd2","accentColor":"#b5483c"}}
+add geo
+name a1
+position 9.04 0 0
+roughness 0.85
+connect /geo/a1/geometry /obj/a1/geometry
+add geo
+name g1
+position 9.04 0 0
+roughness 0.08
+metalness 0.35
+connect /geo/a1/glass /obj/g1/geometry
+
+node /geo/a2 geo:grammar
+set rules ["Mass = comp { front: Front | side: Wall | top: Wall }","Front = split(x) { 0.88: Wall | 4: Bay | 0.88: Wall }","Bay = split(y) { 0.5: Wall | 1: Part | 0.3: Wall }"]
+set width 5.76
+set height 1.8
+set depth 0.3
+set colors {"Wall":"#c2ae8e"}
+set parts {"Part":{"type":"geo:cornice","scroll":0,"frieze":"discs","color":"#f3ecd2","accentColor":"#2f6b73"}}
+add geo
+name a2
+position 15.2 0 0
+roughness 0.85
+connect /geo/a2/geometry /obj/a2/geometry
+add geo
+name g2
+position 15.2 0 0
+roughness 0.08
+metalness 0.35
+connect /geo/a2/glass /obj/g2/geometry
+
+node /geo/a3 geo:grammar
+set rules ["Mass = comp { front: Front | side: Wall | top: Wall }","Front = split(x) { 0.88: Wall | 4: Bay | 0.88: Wall }","Bay = split(y) { 0.5: Wall | 1: Part | 0.3: Wall }"]
+set width 5.76
+set height 1.8
+set depth 0.3
+set colors {"Wall":"#c2ae8e"}
+set parts {"Part":{"type":"geo:cornice","brackets":0,"frieze":"plain","color":"#f3ecd2"}}
+add geo
+name a3
+position 21.36 0 0
+roughness 0.85
+connect /geo/a3/geometry /obj/a3/geometry
+add geo
+name g3
+position 21.36 0 0
+roughness 0.08
+metalness 0.35
+connect /geo/a3/glass /obj/g3/geometry

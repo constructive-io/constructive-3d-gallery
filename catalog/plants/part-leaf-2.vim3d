@@ -1,0 +1,98 @@
+vim3d 2
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T10:30:00-07:00
+world sky on
+world sky lighting on
+world sky intensity 0.7
+world sun on
+view transform agx
+display none
+
+# part-leaf-2, from left to right: needle; spoon; lobed, with veins from one point; toothed, with veins off the midrib; with holes between the veins.
+
+s Cam0
+position 3.018 3.02 1.344
+camera lookat 3.018 0.067 0.016
+fovy 30
+
+node /geo/ground geo:box
+set width 37
+set height 0.1
+set depth 37
+add geo
+name ground
+position 3.018 -0.05 0
+diffuse 0.62 0.6 0.55 1
+connect /geo/ground/geometry /obj/ground/geometry
+
+node /geo/a0 geo:leaf
+set shape "needle"
+set width 0.14
+set arch 8
+set color "#3f7a34"
+set tipColor "#6f9a3c"
+add geo
+name a0
+position 0 0.047 0
+roughness 0.85
+connect /geo/a0/geometry /obj/a0/geometry
+
+node /geo/a1 geo:leaf
+set shape "spoon"
+set width 0.5
+set arch 8
+set color "#3f7a34"
+set tipColor "#6f9a3c"
+add geo
+name a1
+position 1.252 0.047 0
+roughness 0.85
+connect /geo/a1/geometry /obj/a1/geometry
+
+node /geo/a2 geo:leaf
+set shape "round"
+set width 0.9
+set lobes 5
+set lobeDepth 0.5
+set veins 5
+set venation "palmate"
+set arch 8
+set detail "image"
+set color "#3f7a34"
+set tipColor "#6f9a3c"
+add geo
+name a2
+position 2.503 0.047 0
+roughness 0.85
+connect /geo/a2/geometry /obj/a2/geometry
+
+node /geo/a3 geo:leaf
+set shape "ovate"
+set width 0.5
+set teeth 14
+set veins 7
+set arch 8
+set detail "image"
+set color "#3f7a34"
+set tipColor "#6f9a3c"
+add geo
+name a3
+position 3.768 0.047 0
+roughness 0.85
+connect /geo/a3/geometry /obj/a3/geometry
+
+node /geo/a4 geo:leaf
+set shape "heart"
+set width 0.8
+set holes 0.7
+set veins 6
+set arch 8
+set detail "image"
+set color "#2f6b3a"
+set tipColor "#3f7a34"
+add geo
+name a4
+position 5.026 0.047 0
+roughness 0.85
+connect /geo/a4/geometry /obj/a4/geometry

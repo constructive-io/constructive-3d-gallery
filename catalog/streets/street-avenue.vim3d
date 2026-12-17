@@ -1,0 +1,48 @@
+vim3d 2
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T15:30:00-07:00
+include skies/fair.vim3d
+view transform agx
+display none
+
+# avenue.
+
+s Cam0
+position -45 7 16.5
+camera lookat 6 1 -2
+fovy 46
+zfar 4000
+
+node /geo/ground geo:pattern
+set kind concrete
+set width 600
+set depth 600
+add geo
+name ground
+position 0 -0.03 0
+connect /geo/ground/geometry /obj/ground/geometry
+
+node /geo/street geo:street
+set kind avenue
+set length 90
+add geo
+name street
+connect /geo/street/geometry /obj/street/geometry
+add geo
+name lanterns
+emission 1.6 1.5 1.2 1
+connect /geo/street/lanterns /obj/lanterns/geometry
+
+node /geo/tree geo:plant
+set kind palm
+set height 8
+set seed 4
+node /geo/trees geo:copy
+set orient none
+set instances on
+connect /geo/street/trees /geo/trees/points
+connect /geo/tree/geometry /geo/trees/geometry
+add geo
+name trees
+connect /geo/trees/geometry /obj/trees/geometry

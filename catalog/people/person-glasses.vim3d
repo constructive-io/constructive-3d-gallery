@@ -1,0 +1,44 @@
+vim3d 2
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T15:30:00-07:00
+include skies/fair.vim3d
+view transform agx
+display none
+
+# geo:person, a jogger by glasses: none, sunglasses, from left to right.
+
+s Cam0
+position 0 1.72 3.3
+camera lookat 0 1.56 0
+fovy 20
+zfar 4000
+
+node /geo/ground geo:pattern
+set kind concrete
+set width 600
+set depth 600
+add geo
+name ground
+position 0 -0.03 0
+connect /geo/ground/geometry /obj/ground/geometry
+
+node /geo/person-none geo:person
+set kind jogger
+set pose idle
+set glasses none
+add geo
+name person-none
+position -0.27 0 0
+rotate 24 0 1 0
+connect /geo/person-none/geometry /obj/person-none/geometry
+
+node /geo/person-sunglasses geo:person
+set kind jogger
+set pose idle
+set glasses sunglasses
+add geo
+name person-sunglasses
+position 0.27 0 0
+rotate 24 0 1 0
+connect /geo/person-sunglasses/geometry /obj/person-sunglasses/geometry

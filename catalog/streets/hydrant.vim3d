@@ -1,0 +1,32 @@
+vim3d 2
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T15:30:00-07:00
+include skies/fair.vim3d
+view transform agx
+display none
+
+# geo:hydrant: pillar, from left to right.
+
+s Cam0
+position 0.5 0.9 2.6
+camera lookat 0 0.36 0
+fovy 30
+zfar 4000
+
+node /geo/ground geo:pattern
+set kind concrete
+set width 600
+set depth 600
+add geo
+name ground
+position 0 -0.03 0
+connect /geo/ground/geometry /obj/ground/geometry
+
+node /geo/hydrant-pillar geo:hydrant
+set kind pillar
+add geo
+name hydrant-pillar
+position 0 0 0
+rotate 25 0 1 0
+connect /geo/hydrant-pillar/geometry /obj/hydrant-pillar/geometry

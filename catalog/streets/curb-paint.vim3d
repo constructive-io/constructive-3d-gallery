@@ -1,0 +1,72 @@
+vim3d 2
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T15:30:00-07:00
+include skies/fair.vim3d
+view transform agx
+display none
+
+# geo:curb, by paint: none, red, yellow, white, green, blue, from left to right.
+
+s Cam0
+position 0 3.4 -8.5
+camera lookat 0 0 -0.4
+fovy 32
+zfar 4000
+
+node /geo/ground geo:pattern
+set kind asphalt
+set width 600
+set depth 600
+add geo
+name ground
+position 0 -0.03 0
+connect /geo/ground/geometry /obj/ground/geometry
+
+node /geo/curb-none geo:curb
+set paint none
+set length 2
+add geo
+name curb-none
+position 6 0 0
+connect /geo/curb-none/geometry /obj/curb-none/geometry
+
+node /geo/curb-red geo:curb
+set paint red
+set length 2
+add geo
+name curb-red
+position 3.6 0 0
+connect /geo/curb-red/geometry /obj/curb-red/geometry
+
+node /geo/curb-yellow geo:curb
+set paint yellow
+set length 2
+add geo
+name curb-yellow
+position 1.2 0 0
+connect /geo/curb-yellow/geometry /obj/curb-yellow/geometry
+
+node /geo/curb-white geo:curb
+set paint white
+set length 2
+add geo
+name curb-white
+position -1.2 0 0
+connect /geo/curb-white/geometry /obj/curb-white/geometry
+
+node /geo/curb-green geo:curb
+set paint green
+set length 2
+add geo
+name curb-green
+position -3.6 0 0
+connect /geo/curb-green/geometry /obj/curb-green/geometry
+
+node /geo/curb-blue geo:curb
+set paint blue
+set length 2
+add geo
+name curb-blue
+position -6 0 0
+connect /geo/curb-blue/geometry /obj/curb-blue/geometry

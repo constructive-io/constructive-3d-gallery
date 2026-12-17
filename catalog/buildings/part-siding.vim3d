@@ -1,0 +1,56 @@
+vim3d 2
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T10:30:00-07:00
+world sky on
+world sky lighting on
+world sky intensity 0.7
+world sun on
+view transform agx
+display none
+
+# part-siding, from left to right: boards; narrow boards; brick, as an image.
+
+s Cam0
+position 2.362 2.658 6.862
+camera lookat 4.853 1.192 -0.465
+fovy 30
+
+node /geo/ground geo:box
+set width 77
+set height 0.1
+set depth 77
+add geo
+name ground
+position 6.4 -0.05 0
+diffuse 0.62 0.6 0.55 1
+connect /geo/ground/geometry /obj/ground/geometry
+
+node /geo/a0 geo:siding
+set color "#9aa88a"
+add geo
+name a0
+position 0 0 0
+roughness 0.85
+connect /geo/a0/geometry /obj/a0/geometry
+
+node /geo/a1 geo:siding
+set board 0.1
+set color "#b8a5c2"
+add geo
+name a1
+position 4.4 0 0
+roughness 0.85
+connect /geo/a1/geometry /obj/a1/geometry
+
+node /geo/a2 geo:siding
+set board 0.085
+set bond 0.22
+set surface "image"
+set color "#8a4f3d"
+set lineColor "#a57f6e"
+add geo
+name a2
+position 8.8 0 0
+roughness 0.85
+connect /geo/a2/geometry /obj/a2/geometry

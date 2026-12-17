@@ -1,0 +1,132 @@
+vim3d 2
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T15:30:00-07:00
+include skies/fair.vim3d
+view transform agx
+display none
+
+# geo:car, a sedan by livery: none, stripes, pinstripe, two-tone, checker, band, from left to right.
+
+s Cam0
+position 0 3 19
+camera lookat 0 0.7 0
+fovy 21
+zfar 4000
+
+node /geo/ground geo:pattern
+set kind concrete
+set width 600
+set depth 600
+add geo
+name ground
+position 0 -0.03 0
+connect /geo/ground/geometry /obj/ground/geometry
+
+node /geo/car-none geo:car
+set livery none
+set color "#a8352b"
+set bandColor "#efe9da"
+set glass clear
+add geo
+name car-none
+position -12.5 0 0
+rotate -38 0 1 0
+connect /geo/car-none/geometry /obj/car-none/geometry
+add geo
+name car-none-glass
+position -12.5 0 0
+rotate -38 0 1 0
+diffuse 1 1 1 0.25
+roughness 0.2
+connect /geo/car-none/glass /obj/car-none-glass/geometry
+
+node /geo/car-stripes geo:car
+set livery stripes
+set color "#a8352b"
+set bandColor "#efe9da"
+set glass clear
+add geo
+name car-stripes
+position -7.5 0 0
+rotate -38 0 1 0
+connect /geo/car-stripes/geometry /obj/car-stripes/geometry
+add geo
+name car-stripes-glass
+position -7.5 0 0
+rotate -38 0 1 0
+diffuse 1 1 1 0.25
+roughness 0.2
+connect /geo/car-stripes/glass /obj/car-stripes-glass/geometry
+
+node /geo/car-pinstripe geo:car
+set livery pinstripe
+set color "#a8352b"
+set bandColor "#efe9da"
+set glass clear
+add geo
+name car-pinstripe
+position -2.5 0 0
+rotate -38 0 1 0
+connect /geo/car-pinstripe/geometry /obj/car-pinstripe/geometry
+add geo
+name car-pinstripe-glass
+position -2.5 0 0
+rotate -38 0 1 0
+diffuse 1 1 1 0.25
+roughness 0.2
+connect /geo/car-pinstripe/glass /obj/car-pinstripe-glass/geometry
+
+node /geo/car-two-tone geo:car
+set livery two-tone
+set color "#a8352b"
+set bandColor "#efe9da"
+set glass clear
+add geo
+name car-two-tone
+position 2.5 0 0
+rotate -38 0 1 0
+connect /geo/car-two-tone/geometry /obj/car-two-tone/geometry
+add geo
+name car-two-tone-glass
+position 2.5 0 0
+rotate -38 0 1 0
+diffuse 1 1 1 0.25
+roughness 0.2
+connect /geo/car-two-tone/glass /obj/car-two-tone-glass/geometry
+
+node /geo/car-checker geo:car
+set livery checker
+set color "#a8352b"
+set bandColor "#efe9da"
+set glass clear
+add geo
+name car-checker
+position 7.5 0 0
+rotate -38 0 1 0
+connect /geo/car-checker/geometry /obj/car-checker/geometry
+add geo
+name car-checker-glass
+position 7.5 0 0
+rotate -38 0 1 0
+diffuse 1 1 1 0.25
+roughness 0.2
+connect /geo/car-checker/glass /obj/car-checker-glass/geometry
+
+node /geo/car-band geo:car
+set livery band
+set color "#a8352b"
+set bandColor "#efe9da"
+set glass clear
+add geo
+name car-band
+position 12.5 0 0
+rotate -38 0 1 0
+connect /geo/car-band/geometry /obj/car-band/geometry
+add geo
+name car-band-glass
+position 12.5 0 0
+rotate -38 0 1 0
+diffuse 1 1 1 0.25
+roughness 0.2
+connect /geo/car-band/glass /obj/car-band-glass/geometry

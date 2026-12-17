@@ -1,0 +1,35 @@
+vim3d 2
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T15:30:00-07:00
+include skies/fair.vim3d
+view transform agx
+display none
+
+# alley.
+
+s Cam0
+position -26 2.2 0.9
+camera lookat 10 1.6 0
+fovy 46
+zfar 4000
+
+node /geo/ground geo:pattern
+set kind concrete
+set width 600
+set depth 600
+add geo
+name ground
+position 0 -0.03 0
+connect /geo/ground/geometry /obj/ground/geometry
+
+node /geo/street geo:street
+set kind alley
+set length 90
+add geo
+name street
+connect /geo/street/geometry /obj/street/geometry
+add geo
+name lanterns
+emission 1.6 1.5 1.2 1
+connect /geo/street/lanterns /obj/lanterns/geometry

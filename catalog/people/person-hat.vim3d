@@ -1,0 +1,90 @@
+vim3d 2
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T15:30:00-07:00
+include skies/fair.vim3d
+view transform agx
+display none
+
+# geo:person, a jogger by hat: none, beanie, cap, cap-backwards, bucket, helmet, from left to right.
+
+s Cam0
+position 0 1.72 3.3
+camera lookat 0 1.56 0
+fovy 20
+zfar 4000
+
+node /geo/ground geo:pattern
+set kind concrete
+set width 600
+set depth 600
+add geo
+name ground
+position 0 -0.03 0
+connect /geo/ground/geometry /obj/ground/geometry
+
+node /geo/person-none geo:person
+set kind jogger
+set hair short
+set pose idle
+set hat none
+add geo
+name person-none
+position -1.35 0 0
+rotate 24 0 1 0
+connect /geo/person-none/geometry /obj/person-none/geometry
+
+node /geo/person-beanie geo:person
+set kind jogger
+set hair short
+set pose idle
+set hat beanie
+add geo
+name person-beanie
+position -0.81 0 0
+rotate 24 0 1 0
+connect /geo/person-beanie/geometry /obj/person-beanie/geometry
+
+node /geo/person-cap geo:person
+set kind jogger
+set hair short
+set pose idle
+set hat cap
+add geo
+name person-cap
+position -0.27 0 0
+rotate 24 0 1 0
+connect /geo/person-cap/geometry /obj/person-cap/geometry
+
+node /geo/person-cap-backwards geo:person
+set kind jogger
+set hair short
+set pose idle
+set hat cap-backwards
+add geo
+name person-cap-backwards
+position 0.27 0 0
+rotate 24 0 1 0
+connect /geo/person-cap-backwards/geometry /obj/person-cap-backwards/geometry
+
+node /geo/person-bucket geo:person
+set kind jogger
+set hair short
+set pose idle
+set hat bucket
+add geo
+name person-bucket
+position 0.81 0 0
+rotate 24 0 1 0
+connect /geo/person-bucket/geometry /obj/person-bucket/geometry
+
+node /geo/person-helmet geo:person
+set kind jogger
+set hair short
+set pose idle
+set hat helmet
+add geo
+name person-helmet
+position 1.35 0 0
+rotate 24 0 1 0
+connect /geo/person-helmet/geometry /obj/person-helmet/geometry

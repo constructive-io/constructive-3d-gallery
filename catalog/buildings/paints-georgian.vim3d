@@ -1,0 +1,91 @@
+vim3d 2
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T10:30:00-07:00
+world sky on
+world sky lighting on
+world sky intensity 0.7
+world sun on
+view transform agx
+display none
+
+# paints-georgian, from left to right: bottle; navy; oxblood; buff.
+
+s Cam0
+position 11.074 11.026 35.883
+camera lookat 23.494 3.72 -0.646
+fovy 30
+
+node /geo/ground geo:box
+set width 352
+set height 0.1
+set depth 352
+add geo
+name ground
+position 29.305 -0.05 0
+diffuse 0.62 0.6 0.55 1
+connect /geo/ground/geometry /obj/ground/geometry
+
+node /geo/a0 geo:building
+set kind "georgian"
+set seed 2
+set paint "bottle"
+add geo
+name a0
+position 6.876 0 0
+roughness 0.85
+connect /geo/a0/geometry /obj/a0/geometry
+add geo
+name g0
+position 6.876 0 0
+roughness 0.08
+metalness 0.35
+connect /geo/a0/glass /obj/g0/geometry
+
+node /geo/a1 geo:building
+set kind "georgian"
+set seed 2
+set paint "navy"
+add geo
+name a1
+position 21.829 0 0
+roughness 0.85
+connect /geo/a1/geometry /obj/a1/geometry
+add geo
+name g1
+position 21.829 0 0
+roughness 0.08
+metalness 0.35
+connect /geo/a1/glass /obj/g1/geometry
+
+node /geo/a2 geo:building
+set kind "georgian"
+set seed 2
+set paint "oxblood"
+add geo
+name a2
+position 36.781 0 0
+roughness 0.85
+connect /geo/a2/geometry /obj/a2/geometry
+add geo
+name g2
+position 36.781 0 0
+roughness 0.08
+metalness 0.35
+connect /geo/a2/glass /obj/g2/geometry
+
+node /geo/a3 geo:building
+set kind "georgian"
+set seed 2
+set paint "buff"
+add geo
+name a3
+position 51.734 0 0
+roughness 0.85
+connect /geo/a3/geometry /obj/a3/geometry
+add geo
+name g3
+position 51.734 0 0
+roughness 0.08
+metalness 0.35
+connect /geo/a3/glass /obj/g3/geometry

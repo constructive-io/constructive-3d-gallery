@@ -1,0 +1,69 @@
+vim3d 2
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T15:30:00-07:00
+include skies/fair.vim3d
+view transform agx
+display none
+
+# geo:sidewalk, by paving: herringbone, basket, flags, setts, checker, from left to right.
+
+s Cam0
+position 0 6.6 -7
+camera lookat 0 0 1.2
+fovy 36
+zfar 4000
+
+node /geo/ground geo:pattern
+set kind asphalt
+set width 600
+set depth 600
+add geo
+name ground
+position 0 -0.03 0
+connect /geo/ground/geometry /obj/ground/geometry
+
+node /geo/sidewalk-herringbone geo:sidewalk
+set paving herringbone
+set length 3
+set width 2.4
+add geo
+name sidewalk-herringbone
+position 7 0 0
+connect /geo/sidewalk-herringbone/geometry /obj/sidewalk-herringbone/geometry
+
+node /geo/sidewalk-basket geo:sidewalk
+set paving basket
+set length 3
+set width 2.4
+add geo
+name sidewalk-basket
+position 3.5 0 0
+connect /geo/sidewalk-basket/geometry /obj/sidewalk-basket/geometry
+
+node /geo/sidewalk-flags geo:sidewalk
+set paving flags
+set length 3
+set width 2.4
+add geo
+name sidewalk-flags
+position 0 0 0
+connect /geo/sidewalk-flags/geometry /obj/sidewalk-flags/geometry
+
+node /geo/sidewalk-setts geo:sidewalk
+set paving setts
+set length 3
+set width 2.4
+add geo
+name sidewalk-setts
+position -3.5 0 0
+connect /geo/sidewalk-setts/geometry /obj/sidewalk-setts/geometry
+
+node /geo/sidewalk-checker geo:sidewalk
+set paving checker
+set length 3
+set width 2.4
+add geo
+name sidewalk-checker
+position -7 0 0
+connect /geo/sidewalk-checker/geometry /obj/sidewalk-checker/geometry

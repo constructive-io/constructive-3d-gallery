@@ -1,0 +1,66 @@
+vim3d 2
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T15:30:00-07:00
+include skies/fair.vim3d
+view transform agx
+display none
+
+# geo:patch: patch, trench, crack, pothole, stain, from left to right.
+
+s Cam0
+position 0 7 9
+camera lookat 0 0 0.4
+fovy 28
+zfar 4000
+
+node /geo/ground geo:pattern
+set kind asphalt
+set width 600
+set depth 600
+add geo
+name ground
+position 0 -0.03 0
+connect /geo/ground/geometry /obj/ground/geometry
+
+node /geo/patch-patch geo:patch
+set kind patch
+add geo
+name patch-patch
+position -5.6 0 0
+rotate 90 0 1 0
+connect /geo/patch-patch/geometry /obj/patch-patch/geometry
+
+node /geo/patch-trench geo:patch
+set kind trench
+set length 5
+add geo
+name patch-trench
+position -2.8 0 0
+rotate 90 0 1 0
+connect /geo/patch-trench/geometry /obj/patch-trench/geometry
+
+node /geo/patch-crack geo:patch
+set kind crack
+set length 4
+add geo
+name patch-crack
+position 0 0 0
+rotate 90 0 1 0
+connect /geo/patch-crack/geometry /obj/patch-crack/geometry
+
+node /geo/patch-pothole geo:patch
+set kind pothole
+add geo
+name patch-pothole
+position 2.8 0 0
+rotate 90 0 1 0
+connect /geo/patch-pothole/geometry /obj/patch-pothole/geometry
+
+node /geo/patch-stain geo:patch
+set kind stain
+add geo
+name patch-stain
+position 5.6 0 0
+rotate 90 0 1 0
+connect /geo/patch-stain/geometry /obj/patch-stain/geometry

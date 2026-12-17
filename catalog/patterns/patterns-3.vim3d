@@ -1,0 +1,71 @@
+vim3d 2
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T13:00:00-07:00
+world sky on
+world sky lighting on
+world sky intensity 0.7
+world sun on
+view transform agx
+display none
+
+# patterns-3, from left to right: grass; rust; fabric; checker.
+
+s Cam0
+position 5.25 5.106 2.66
+camera lookat 5.25 -0.035 0.09
+fovy 30
+
+node /geo/ground geo:box
+set width 63
+set height 0.1
+set depth 63
+add geo
+name ground
+position 5.25 -0.05 0
+diffuse 0.62 0.6 0.55 1
+connect /geo/ground/geometry /obj/ground/geometry
+
+node /geo/a0 geo:pattern
+set kind "grass"
+set width 2.4
+set depth 2.4
+set resolution 256
+add geo
+name a0
+position 1.2 0.01 0
+roughness 0.85
+connect /geo/a0/geometry /obj/a0/geometry
+
+node /geo/a1 geo:pattern
+set kind "rust"
+set width 2.4
+set depth 2.4
+set resolution 256
+add geo
+name a1
+position 3.9 0.01 0
+roughness 0.85
+connect /geo/a1/geometry /obj/a1/geometry
+
+node /geo/a2 geo:pattern
+set kind "fabric"
+set width 2.4
+set depth 2.4
+set resolution 256
+add geo
+name a2
+position 6.6 0.01 0
+roughness 0.85
+connect /geo/a2/geometry /obj/a2/geometry
+
+node /geo/a3 geo:pattern
+set kind "checker"
+set width 2.4
+set depth 2.4
+set resolution 256
+add geo
+name a3
+position 9.3 0.01 0
+roughness 0.85
+connect /geo/a3/geometry /obj/a3/geometry

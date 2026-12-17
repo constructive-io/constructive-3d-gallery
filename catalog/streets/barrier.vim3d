@@ -1,0 +1,64 @@
+vim3d 2
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T15:30:00-07:00
+include skies/fair.vim3d
+view transform agx
+display none
+
+# geo:barrier: sawhorse, jersey, water, rail, fence, from left to right.
+
+s Cam0
+position 1 2.4 13.5
+camera lookat 0 0.75 0
+fovy 30
+zfar 4000
+
+node /geo/ground geo:pattern
+set kind asphalt
+set width 600
+set depth 600
+add geo
+name ground
+position 0 -0.03 0
+connect /geo/ground/geometry /obj/ground/geometry
+
+node /geo/barrier-sawhorse geo:barrier
+set kind sawhorse
+add geo
+name barrier-sawhorse
+position -8.4 0 0
+rotate 24 0 1 0
+connect /geo/barrier-sawhorse/geometry /obj/barrier-sawhorse/geometry
+
+node /geo/barrier-jersey geo:barrier
+set kind jersey
+add geo
+name barrier-jersey
+position -4.2 0 0
+rotate 24 0 1 0
+connect /geo/barrier-jersey/geometry /obj/barrier-jersey/geometry
+
+node /geo/barrier-water geo:barrier
+set kind water
+add geo
+name barrier-water
+position 0 0 0
+rotate 24 0 1 0
+connect /geo/barrier-water/geometry /obj/barrier-water/geometry
+
+node /geo/barrier-rail geo:barrier
+set kind rail
+add geo
+name barrier-rail
+position 4.2 0 0
+rotate 24 0 1 0
+connect /geo/barrier-rail/geometry /obj/barrier-rail/geometry
+
+node /geo/barrier-fence geo:barrier
+set kind fence
+add geo
+name barrier-fence
+position 8.4 0 0
+rotate 24 0 1 0
+connect /geo/barrier-fence/geometry /obj/barrier-fence/geometry

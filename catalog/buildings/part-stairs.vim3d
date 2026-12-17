@@ -1,0 +1,84 @@
+vim3d 2
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T10:30:00-07:00
+world sky on
+world sky lighting on
+world sky intensity 0.7
+world sun on
+view transform agx
+display none
+
+# part-stairs, from left to right: walls each side; turned balusters; square balusters.
+
+s Cam0
+position 0.742 3.12 12.715
+camera lookat 4.109 1.139 2.812
+fovy 30
+
+node /geo/ground geo:box
+set width 64
+set height 0.1
+set depth 64
+add geo
+name ground
+position 3.85 -0.05 0
+diffuse 0.62 0.6 0.55 1
+connect /geo/ground/geometry /obj/ground/geometry
+
+node /geo/a0 geo:grammar
+set rules ["Mass = comp { front: Front | side: Wall | top: Wall }","Front = split(x) { 0.35: Wall | 1.6: Bay | 0.35: Wall }","Bay = split(y) { 0: Wall | 2.6: Wall Part | 0.31: Wall }"]
+set width 2.3
+set height 2.91
+set depth 0.3
+set colors {"Wall":"#c2ae8e"}
+set parts {"Part":{"type":"geo:stairs","wallColor":"#c2ae8e"}}
+add geo
+name a0
+position 1.15 0 0
+roughness 0.85
+connect /geo/a0/geometry /obj/a0/geometry
+add geo
+name g0
+position 1.15 0 0
+roughness 0.08
+metalness 0.35
+connect /geo/a0/glass /obj/g0/geometry
+
+node /geo/a1 geo:grammar
+set rules ["Mass = comp { front: Front | side: Wall | top: Wall }","Front = split(x) { 0.35: Wall | 1.6: Bay | 0.35: Wall }","Bay = split(y) { 0: Wall | 2.6: Wall Part | 0.31: Wall }"]
+set width 2.3
+set height 2.91
+set depth 0.3
+set colors {"Wall":"#c2ae8e"}
+set parts {"Part":{"type":"geo:stairs","wallColor":"#c2ae8e","balusters":1,"balusterColor":"#f3ecd2","postColor":"#f3ecd2"}}
+add geo
+name a1
+position 3.85 0 0
+roughness 0.85
+connect /geo/a1/geometry /obj/a1/geometry
+add geo
+name g1
+position 3.85 0 0
+roughness 0.08
+metalness 0.35
+connect /geo/a1/glass /obj/g1/geometry
+
+node /geo/a2 geo:grammar
+set rules ["Mass = comp { front: Front | side: Wall | top: Wall }","Front = split(x) { 0.35: Wall | 1.6: Bay | 0.35: Wall }","Bay = split(y) { 0: Wall | 2.6: Wall Part | 0.31: Wall }"]
+set width 2.3
+set height 2.91
+set depth 0.3
+set colors {"Wall":"#c2ae8e"}
+set parts {"Part":{"type":"geo:stairs","wallColor":"#c2ae8e","balusters":1,"kind":"square","balusterColor":"#f3ecd2","postColor":"#f3ecd2"}}
+add geo
+name a2
+position 6.55 0 0
+roughness 0.85
+connect /geo/a2/geometry /obj/a2/geometry
+add geo
+name g2
+position 6.55 0 0
+roughness 0.08
+metalness 0.35
+connect /geo/a2/glass /obj/g2/geometry

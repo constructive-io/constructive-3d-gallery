@@ -1,0 +1,52 @@
+vim3d 2
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T15:30:00-07:00
+include skies/fair.vim3d
+view transform agx
+display none
+
+# geo:bollard: post, dome, bell, stone, from left to right.
+
+s Cam0
+position 0.6 1.2 4.6
+camera lookat 0 0.4 0
+fovy 26
+zfar 4000
+
+node /geo/ground geo:pattern
+set kind concrete
+set width 600
+set depth 600
+add geo
+name ground
+position 0 -0.03 0
+connect /geo/ground/geometry /obj/ground/geometry
+
+node /geo/bollard-post geo:bollard
+set kind post
+add geo
+name bollard-post
+position -1.95 0 0
+connect /geo/bollard-post/geometry /obj/bollard-post/geometry
+
+node /geo/bollard-dome geo:bollard
+set kind dome
+add geo
+name bollard-dome
+position -0.65 0 0
+connect /geo/bollard-dome/geometry /obj/bollard-dome/geometry
+
+node /geo/bollard-bell geo:bollard
+set kind bell
+add geo
+name bollard-bell
+position 0.65 0 0
+connect /geo/bollard-bell/geometry /obj/bollard-bell/geometry
+
+node /geo/bollard-stone geo:bollard
+set kind stone
+add geo
+name bollard-stone
+position 1.95 0 0
+connect /geo/bollard-stone/geometry /obj/bollard-stone/geometry

@@ -1,0 +1,84 @@
+vim3d 2
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T15:30:00-07:00
+include skies/fair.vim3d
+view transform agx
+display none
+
+# geo:person, a commuter by outerwear: hoodie, jacket, puffer, coat, tee, from left to right.
+
+s Cam0
+position 0 1.75 8.2
+camera lookat 0 0.92 0
+fovy 22
+zfar 4000
+
+node /geo/ground geo:pattern
+set kind concrete
+set width 600
+set depth 600
+add geo
+name ground
+position 0 -0.03 0
+connect /geo/ground/geometry /obj/ground/geometry
+
+node /geo/person-hoodie geo:person
+set kind commuter
+set bag none
+set carries none
+set pose idle
+set outerwear hoodie
+add geo
+name person-hoodie
+position -2.7 0 0
+rotate 18 0 1 0
+connect /geo/person-hoodie/geometry /obj/person-hoodie/geometry
+
+node /geo/person-jacket geo:person
+set kind commuter
+set bag none
+set carries none
+set pose idle
+set outerwear jacket
+add geo
+name person-jacket
+position -1.35 0 0
+rotate 18 0 1 0
+connect /geo/person-jacket/geometry /obj/person-jacket/geometry
+
+node /geo/person-puffer geo:person
+set kind commuter
+set bag none
+set carries none
+set pose idle
+set outerwear puffer
+add geo
+name person-puffer
+position 0 0 0
+rotate 18 0 1 0
+connect /geo/person-puffer/geometry /obj/person-puffer/geometry
+
+node /geo/person-coat geo:person
+set kind commuter
+set bag none
+set carries none
+set pose idle
+set outerwear coat
+add geo
+name person-coat
+position 1.35 0 0
+rotate 18 0 1 0
+connect /geo/person-coat/geometry /obj/person-coat/geometry
+
+node /geo/person-tee geo:person
+set kind commuter
+set bag none
+set carries none
+set pose idle
+set outerwear tee
+add geo
+name person-tee
+position 2.7 0 0
+rotate 18 0 1 0
+connect /geo/person-tee/geometry /obj/person-tee/geometry

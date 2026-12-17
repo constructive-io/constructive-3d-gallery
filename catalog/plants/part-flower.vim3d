@@ -1,0 +1,83 @@
+vim3d 2
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T10:30:00-07:00
+world sky on
+world sky lighting on
+world sky intensity 0.7
+world sun on
+view transform agx
+display none
+
+# part-flower, from left to right: as it comes, tipped with pink; eight narrow petals in two rings; a cup, hardly open; wide open and curled back.
+
+s Cam0
+position 0.231 0.25 0.59
+camera lookat 0.406 0.075 0.008
+fovy 30
+
+node /geo/ground geo:box
+set width 7
+set height 0.1
+set depth 7
+add geo
+name ground
+position 0.515 -0.05 0
+diffuse 0.62 0.6 0.55 1
+connect /geo/ground/geometry /obj/ground/geometry
+
+node /geo/a0 geo:flower
+set tipColor "#e6a8bf"
+set centerColor "#d9a441"
+add geo
+name a0
+position 0.101 0.097 0
+rotate -90 0 1 0
+roughness 0.85
+connect /geo/a0/geometry /obj/a0/geometry
+
+node /geo/a1 geo:flower
+set petals 8
+set layers 2
+set width 0.03
+set color "#e9c9d8"
+set tipColor "#c9698a"
+set centerColor "#d9a441"
+add geo
+name a1
+position 0.415 0.116 0
+rotate -90 0 1 0
+roughness 0.85
+connect /geo/a1/geometry /obj/a1/geometry
+
+node /geo/a2 geo:flower
+set petals 6
+set open 25
+set curl 5
+set width 0.07
+set shape "ovate"
+set color "#d94f3a"
+set tipColor "#e9a23a"
+set centerColor "#3a2c20"
+add geo
+name a2
+position 0.677 0.066 0
+rotate -90 0 1 0
+roughness 0.85
+connect /geo/a2/geometry /obj/a2/geometry
+
+node /geo/a3 geo:flower
+set petals 5
+set open 95
+set curl 60
+set shape "heart"
+set width 0.08
+set color "#f2e9a0"
+set tipColor "#e9c23a"
+set centerColor "#8a5a2a"
+add geo
+name a3
+position 0.931 0.095 0
+rotate -90 0 1 0
+roughness 0.85
+connect /geo/a3/geometry /obj/a3/geometry

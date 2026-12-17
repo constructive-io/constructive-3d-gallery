@@ -1,0 +1,56 @@
+vim3d 2
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T15:30:00-07:00
+include skies/fair.vim3d
+view transform agx
+display none
+
+# geo:car as it comes, its glass tinted and nothing drawn behind it: sedan, crossover, cargo-van, shuttle, from left to right.
+
+s Cam0
+position 0 3 17.5
+camera lookat 0 0.7 0
+fovy 21
+zfar 4000
+
+node /geo/ground geo:pattern
+set kind concrete
+set width 600
+set depth 600
+add geo
+name ground
+position 0 -0.03 0
+connect /geo/ground/geometry /obj/ground/geometry
+
+node /geo/car-sedan geo:car
+set kind sedan
+add geo
+name car-sedan
+position -10.8 0 0
+rotate -38 0 1 0
+connect /geo/car-sedan/geometry /obj/car-sedan/geometry
+
+node /geo/car-crossover geo:car
+set kind crossover
+add geo
+name car-crossover
+position -3.6 0 0
+rotate -38 0 1 0
+connect /geo/car-crossover/geometry /obj/car-crossover/geometry
+
+node /geo/car-cargo-van geo:car
+set kind cargo-van
+add geo
+name car-cargo-van
+position 3.6 0 0
+rotate -38 0 1 0
+connect /geo/car-cargo-van/geometry /obj/car-cargo-van/geometry
+
+node /geo/car-shuttle geo:car
+set kind shuttle
+add geo
+name car-shuttle
+position 10.8 0 0
+rotate -38 0 1 0
+connect /geo/car-shuttle/geometry /obj/car-shuttle/geometry

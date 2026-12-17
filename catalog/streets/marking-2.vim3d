@@ -1,0 +1,87 @@
+vim3d 2
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T15:30:00-07:00
+include skies/fair.vim3d
+view transform agx
+display none
+
+# geo:marking: stop-bar, yield, zebra, ladder, lines, hatch, word, from left to right.
+
+s Cam0
+position 0 13 15.5
+camera lookat 0 0 0.6
+fovy 29
+zfar 4000
+
+node /geo/ground geo:pattern
+set kind asphalt
+set width 600
+set depth 600
+add geo
+name ground
+position 0 -0.03 0
+connect /geo/ground/geometry /obj/ground/geometry
+
+node /geo/marking-stop-bar geo:marking
+set kind stop-bar
+set width 2.6
+add geo
+name marking-stop-bar
+position -9.3 0 0
+rotate 90 0 1 0
+connect /geo/marking-stop-bar/geometry /obj/marking-stop-bar/geometry
+
+node /geo/marking-yield geo:marking
+set kind yield
+set width 2.6
+add geo
+name marking-yield
+position -6.2 0 0
+rotate 90 0 1 0
+connect /geo/marking-yield/geometry /obj/marking-yield/geometry
+
+node /geo/marking-zebra geo:marking
+set kind zebra
+set width 2.6
+add geo
+name marking-zebra
+position -3.1 0 0
+rotate 90 0 1 0
+connect /geo/marking-zebra/geometry /obj/marking-zebra/geometry
+
+node /geo/marking-ladder geo:marking
+set kind ladder
+set width 2.6
+add geo
+name marking-ladder
+position 0 0 0
+rotate 90 0 1 0
+connect /geo/marking-ladder/geometry /obj/marking-ladder/geometry
+
+node /geo/marking-lines geo:marking
+set kind lines
+set width 2.6
+add geo
+name marking-lines
+position 3.1 0 0
+rotate 90 0 1 0
+connect /geo/marking-lines/geometry /obj/marking-lines/geometry
+
+node /geo/marking-hatch geo:marking
+set kind hatch
+set length 5
+set width 1
+add geo
+name marking-hatch
+position 6.2 0 0
+rotate 90 0 1 0
+connect /geo/marking-hatch/geometry /obj/marking-hatch/geometry
+
+node /geo/marking-word geo:marking
+set kind word
+add geo
+name marking-word
+position 9.3 0 0
+rotate 90 0 1 0
+connect /geo/marking-word/geometry /obj/marking-word/geometry

@@ -1,0 +1,69 @@
+vim3d 2
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T15:30:00-07:00
+include skies/fair.vim3d
+view transform agx
+display none
+
+# geo:pole: wood, double, service, from left to right.
+
+s Cam0
+position 3 6 34
+camera lookat 0 5.6 0
+fovy 26
+zfar 4000
+
+node /geo/ground geo:pattern
+set kind concrete
+set width 600
+set depth 600
+add geo
+name ground
+position 0 -0.03 0
+connect /geo/ground/geometry /obj/ground/geometry
+
+node /geo/pole-wood geo:pole
+set kind wood
+set span 8
+add geo
+name pole-wood
+position -9 0 0
+rotate 62 0 1 0
+connect /geo/pole-wood/geometry /obj/pole-wood/geometry
+add geo
+name pole-wood-light
+position -9 0 0
+rotate 62 0 1 0
+emission 2.4 2.1 1.4 1
+connect /geo/pole-wood/lantern /obj/pole-wood-light/geometry
+
+node /geo/pole-double geo:pole
+set kind double
+set span 8
+add geo
+name pole-double
+position 0 0 0
+rotate 62 0 1 0
+connect /geo/pole-double/geometry /obj/pole-double/geometry
+add geo
+name pole-double-light
+position 0 0 0
+rotate 62 0 1 0
+emission 2.4 2.1 1.4 1
+connect /geo/pole-double/lantern /obj/pole-double-light/geometry
+
+node /geo/pole-service geo:pole
+set kind service
+set span 8
+add geo
+name pole-service
+position 9 0 0
+rotate 62 0 1 0
+connect /geo/pole-service/geometry /obj/pole-service/geometry
+add geo
+name pole-service-light
+position 9 0 0
+rotate 62 0 1 0
+emission 2.4 2.1 1.4 1
+connect /geo/pole-service/lantern /obj/pole-service-light/geometry

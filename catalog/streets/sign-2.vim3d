@@ -1,0 +1,56 @@
+vim3d 2
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T15:30:00-07:00
+include skies/fair.vim3d
+view transform agx
+display none
+
+# geo:sign: speed, oneway, warning, bus, from left to right.
+
+s Cam0
+position 0.2 2.5 8.2
+camera lookat 0 2.45 0
+fovy 22
+zfar 4000
+
+node /geo/ground geo:pattern
+set kind concrete
+set width 600
+set depth 600
+add geo
+name ground
+position 0 -0.03 0
+connect /geo/ground/geometry /obj/ground/geometry
+
+node /geo/sign-speed geo:sign
+set kind speed
+add geo
+name sign-speed
+position -2.25 0 0
+rotate 8 0 1 0
+connect /geo/sign-speed/geometry /obj/sign-speed/geometry
+
+node /geo/sign-oneway geo:sign
+set kind oneway
+add geo
+name sign-oneway
+position -0.75 0 0
+rotate 8 0 1 0
+connect /geo/sign-oneway/geometry /obj/sign-oneway/geometry
+
+node /geo/sign-warning geo:sign
+set kind warning
+add geo
+name sign-warning
+position 0.75 0 0
+rotate 8 0 1 0
+connect /geo/sign-warning/geometry /obj/sign-warning/geometry
+
+node /geo/sign-bus geo:sign
+set kind bus
+add geo
+name sign-bus
+position 2.25 0 0
+rotate 8 0 1 0
+connect /geo/sign-bus/geometry /obj/sign-bus/geometry

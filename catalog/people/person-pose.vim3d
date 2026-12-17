@@ -1,0 +1,84 @@
+vim3d 2
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T15:30:00-07:00
+include skies/fair.vim3d
+view transform agx
+display none
+
+# geo:person, a commuter by pose: idle, sit-ground, jog, walk, swagger, wave, from left to right.
+
+s Cam0
+position 0 1.8 11
+camera lookat 0 0.9 0
+fovy 22
+zfar 4000
+
+node /geo/ground geo:pattern
+set kind concrete
+set width 600
+set depth 600
+add geo
+name ground
+position 0 -0.03 0
+connect /geo/ground/geometry /obj/ground/geometry
+
+node /geo/person-idle geo:person
+set kind commuter
+set carries none
+set pose idle
+add geo
+name person-idle
+position -3.25 0 0
+rotate 18 0 1 0
+connect /geo/person-idle/geometry /obj/person-idle/geometry
+
+node /geo/person-sit-ground geo:person
+set kind commuter
+set carries none
+set pose sit-ground
+add geo
+name person-sit-ground
+position -1.95 0 0
+rotate 18 0 1 0
+connect /geo/person-sit-ground/geometry /obj/person-sit-ground/geometry
+
+node /geo/person-jog geo:person
+set kind commuter
+set carries none
+set pose jog
+add geo
+name person-jog
+position -0.65 0 0
+rotate 18 0 1 0
+connect /geo/person-jog/geometry /obj/person-jog/geometry
+
+node /geo/person-walk geo:person
+set kind commuter
+set carries none
+set pose walk
+add geo
+name person-walk
+position 0.65 0 0
+rotate 18 0 1 0
+connect /geo/person-walk/geometry /obj/person-walk/geometry
+
+node /geo/person-swagger geo:person
+set kind commuter
+set carries none
+set pose swagger
+add geo
+name person-swagger
+position 1.95 0 0
+rotate 18 0 1 0
+connect /geo/person-swagger/geometry /obj/person-swagger/geometry
+
+node /geo/person-wave geo:person
+set kind commuter
+set carries none
+set pose wave
+add geo
+name person-wave
+position 3.25 0 0
+rotate 18 0 1 0
+connect /geo/person-wave/geometry /obj/person-wave/geometry
