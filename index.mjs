@@ -6,7 +6,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const here = dirname(fileURLToPath(import.meta.url));
-const pages = { streets: 'Streets', vehicles: 'Vehicles', people: 'People', buildings: 'Buildings', plants: 'Plants', patterns: 'Skies, clouds, water and surfaces' };
+const pages = { streets: 'Streets', vehicles: 'Vehicles', people: 'People', structures: 'Bridges and viaducts', buildings: 'Buildings', plants: 'Plants', patterns: 'Skies, clouds, water and surfaces' };
 const starter = 'https://github.com/vim3d/vim3d/blob/master/starter/scenes';
 const grid = cells => {
   let rows = '';

@@ -1,0 +1,30 @@
+vim3d 2
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T16:10:00-07:00
+include skies/fair.vim3d
+view transform agx
+display none
+
+# geo:viaduct, the kind rail
+
+s Cam0
+position -22 19 88
+camera lookat 0 7.5 0
+fovy 35
+zfar 20000
+
+node /geo/ground geo:pattern
+set kind grass
+set width 6000
+set depth 6000
+add geo
+name ground
+position 0 -0.03 0
+connect /geo/ground/geometry /obj/ground/geometry
+
+node /geo/viaduct-rail geo:viaduct
+set kind rail
+add geo
+name viaduct-rail
+connect /geo/viaduct-rail/geometry /obj/viaduct-rail/geometry

@@ -43,21 +43,22 @@ Ten scenes to begin from. The last of them moves:
 
 <table>
   <tr>
+    <td align="center" width="33%"><a href="https://github.com/vim3d/vim3d/blob/master/starter/scenes/bridge.vim3d"><img src="starter/bridge.jpg" alt="bridge" width="280" /></a><br /><sub><code>bridge</code></sub></td>
     <td align="center" width="33%"><a href="https://github.com/vim3d/vim3d/blob/master/starter/scenes/cable-car.vim3d"><img src="starter/cable-car.jpg" alt="cable-car" width="280" /></a><br /><sub><code>cable-car</code></sub></td>
     <td align="center" width="33%"><a href="https://github.com/vim3d/vim3d/blob/master/starter/scenes/cars.vim3d"><img src="starter/cars.jpg" alt="cars" width="280" /></a><br /><sub><code>cars</code></sub></td>
-    <td align="center" width="33%"><a href="https://github.com/vim3d/vim3d/blob/master/starter/scenes/crates.vim3d"><img src="starter/crates.jpg" alt="crates" width="280" /></a><br /><sub><code>crates</code></sub></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="https://github.com/vim3d/vim3d/blob/master/starter/scenes/crates.vim3d"><img src="starter/crates.jpg" alt="crates" width="280" /></a><br /><sub><code>crates</code></sub></td>
     <td align="center" width="33%"><a href="https://github.com/vim3d/vim3d/blob/master/starter/scenes/garden.vim3d"><img src="starter/garden.jpg" alt="garden" width="280" /></a><br /><sub><code>garden</code></sub></td>
     <td align="center" width="33%"><a href="https://github.com/vim3d/vim3d/blob/master/starter/scenes/houses.vim3d"><img src="starter/houses.jpg" alt="houses" width="280" /></a><br /><sub><code>houses</code></sub></td>
-    <td align="center" width="33%"><a href="https://github.com/vim3d/vim3d/blob/master/starter/scenes/neighbourhood.vim3d"><img src="starter/neighbourhood.jpg" alt="neighbourhood" width="280" /></a><br /><sub><code>neighbourhood</code></sub></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="https://github.com/vim3d/vim3d/blob/master/starter/scenes/neighbourhood.vim3d"><img src="starter/neighbourhood.jpg" alt="neighbourhood" width="280" /></a><br /><sub><code>neighbourhood</code></sub></td>
     <td align="center" width="33%"><a href="https://github.com/vim3d/vim3d/blob/master/starter/scenes/night.vim3d"><img src="starter/night.jpg" alt="night" width="280" /></a><br /><sub><code>night</code></sub></td>
     <td align="center" width="33%"><a href="https://github.com/vim3d/vim3d/blob/master/starter/scenes/people.vim3d"><img src="starter/people.jpg" alt="people" width="280" /></a><br /><sub><code>people</code></sub></td>
-    <td align="center" width="33%"><a href="https://github.com/vim3d/vim3d/blob/master/starter/scenes/street.vim3d"><img src="starter/street.jpg" alt="street" width="280" /></a><br /><sub><code>street</code></sub></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="https://github.com/vim3d/vim3d/blob/master/starter/scenes/street.vim3d"><img src="starter/street.jpg" alt="street" width="280" /></a><br /><sub><code>street</code></sub></td>
     <td align="center" width="33%"><a href="https://github.com/vim3d/vim3d/blob/master/starter/scenes/walkers.vim3d"><img src="starter/walkers.jpg" alt="walkers" width="280" /></a><br /><sub><code>walkers</code></sub></td>
     <td align="center" width="33%"><a href="https://github.com/vim3d/vim3d/blob/master/starter/scenes/waterfront.vim3d"><img src="starter/waterfront.jpg" alt="waterfront" width="280" /></a><br /><sub><code>waterfront</code></sub></td>
   </tr>
@@ -202,6 +203,27 @@ Every kind of every asset. Each package's page says what each setting does.
   <tr>
     <td align="center" width="33%"><a href="catalog/people/person-walking.vim3d"><img src="catalog/people/person-walking.jpg" alt="person-walking" width="280" /></a><br /><sub><code>person-walking</code></sub></td>
     <td align="center" width="33%"><a href="catalog/people/person.vim3d"><img src="catalog/people/person.jpg" alt="person" width="280" /></a><br /><sub><code>person</code></sub></td>
+  </tr>
+</table>
+
+### Bridges and viaducts
+
+[The page](https://github.com/vim3d/vim3d/blob/master/docs/structures/README.md) · 8 pictures
+
+<table>
+  <tr>
+    <td align="center" width="33%"><a href="catalog/structures/bridge-deck.vim3d"><img src="catalog/structures/bridge-deck.jpg" alt="bridge-deck" width="280" /></a><br /><sub><code>bridge-deck</code></sub></td>
+    <td align="center" width="33%"><a href="catalog/structures/bridge-footbridge.vim3d"><img src="catalog/structures/bridge-footbridge.jpg" alt="bridge-footbridge" width="280" /></a><br /><sub><code>bridge-footbridge</code></sub></td>
+    <td align="center" width="33%"><a href="catalog/structures/bridge-grand.vim3d"><img src="catalog/structures/bridge-grand.jpg" alt="bridge-grand" width="280" /></a><br /><sub><code>bridge-grand</code></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="33%"><a href="catalog/structures/bridge-suspension.vim3d"><img src="catalog/structures/bridge-suspension.jpg" alt="bridge-suspension" width="280" /></a><br /><sub><code>bridge-suspension</code></sub></td>
+    <td align="center" width="33%"><a href="catalog/structures/viaduct-arches.vim3d"><img src="catalog/structures/viaduct-arches.jpg" alt="viaduct-arches" width="280" /></a><br /><sub><code>viaduct-arches</code></sub></td>
+    <td align="center" width="33%"><a href="catalog/structures/viaduct-rail.vim3d"><img src="catalog/structures/viaduct-rail.jpg" alt="viaduct-rail" width="280" /></a><br /><sub><code>viaduct-rail</code></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="33%"><a href="catalog/structures/viaduct-road.vim3d"><img src="catalog/structures/viaduct-road.jpg" alt="viaduct-road" width="280" /></a><br /><sub><code>viaduct-road</code></sub></td>
+    <td align="center" width="33%"><a href="catalog/structures/viaduct-top.vim3d"><img src="catalog/structures/viaduct-top.jpg" alt="viaduct-top" width="280" /></a><br /><sub><code>viaduct-top</code></sub></td>
   </tr>
 </table>
 
