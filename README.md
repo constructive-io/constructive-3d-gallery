@@ -55,11 +55,14 @@ Ten scenes to begin from. The last of them moves:
   <tr>
     <td align="center" width="33%"><a href="https://github.com/vim3d/vim3d/blob/master/starter/scenes/neighbourhood.vim3d"><img src="starter/neighbourhood.jpg" alt="neighbourhood" width="280" /></a><br /><sub><code>neighbourhood</code></sub></td>
     <td align="center" width="33%"><a href="https://github.com/vim3d/vim3d/blob/master/starter/scenes/night.vim3d"><img src="starter/night.jpg" alt="night" width="280" /></a><br /><sub><code>night</code></sub></td>
-    <td align="center" width="33%"><a href="https://github.com/vim3d/vim3d/blob/master/starter/scenes/people.vim3d"><img src="starter/people.jpg" alt="people" width="280" /></a><br /><sub><code>people</code></sub></td>
+    <td align="center" width="33%"><a href="https://github.com/vim3d/vim3d/blob/master/starter/scenes/park.vim3d"><img src="starter/park.jpg" alt="park" width="280" /></a><br /><sub><code>park</code></sub></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="https://github.com/vim3d/vim3d/blob/master/starter/scenes/people.vim3d"><img src="starter/people.jpg" alt="people" width="280" /></a><br /><sub><code>people</code></sub></td>
     <td align="center" width="33%"><a href="https://github.com/vim3d/vim3d/blob/master/starter/scenes/street.vim3d"><img src="starter/street.jpg" alt="street" width="280" /></a><br /><sub><code>street</code></sub></td>
     <td align="center" width="33%"><a href="https://github.com/vim3d/vim3d/blob/master/starter/scenes/walkers.vim3d"><img src="starter/walkers.jpg" alt="walkers" width="280" /></a><br /><sub><code>walkers</code></sub></td>
+  </tr>
+  <tr>
     <td align="center" width="33%"><a href="https://github.com/vim3d/vim3d/blob/master/starter/scenes/waterfront.vim3d"><img src="starter/waterfront.jpg" alt="waterfront" width="280" /></a><br /><sub><code>waterfront</code></sub></td>
   </tr>
 </table>
@@ -224,6 +227,33 @@ Every kind of every asset. Each package's page says what each setting does.
   <tr>
     <td align="center" width="33%"><a href="catalog/structures/viaduct-road.vim3d"><img src="catalog/structures/viaduct-road.jpg" alt="viaduct-road" width="280" /></a><br /><sub><code>viaduct-road</code></sub></td>
     <td align="center" width="33%"><a href="catalog/structures/viaduct-top.vim3d"><img src="catalog/structures/viaduct-top.jpg" alt="viaduct-top" width="280" /></a><br /><sub><code>viaduct-top</code></sub></td>
+  </tr>
+</table>
+
+### Parks, playgrounds and squares
+
+[The page](https://github.com/vim3d/vim3d/blob/master/docs/parks/README.md) · 12 pictures
+
+<table>
+  <tr>
+    <td align="center" width="33%"><a href="catalog/parks/climber.vim3d"><img src="catalog/parks/climber.jpg" alt="climber" width="280" /></a><br /><sub><code>climber</code></sub></td>
+    <td align="center" width="33%"><a href="catalog/parks/fountain.vim3d"><img src="catalog/parks/fountain.jpg" alt="fountain" width="280" /></a><br /><sub><code>fountain</code></sub></td>
+    <td align="center" width="33%"><a href="catalog/parks/monument.vim3d"><img src="catalog/parks/monument.jpg" alt="monument" width="280" /></a><br /><sub><code>monument</code></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="33%"><a href="catalog/parks/playground-adventure.vim3d"><img src="catalog/parks/playground-adventure.jpg" alt="playground-adventure" width="280" /></a><br /><sub><code>playground-adventure</code></sub></td>
+    <td align="center" width="33%"><a href="catalog/parks/playground-neighbourhood.vim3d"><img src="catalog/parks/playground-neighbourhood.jpg" alt="playground-neighbourhood" width="280" /></a><br /><sub><code>playground-neighbourhood</code></sub></td>
+    <td align="center" width="33%"><a href="catalog/parks/playground-pocket.vim3d"><img src="catalog/parks/playground-pocket.jpg" alt="playground-pocket" width="280" /></a><br /><sub><code>playground-pocket</code></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="33%"><a href="catalog/parks/plaza-court.vim3d"><img src="catalog/parks/plaza-court.jpg" alt="plaza-court" width="280" /></a><br /><sub><code>plaza-court</code></sub></td>
+    <td align="center" width="33%"><a href="catalog/parks/plaza-square.vim3d"><img src="catalog/parks/plaza-square.jpg" alt="plaza-square" width="280" /></a><br /><sub><code>plaza-square</code></sub></td>
+    <td align="center" width="33%"><a href="catalog/parks/plaza-terrace.vim3d"><img src="catalog/parks/plaza-terrace.jpg" alt="plaza-terrace" width="280" /></a><br /><sub><code>plaza-terrace</code></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="33%"><a href="catalog/parks/slide.vim3d"><img src="catalog/parks/slide.jpg" alt="slide" width="280" /></a><br /><sub><code>slide</code></sub></td>
+    <td align="center" width="33%"><a href="catalog/parks/steps.vim3d"><img src="catalog/parks/steps.jpg" alt="steps" width="280" /></a><br /><sub><code>steps</code></sub></td>
+    <td align="center" width="33%"><a href="catalog/parks/swings.vim3d"><img src="catalog/parks/swings.jpg" alt="swings" width="280" /></a><br /><sub><code>swings</code></sub></td>
   </tr>
 </table>
 

@@ -1,0 +1,31 @@
+vim3d 2
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T15:30:00-07:00
+include skies/fair.vim3d
+view transform agx
+display none
+
+# geo:plaza, the kind court: court, from left to right.
+
+s Cam0
+position -7 11 28
+camera lookat 0 0 0
+fovy 34
+zfar 4000
+
+node /geo/ground geo:pattern
+set kind grass
+set width 600
+set depth 600
+add geo
+name ground
+position 0 -0.03 0
+connect /geo/ground/geometry /obj/ground/geometry
+
+node /geo/plaza-court geo:plaza
+set kind court
+add geo
+name plaza-court
+position 0 0 0
+connect /geo/plaza-court/geometry /obj/plaza-court/geometry

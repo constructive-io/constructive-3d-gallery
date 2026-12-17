@@ -1,0 +1,48 @@
+vim3d 2
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T15:30:00-07:00
+include skies/fair.vim3d
+view transform agx
+display none
+
+# geo:swings: pair, row, tot, from left to right.
+
+s Cam0
+position 0 3.2 17
+camera lookat 0 1.2 0
+fovy 30
+zfar 4000
+
+node /geo/ground geo:pattern
+set kind grass
+set width 600
+set depth 600
+add geo
+name ground
+position 0 -0.03 0
+connect /geo/ground/geometry /obj/ground/geometry
+
+node /geo/swings-pair geo:swings
+set kind pair
+add geo
+name swings-pair
+position -7.5 0 0
+rotate 24 0 1 0
+connect /geo/swings-pair/geometry /obj/swings-pair/geometry
+
+node /geo/swings-row geo:swings
+set kind row
+add geo
+name swings-row
+position 0 0 0
+rotate 24 0 1 0
+connect /geo/swings-row/geometry /obj/swings-row/geometry
+
+node /geo/swings-tot geo:swings
+set kind tot
+add geo
+name swings-tot
+position 7.5 0 0
+rotate 24 0 1 0
+connect /geo/swings-tot/geometry /obj/swings-tot/geometry

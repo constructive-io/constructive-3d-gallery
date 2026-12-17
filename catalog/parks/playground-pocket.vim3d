@@ -1,0 +1,31 @@
+vim3d 2
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T15:30:00-07:00
+include skies/fair.vim3d
+view transform agx
+display none
+
+# geo:playground, the kind pocket: pocket, from left to right.
+
+s Cam0
+position -5 7 15
+camera lookat 0 0.4 0
+fovy 34
+zfar 4000
+
+node /geo/ground geo:pattern
+set kind grass
+set width 600
+set depth 600
+add geo
+name ground
+position 0 -0.03 0
+connect /geo/ground/geometry /obj/ground/geometry
+
+node /geo/playground-pocket geo:playground
+set kind pocket
+add geo
+name playground-pocket
+position 0 0 0
+connect /geo/playground-pocket/geometry /obj/playground-pocket/geometry
