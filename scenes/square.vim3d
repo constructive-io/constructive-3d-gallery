@@ -1,0 +1,201 @@
+vim3d 2
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T16:10:00-07:00
+include skies/fair.vim3d
+view transform agx
+display none
+
+# A garden square: a lawn with a hedge round it, beds, benches and trees in blossom, people in it, a street
+# along one side and houses on two.
+# Try: lawn meadow, hedge privet, other beds, plant oak, other kinds and poses of person, set seed on a row.
+
+s Cam0
+position -24 7.5 31
+camera lookat 1 2.2 -4
+fovy 38
+zfar 4000
+
+node /geo/ground geo:pattern
+set kind concrete
+set width 600
+set depth 600
+add geo
+name ground
+position 0 -0.03 0
+connect /geo/ground/geometry /obj/ground/geometry
+
+node /geo/lawn geo:lawn
+set kind lawn
+set width 30
+set depth 20
+add geo
+name lawn
+connect /geo/lawn/geometry /obj/lawn/geometry
+
+node /geo/hedge geo:hedge
+set kind box
+set path [[-3, 10.4], [-15.4, 10.4], [-15.4, -10.4], [15.4, -10.4], [15.4, 10.4], [3, 10.4]]
+add geo
+name hedge
+connect /geo/hedge/geometry /obj/hedge/geometry
+
+node /geo/border geo:bed
+set kind border
+set width 26
+set depth 1.6
+add geo
+name border
+position 0 0 -8.6
+connect /geo/border/geometry /obj/border/geometry
+
+node /geo/roses geo:bed
+set kind roses
+set outline [[-2.4, -1.8], [2.4, -1.8], [3.2, 0], [2.4, 1.8], [-2.4, 1.8], [-3.2, 0]]
+add geo
+name roses
+connect /geo/roses/geometry /obj/roses/geometry
+
+node /geo/flowers geo:bed
+set kind flowers
+set width 6
+set depth 1.4
+add geo
+name flowers-1
+position -10.5 0 8.6
+connect /geo/flowers/geometry /obj/flowers-1/geometry
+add geo
+name flowers-2
+position 10.5 0 8.6
+connect /geo/flowers/geometry /obj/flowers-2/geometry
+
+# One tree in blossom is made; it stands at the four corners.
+node /geo/tree geo:plant
+set kind blossom
+set height 5
+set detail image
+add geo
+name tree-1
+position -11.5 0 -5.5
+connect /geo/tree/geometry /obj/tree-1/geometry
+add geo
+name tree-2
+position 11.5 0 -5.5
+rotate 90 0 1 0
+connect /geo/tree/geometry /obj/tree-2/geometry
+add geo
+name tree-3
+position -11.5 0 5
+rotate 200 0 1 0
+connect /geo/tree/geometry /obj/tree-3/geometry
+add geo
+name tree-4
+position 11.5 0 5
+rotate 300 0 1 0
+connect /geo/tree/geometry /obj/tree-4/geometry
+
+# One bench is made; it stands in four places, facing the roses.
+node /geo/bench geo:bench
+set kind park
+add geo
+name bench-1
+position -6 0 -4.5
+connect /geo/bench/geometry /obj/bench-1/geometry
+add geo
+name bench-2
+position 6 0 -4.5
+connect /geo/bench/geometry /obj/bench-2/geometry
+add geo
+name bench-3
+position -6 0 4.5
+rotate 180 0 1 0
+connect /geo/bench/geometry /obj/bench-3/geometry
+add geo
+name bench-4
+position 6 0 4.5
+rotate 180 0 1 0
+connect /geo/bench/geometry /obj/bench-4/geometry
+
+# People, each a kind and a pose.
+node /geo/reader geo:person
+set kind professional
+set pose sit
+add geo
+name reader
+position -6 0 -4.3
+connect /geo/reader/geometry /obj/reader/geometry
+node /geo/picnic geo:person
+set kind tourist
+set pose sit-ground
+add geo
+name picnic
+position 7 0 0.5
+rotate -60 0 1 0
+connect /geo/picnic/geometry /obj/picnic/geometry
+node /geo/runner geo:person
+set kind jogger
+add geo
+name runner
+position -2 0 6.5
+rotate 90 0 1 0
+connect /geo/runner/geometry /obj/runner/geometry
+node /geo/child geo:person
+set kind child
+set pose wave
+add geo
+name child
+position 2.5 0 3.4
+rotate 160 0 1 0
+connect /geo/child/geometry /obj/child/geometry
+node /geo/walker geo:person
+set kind shopper
+set pose stroll
+add geo
+name walker
+position -9 0 1
+rotate 30 0 1 0
+connect /geo/walker/geometry /obj/walker/geometry
+
+# A street along the front, and houses on the far side and one end.
+node /geo/street geo:street
+set kind residential
+set length 120
+add geo
+name street
+position 0 0 18
+connect /geo/street/geometry /obj/street/geometry
+add geo
+name lanterns
+position 0 0 18
+emission 1.6 1.5 1.2 1
+connect /geo/street/lanterns /obj/lanterns/geometry
+
+node /geo/far geo:row
+set count 13
+set seed 6
+add geo
+name far
+position 0 0 -22
+roughness 0.85
+connect /geo/far/geometry /obj/far/geometry
+add geo
+name far-glass
+position 0 0 -22
+roughness 0.08
+connect /geo/far/glass /obj/far-glass/geometry
+
+node /geo/end geo:row
+set count 6
+set seed 2
+add geo
+name end
+position 27 0 -2
+rotate -90 0 1 0
+roughness 0.85
+connect /geo/end/geometry /obj/end/geometry
+add geo
+name end-glass
+position 27 0 -2
+rotate -90 0 1 0
+roughness 0.08
+connect /geo/end/glass /obj/end-glass/geometry

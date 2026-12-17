@@ -15,6 +15,18 @@ npx vim3d-cli render catalog/people/person.vim3d --frames 0-0 --out out
 Rendering needs Chrome or Chromium (`--browser <executable>` if it is not found). `npx vim3d-cli check <scene>`
 says what is wrong with a scene.
 
+## Example scenes
+
+Larger scenes, each a text file of about a hundred lines. Click one to read it.
+
+<table>
+  <tr>
+    <td align="center" width="33%"><a href="scenes/harbour.vim3d"><img src="scenes/harbour.jpg" alt="A harbour town" width="280" /></a><br /><sub>A harbour town · <code>harbour</code></sub></td>
+    <td align="center" width="33%"><a href="scenes/high-street.vim3d"><img src="scenes/high-street.jpg" alt="A high street at dusk" width="280" /></a><br /><sub>A high street at dusk · <code>high-street</code></sub></td>
+    <td align="center" width="33%"><a href="scenes/square.vim3d"><img src="scenes/square.jpg" alt="A garden square" width="280" /></a><br /><sub>A garden square · <code>square</code></sub></td>
+  </tr>
+</table>
+
 ## The starter
 
 Nine scenes to begin from. The scenes are in [the starter](https://github.com/vim3d/vim3d/tree/master/starter).
