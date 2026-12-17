@@ -29,7 +29,10 @@ Larger scenes, each a text file of about a hundred lines. Click one to read it.
 
 ## The starter
 
-Nine scenes to begin from. The scenes are in [the starter](https://github.com/vim3d/vim3d/tree/master/starter).
+Ten scenes to begin from. The last of them moves:
+
+![People walking](starter/walkers.gif)
+ The scenes are in [the starter](https://github.com/vim3d/vim3d/tree/master/starter).
 
 <table>
   <tr>
@@ -45,6 +48,9 @@ Nine scenes to begin from. The scenes are in [the starter](https://github.com/vi
   <tr>
     <td align="center" width="33%"><a href="https://github.com/vim3d/vim3d/blob/master/starter/scenes/people.vim3d"><img src="starter/people.jpg" alt="people" width="280" /></a><br /><sub><code>people</code></sub></td>
     <td align="center" width="33%"><a href="https://github.com/vim3d/vim3d/blob/master/starter/scenes/street.vim3d"><img src="starter/street.jpg" alt="street" width="280" /></a><br /><sub><code>street</code></sub></td>
+    <td align="center" width="33%"><a href="https://github.com/vim3d/vim3d/blob/master/starter/scenes/walkers.vim3d"><img src="starter/walkers.jpg" alt="walkers" width="280" /></a><br /><sub><code>walkers</code></sub></td>
+  </tr>
+  <tr>
     <td align="center" width="33%"><a href="https://github.com/vim3d/vim3d/blob/master/starter/scenes/waterfront.vim3d"><img src="starter/waterfront.jpg" alt="waterfront" width="280" /></a><br /><sub><code>waterfront</code></sub></td>
   </tr>
 </table>
@@ -167,7 +173,7 @@ Every kind of every asset. Each package's page says what each setting does.
 
 ### People
 
-[The page](https://github.com/vim3d/vim3d/blob/master/docs/people/README.md) · 10 pictures
+[The page](https://github.com/vim3d/vim3d/blob/master/docs/people/README.md) · 11 pictures
 
 <table>
   <tr>
@@ -186,6 +192,7 @@ Every kind of every asset. Each package's page says what each setting does.
     <td align="center" width="33%"><a href="catalog/people/person-pose.vim3d"><img src="catalog/people/person-pose.jpg" alt="person-pose" width="280" /></a><br /><sub><code>person-pose</code></sub></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="catalog/people/person-walking.vim3d"><img src="catalog/people/person-walking.jpg" alt="person-walking" width="280" /></a><br /><sub><code>person-walking</code></sub></td>
     <td align="center" width="33%"><a href="catalog/people/person.vim3d"><img src="catalog/people/person.jpg" alt="person" width="280" /></a><br /><sub><code>person</code></sub></td>
   </tr>
 </table>

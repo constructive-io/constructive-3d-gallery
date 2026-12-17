@@ -44,7 +44,10 @@ page += grid(pictures('scenes').map(file => {
 }));
 page += `## The starter
 
-Nine scenes to begin from. The scenes are in [the starter](https://github.com/vim3d/vim3d/tree/master/starter).
+Ten scenes to begin from. The last of them moves:
+
+![People walking](starter/walkers.gif)
+ The scenes are in [the starter](https://github.com/vim3d/vim3d/tree/master/starter).
 
 `;
 page += grid(pictures('starter').map(file => {
