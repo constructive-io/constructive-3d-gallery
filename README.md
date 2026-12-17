@@ -19,11 +19,18 @@ says what is wrong with a scene.
 
 Larger scenes, each a text file of about a hundred lines. Click one to read it.
 
+![A street in motion](scenes/street-in-motion.gif)
+
+In `street-in-motion` one line, `expr /geo/street/time "$T"`, sets the street's people walking and its traffic driving.
+
 <table>
   <tr>
     <td align="center" width="33%"><a href="scenes/harbour.vim3d"><img src="scenes/harbour.jpg" alt="A harbour town" width="280" /></a><br /><sub>A harbour town · <code>harbour</code></sub></td>
     <td align="center" width="33%"><a href="scenes/high-street.vim3d"><img src="scenes/high-street.jpg" alt="A high street at dusk" width="280" /></a><br /><sub>A high street at dusk · <code>high-street</code></sub></td>
     <td align="center" width="33%"><a href="scenes/square.vim3d"><img src="scenes/square.jpg" alt="A garden square" width="280" /></a><br /><sub>A garden square · <code>square</code></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="33%"><a href="scenes/street-in-motion.vim3d"><img src="scenes/street-in-motion.jpg" alt="A street in motion" width="280" /></a><br /><sub>A street in motion · <code>street-in-motion</code></sub></td>
   </tr>
 </table>
 

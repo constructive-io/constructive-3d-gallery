@@ -36,8 +36,12 @@ says what is wrong with a scene.
 
 Larger scenes, each a text file of about a hundred lines. Click one to read it.
 
+![A street in motion](scenes/street-in-motion.gif)
+
+In \`street-in-motion\` one line, \`expr /geo/street/time "$T"\`, sets the street's people walking and its traffic driving.
+
 `;
-const about = { 'high-street': 'A high street at dusk', harbour: 'A harbour town', square: 'A garden square' };
+const about = { 'high-street': 'A high street at dusk', harbour: 'A harbour town', square: 'A garden square', 'street-in-motion': 'A street in motion' };
 page += grid(pictures('scenes').map(file => {
   const name = file.replace(/\.\w+$/, '');
   return `<a href="scenes/${name}.vim3d"><img src="scenes/${file}" alt="${about[name] ?? name}" width="280" /></a><br /><sub>${about[name] ?? name} · <code>${name}</code></sub>`;
