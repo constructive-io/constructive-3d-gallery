@@ -8,11 +8,11 @@ They are kept here, and not with the software, so that the software stays small 
 ## Render one yourself
 
 ```sh
-npm install @vim3d/cli
-npx vim3d-cli render catalog/people/person.vim3d --frames 0-0 --out out
+npm install -g vim3d
+vim3d render catalog/people/person.vim3d --frames 0-0 --out out
 ```
 
-Rendering needs Chrome or Chromium (`--browser <executable>` if it is not found). `npx vim3d-cli check <scene>`
+Rendering needs Chrome or Chromium (`--browser <executable>` if it is not found). `vim3d check <scene>`
 says what is wrong with a scene.
 
 ## Example scenes
@@ -140,7 +140,7 @@ Every kind of every asset. Each package's page says what each setting does.
 
 ### Vehicles
 
-[The page](https://github.com/vim3d/vim3d/blob/master/docs/vehicles/README.md) · 11 pictures
+[The page](https://github.com/vim3d/vim3d/blob/master/docs/vehicles/README.md) · 12 pictures
 
 <table>
   <tr>
@@ -151,14 +151,15 @@ Every kind of every asset. Each package's page says what each setting does.
   <tr>
     <td align="center" width="33%"><a href="catalog/vehicles/car-5.vim3d"><img src="catalog/vehicles/car-5.jpg" alt="car-5" width="280" /></a><br /><sub><code>car-5</code></sub></td>
     <td align="center" width="33%"><a href="catalog/vehicles/car-livery.vim3d"><img src="catalog/vehicles/car-livery.jpg" alt="car-livery" width="280" /></a><br /><sub><code>car-livery</code></sub></td>
-    <td align="center" width="33%"><a href="catalog/vehicles/car-tinted.vim3d"><img src="catalog/vehicles/car-tinted.jpg" alt="car-tinted" width="280" /></a><br /><sub><code>car-tinted</code></sub></td>
+    <td align="center" width="33%"><a href="catalog/vehicles/car-people.vim3d"><img src="catalog/vehicles/car-people.jpg" alt="car-people" width="280" /></a><br /><sub><code>car-people</code></sub></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="catalog/vehicles/car-tinted.vim3d"><img src="catalog/vehicles/car-tinted.jpg" alt="car-tinted" width="280" /></a><br /><sub><code>car-tinted</code></sub></td>
     <td align="center" width="33%"><a href="catalog/vehicles/car.vim3d"><img src="catalog/vehicles/car.jpg" alt="car" width="280" /></a><br /><sub><code>car</code></sub></td>
     <td align="center" width="33%"><a href="catalog/vehicles/motorcycle.vim3d"><img src="catalog/vehicles/motorcycle.jpg" alt="motorcycle" width="280" /></a><br /><sub><code>motorcycle</code></sub></td>
-    <td align="center" width="33%"><a href="catalog/vehicles/tram-2.vim3d"><img src="catalog/vehicles/tram-2.jpg" alt="tram-2" width="280" /></a><br /><sub><code>tram-2</code></sub></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="catalog/vehicles/tram-2.vim3d"><img src="catalog/vehicles/tram-2.jpg" alt="tram-2" width="280" /></a><br /><sub><code>tram-2</code></sub></td>
     <td align="center" width="33%"><a href="catalog/vehicles/tram-3.vim3d"><img src="catalog/vehicles/tram-3.jpg" alt="tram-3" width="280" /></a><br /><sub><code>tram-3</code></sub></td>
     <td align="center" width="33%"><a href="catalog/vehicles/tram.vim3d"><img src="catalog/vehicles/tram.jpg" alt="tram" width="280" /></a><br /><sub><code>tram</code></sub></td>
   </tr>

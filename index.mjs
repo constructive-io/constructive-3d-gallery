@@ -25,11 +25,11 @@ They are kept here, and not with the software, so that the software stays small 
 ## Render one yourself
 
 \`\`\`sh
-npm install @vim3d/cli
-npx vim3d-cli render catalog/people/person.vim3d --frames 0-0 --out out
+npm install -g vim3d
+vim3d render catalog/people/person.vim3d --frames 0-0 --out out
 \`\`\`
 
-Rendering needs Chrome or Chromium (\`--browser <executable>\` if it is not found). \`npx vim3d-cli check <scene>\`
+Rendering needs Chrome or Chromium (\`--browser <executable>\` if it is not found). \`vim3d check <scene>\`
 says what is wrong with a scene.
 
 ## Example scenes

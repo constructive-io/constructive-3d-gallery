@@ -1,0 +1,96 @@
+vim3d 2
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T15:30:00-07:00
+include skies/fair.vim3d
+view transform agx
+display none
+
+# geo:car with `people 4`: a driver and who else there are seats for: convertible, sedan, taxi, pickup, from left to right.
+
+s Cam0
+position 0 3 19
+camera lookat 0 0.7 0
+fovy 21
+zfar 4000
+
+node /geo/ground geo:pattern
+set kind concrete
+set width 600
+set depth 600
+add geo
+name ground
+position 0 -0.03 0
+connect /geo/ground/geometry /obj/ground/geometry
+
+node /geo/car-convertible geo:car
+set kind convertible
+set people 4
+set seed 3
+set glass clear
+add geo
+name car-convertible
+position -7.5 0 0
+rotate -38 0 1 0
+connect /geo/car-convertible/geometry /obj/car-convertible/geometry
+add geo
+name car-convertible-glass
+position -7.5 0 0
+rotate -38 0 1 0
+diffuse 1 1 1 0.25
+roughness 0.2
+connect /geo/car-convertible/glass /obj/car-convertible-glass/geometry
+
+node /geo/car-sedan geo:car
+set kind sedan
+set people 4
+set seed 3
+set glass clear
+add geo
+name car-sedan
+position -2.5 0 0
+rotate -38 0 1 0
+connect /geo/car-sedan/geometry /obj/car-sedan/geometry
+add geo
+name car-sedan-glass
+position -2.5 0 0
+rotate -38 0 1 0
+diffuse 1 1 1 0.25
+roughness 0.2
+connect /geo/car-sedan/glass /obj/car-sedan-glass/geometry
+
+node /geo/car-taxi geo:car
+set kind taxi
+set people 4
+set seed 3
+set glass clear
+add geo
+name car-taxi
+position 2.5 0 0
+rotate -38 0 1 0
+connect /geo/car-taxi/geometry /obj/car-taxi/geometry
+add geo
+name car-taxi-glass
+position 2.5 0 0
+rotate -38 0 1 0
+diffuse 1 1 1 0.25
+roughness 0.2
+connect /geo/car-taxi/glass /obj/car-taxi-glass/geometry
+
+node /geo/car-pickup geo:car
+set kind pickup
+set people 4
+set seed 3
+set glass clear
+add geo
+name car-pickup
+position 7.5 0 0
+rotate -38 0 1 0
+connect /geo/car-pickup/geometry /obj/car-pickup/geometry
+add geo
+name car-pickup-glass
+position 7.5 0 0
+rotate -38 0 1 0
+diffuse 1 1 1 0.25
+roughness 0.2
+connect /geo/car-pickup/glass /obj/car-pickup-glass/geometry
