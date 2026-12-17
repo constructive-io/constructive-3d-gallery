@@ -6,7 +6,7 @@ include skies/fair.vim3d
 view transform agx
 display none
 
-# geo:lamp: acorn, lantern, globe, twin, crook, cobra, modern, path, from left to right.
+# geo:lamp: acorn, lantern, globe, twin, triple, crook, cobra, modern, path, from left to right.
 
 s Cam0
 position 0 5 20.5
@@ -27,12 +27,12 @@ node /geo/lamp-acorn geo:lamp
 set kind acorn
 add geo
 name lamp-acorn
-position -10.5 0 0
+position -12 0 0
 rotate 90 0 1 0
 connect /geo/lamp-acorn/geometry /obj/lamp-acorn/geometry
 add geo
 name lamp-acorn-light
-position -10.5 0 0
+position -12 0 0
 rotate 90 0 1 0
 emission 2.4 2.1 1.4 1
 connect /geo/lamp-acorn/lantern /obj/lamp-acorn-light/geometry
@@ -41,12 +41,12 @@ node /geo/lamp-lantern geo:lamp
 set kind lantern
 add geo
 name lamp-lantern
-position -7.5 0 0
+position -9 0 0
 rotate 90 0 1 0
 connect /geo/lamp-lantern/geometry /obj/lamp-lantern/geometry
 add geo
 name lamp-lantern-light
-position -7.5 0 0
+position -9 0 0
 rotate 90 0 1 0
 emission 2.4 2.1 1.4 1
 connect /geo/lamp-lantern/lantern /obj/lamp-lantern-light/geometry
@@ -55,12 +55,12 @@ node /geo/lamp-globe geo:lamp
 set kind globe
 add geo
 name lamp-globe
-position -4.5 0 0
+position -6 0 0
 rotate 90 0 1 0
 connect /geo/lamp-globe/geometry /obj/lamp-globe/geometry
 add geo
 name lamp-globe-light
-position -4.5 0 0
+position -6 0 0
 rotate 90 0 1 0
 emission 2.4 2.1 1.4 1
 connect /geo/lamp-globe/lantern /obj/lamp-globe-light/geometry
@@ -69,26 +69,40 @@ node /geo/lamp-twin geo:lamp
 set kind twin
 add geo
 name lamp-twin
-position -1.5 0 0
+position -3 0 0
 rotate 90 0 1 0
 connect /geo/lamp-twin/geometry /obj/lamp-twin/geometry
 add geo
 name lamp-twin-light
-position -1.5 0 0
+position -3 0 0
 rotate 90 0 1 0
 emission 2.4 2.1 1.4 1
 connect /geo/lamp-twin/lantern /obj/lamp-twin-light/geometry
+
+node /geo/lamp-triple geo:lamp
+set kind triple
+add geo
+name lamp-triple
+position 0 0 0
+rotate 90 0 1 0
+connect /geo/lamp-triple/geometry /obj/lamp-triple/geometry
+add geo
+name lamp-triple-light
+position 0 0 0
+rotate 90 0 1 0
+emission 2.4 2.1 1.4 1
+connect /geo/lamp-triple/lantern /obj/lamp-triple-light/geometry
 
 node /geo/lamp-crook geo:lamp
 set kind crook
 add geo
 name lamp-crook
-position 1.5 0 0
+position 3 0 0
 rotate 90 0 1 0
 connect /geo/lamp-crook/geometry /obj/lamp-crook/geometry
 add geo
 name lamp-crook-light
-position 1.5 0 0
+position 3 0 0
 rotate 90 0 1 0
 emission 2.4 2.1 1.4 1
 connect /geo/lamp-crook/lantern /obj/lamp-crook-light/geometry
@@ -97,12 +111,12 @@ node /geo/lamp-cobra geo:lamp
 set kind cobra
 add geo
 name lamp-cobra
-position 4.5 0 0
+position 6 0 0
 rotate 90 0 1 0
 connect /geo/lamp-cobra/geometry /obj/lamp-cobra/geometry
 add geo
 name lamp-cobra-light
-position 4.5 0 0
+position 6 0 0
 rotate 90 0 1 0
 emission 2.4 2.1 1.4 1
 connect /geo/lamp-cobra/lantern /obj/lamp-cobra-light/geometry
@@ -111,12 +125,12 @@ node /geo/lamp-modern geo:lamp
 set kind modern
 add geo
 name lamp-modern
-position 7.5 0 0
+position 9 0 0
 rotate 90 0 1 0
 connect /geo/lamp-modern/geometry /obj/lamp-modern/geometry
 add geo
 name lamp-modern-light
-position 7.5 0 0
+position 9 0 0
 rotate 90 0 1 0
 emission 2.4 2.1 1.4 1
 connect /geo/lamp-modern/lantern /obj/lamp-modern-light/geometry
@@ -125,12 +139,12 @@ node /geo/lamp-path geo:lamp
 set kind path
 add geo
 name lamp-path
-position 10.5 0 0
+position 12 0 0
 rotate 90 0 1 0
 connect /geo/lamp-path/geometry /obj/lamp-path/geometry
 add geo
 name lamp-path-light
-position 10.5 0 0
+position 12 0 0
 rotate 90 0 1 0
 emission 2.4 2.1 1.4 1
 connect /geo/lamp-path/lantern /obj/lamp-path-light/geometry
