@@ -28,13 +28,13 @@ add geo
 name sea
 connect /geo/sea/geometry /obj/sea/geometry
 
-# The same sea to the horizon, lying under its troughs: at that distance its waves are too small to build.
+# The same sea to the horizon, lying under the near one's troughs. Cut this coarsely none of its waves is built: at
+# that distance they are too small to see as shape, and are drawn as a rougher mirror.
 add /geo/far water
 set kind sea
 set width 16000
 set depth 16000
 set cuts 8
-set calm 0
 add geo
 name far
 position 0 -2.2 0
