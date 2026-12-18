@@ -19,6 +19,7 @@ fovy 40
 zfar 4000
 
 add /geo/ground surfacePattern
+set realism fine
 set kind concrete
 set width 600
 set depth 600
@@ -28,6 +29,7 @@ position 0 -0.03 0
 connect /geo/ground/geometry /obj/ground/geometry
 
 add /geo/row buildingRow
+set realism fine
 set count 9
 set seed 4
 add geo

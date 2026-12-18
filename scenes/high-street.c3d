@@ -21,6 +21,7 @@ fovy 44
 zfar 4000
 
 add /geo/ground surfacePattern
+set realism fine
 set kind concrete
 set width 600
 set depth 600
@@ -30,6 +31,7 @@ position 0 -0.03 0
 connect /geo/ground/geometry /obj/ground/geometry
 
 add /geo/street street
+set realism fine
 set kind main
 set length 110
 set people 0.8
@@ -47,6 +49,7 @@ light intensity 50
 connect /geo/street/lamps /obj/lights/points
 
 add /geo/tree plant
+set realism fine
 set kind tree
 set height 6
 set spread 3.6
@@ -61,6 +64,7 @@ connect /geo/trees/geometry /obj/trees/geometry
 
 # A row of houses stands along x, its fronts to +z. One row faces the street from each side.
 add /geo/north buildingRow
+set realism fine
 set count 14
 set seed 4
 add geo
@@ -75,6 +79,7 @@ roughness 0.08
 connect /geo/north/glass /obj/north-glass/geometry
 
 add /geo/south buildingRow
+set realism fine
 set count 14
 set seed 9
 add geo

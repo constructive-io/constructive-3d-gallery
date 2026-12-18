@@ -22,6 +22,7 @@ fovy 38
 zfar 4000
 
 add /geo/ground surfacePattern
+set realism fine
 set kind concrete
 set width 600
 set depth 600
@@ -31,6 +32,7 @@ position 0 -0.03 0
 connect /geo/ground/geometry /obj/ground/geometry
 
 add /geo/lawn lawn
+set realism fine
 set kind lawn
 set width 30
 set depth 20
@@ -39,6 +41,7 @@ name lawn
 connect /geo/lawn/geometry /obj/lawn/geometry
 
 add /geo/hedge hedge
+set realism fine
 set kind box
 set path [[-3, 10.4], [-15.4, 10.4], [-15.4, -10.4], [15.4, -10.4], [15.4, 10.4], [3, 10.4]]
 add geo
@@ -76,6 +79,7 @@ connect /geo/flowers/geometry /obj/flowers-2/geometry
 
 # One tree in blossom is made; it stands at the four corners.
 add /geo/tree plant
+set realism fine
 set kind blossom
 set height 5
 set detail image
@@ -101,6 +105,7 @@ connect /geo/tree/geometry /obj/tree-4/geometry
 
 # One bench is made; it stands in four places, facing the roses.
 add /geo/bench bench
+set realism fine
 set kind park
 add geo
 name bench-1
@@ -163,6 +168,7 @@ connect /geo/walker/geometry /obj/walker/geometry
 
 # A street along the front, and houses on the far side and one end.
 add /geo/street street
+set realism fine
 set kind residential
 set length 120
 add geo
@@ -176,6 +182,7 @@ emission 1.6 1.5 1.2 1
 connect /geo/street/lanterns /obj/lanterns/geometry
 
 add /geo/far buildingRow
+set realism fine
 set count 13
 set seed 6
 add geo
@@ -190,6 +197,7 @@ roughness 0.08
 connect /geo/far/glass /obj/far-glass/geometry
 
 add /geo/end buildingRow
+set realism fine
 set count 6
 set seed 2
 add geo

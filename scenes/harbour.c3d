@@ -31,6 +31,7 @@ position 0 -0.6 -216
 connect /geo/water/geometry /obj/water/geometry
 
 add /geo/quay surfacePattern
+set realism fine
 set kind stone
 set width 500
 set depth 120
@@ -41,6 +42,7 @@ connect /geo/quay/geometry /obj/quay/geometry
 
 # The walk along the water: a path with lamps and benches, and people on it.
 add /geo/walk street
+set realism fine
 set kind path
 set length 140
 set people 0.9
@@ -55,6 +57,7 @@ emission 3 2.6 1.8 1
 connect /geo/walk/lanterns /obj/walk-lanterns/geometry
 
 add /geo/street street
+set realism fine
 set kind streetcar
 set length 140
 set people 0.6
@@ -69,6 +72,7 @@ emission 3 2.6 1.8 1
 connect /geo/street/lanterns /obj/lanterns/geometry
 
 add /geo/houses buildingRow
+set realism fine
 set count 16
 set seed 12
 add geo
@@ -86,6 +90,7 @@ connect /geo/houses/glass /obj/glass/geometry
 
 # One palm is made; it stands in six places.
 add /geo/palm plant
+set realism fine
 set kind palm
 set height 9
 add geo

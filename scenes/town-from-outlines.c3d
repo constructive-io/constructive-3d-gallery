@@ -20,6 +20,7 @@ fovy 36
 zfar 4000
 
 add /geo/ground surfacePattern
+set realism fine
 set kind asphalt
 set width 800
 set depth 800
@@ -29,6 +30,7 @@ position 0 -0.03 0
 connect /geo/ground/geometry /obj/ground/geometry
 
 add /geo/blocks cityBlocks
+set realism fine
 set seed 3
 # Every part of a building near the camera, flat panels for the rest: only the one that is needed is made.
 set detail auto
