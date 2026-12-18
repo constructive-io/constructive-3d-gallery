@@ -29,20 +29,21 @@ In `street-in-motion` one line, `expr /geo/street/time "$T"`, sets the street's 
 <table>
   <tr>
     <td align="center" width="33%"><a href="scenes/after-rain.c3d"><img src="scenes/after-rain.jpg" alt="A street after rain" width="280" /></a><br /><sub>A street after rain · <code>after-rain</code></sub></td>
-    <td align="center" width="33%"><a href="scenes/city-at-night.c3d"><img src="scenes/city-at-night.jpg" alt="city-at-night" width="280" /></a><br /><sub>city-at-night · <code>city-at-night</code></sub></td>
-    <td align="center" width="33%"><a href="scenes/harbour-in-fog.c3d"><img src="scenes/harbour-in-fog.jpg" alt="A harbour in fog" width="280" /></a><br /><sub>A harbour in fog · <code>harbour-in-fog</code></sub></td>
+    <td align="center" width="33%"><a href="scenes/beach.c3d"><img src="scenes/beach.jpg" alt="A beach: the sea coming in to a shore" width="280" /></a><br /><sub>A beach: the sea coming in to a shore · <code>beach</code></sub></td>
+    <td align="center" width="33%"><a href="scenes/city-at-night.c3d"><img src="scenes/city-at-night.jpg" alt="A town after dark" width="280" /></a><br /><sub>A town after dark · <code>city-at-night</code></sub></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="scenes/harbour-in-fog.c3d"><img src="scenes/harbour-in-fog.jpg" alt="A harbour in fog" width="280" /></a><br /><sub>A harbour in fog · <code>harbour-in-fog</code></sub></td>
     <td align="center" width="33%"><a href="scenes/harbour.c3d"><img src="scenes/harbour.jpg" alt="A harbour town" width="280" /></a><br /><sub>A harbour town · <code>harbour</code></sub></td>
     <td align="center" width="33%"><a href="scenes/high-street.c3d"><img src="scenes/high-street.jpg" alt="A high street at dusk" width="280" /></a><br /><sub>A high street at dusk · <code>high-street</code></sub></td>
-    <td align="center" width="33%"><a href="scenes/lit-windows.c3d"><img src="scenes/lit-windows.jpg" alt="Lit windows after dark" width="280" /></a><br /><sub>Lit windows after dark · <code>lit-windows</code></sub></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="scenes/lit-windows.c3d"><img src="scenes/lit-windows.jpg" alt="Lit windows after dark" width="280" /></a><br /><sub>Lit windows after dark · <code>lit-windows</code></sub></td>
     <td align="center" width="33%"><a href="scenes/sea-at-dusk.c3d"><img src="scenes/sea-at-dusk.jpg" alt="The open sea at dusk" width="280" /></a><br /><sub>The open sea at dusk · <code>sea-at-dusk</code></sub></td>
     <td align="center" width="33%"><a href="scenes/square.c3d"><img src="scenes/square.jpg" alt="A garden square" width="280" /></a><br /><sub>A garden square · <code>square</code></sub></td>
-    <td align="center" width="33%"><a href="scenes/street-in-motion.c3d"><img src="scenes/street-in-motion.jpg" alt="A street in motion" width="280" /></a><br /><sub>A street in motion · <code>street-in-motion</code></sub></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="scenes/street-in-motion.c3d"><img src="scenes/street-in-motion.jpg" alt="A street in motion" width="280" /></a><br /><sub>A street in motion · <code>street-in-motion</code></sub></td>
     <td align="center" width="33%"><a href="scenes/town-from-outlines.c3d"><img src="scenes/town-from-outlines.jpg" alt="A town from outlines" width="280" /></a><br /><sub>A town from outlines · <code>town-from-outlines</code></sub></td>
     <td align="center" width="33%"><a href="scenes/town-in-fog.c3d"><img src="scenes/town-in-fog.jpg" alt="A town in fog" width="280" /></a><br /><sub>A town in fog · <code>town-in-fog</code></sub></td>
   </tr>
@@ -427,7 +428,7 @@ Every kind of every asset. Each package's page says what each setting does.
 
 ### Skies, clouds, water and surfaces
 
-[The page](https://github.com/constructive-io/constructive-3d/blob/main/docs/patterns/README.md) · 38 pictures
+[The page](https://github.com/constructive-io/constructive-3d/blob/main/docs/patterns/README.md) · 40 pictures
 
 <table>
   <tr>
@@ -457,42 +458,46 @@ Every kind of every asset. Each package's page says what each setting does.
   </tr>
   <tr>
     <td align="center" width="33%"><a href="catalog/patterns/patterns-3.c3d"><img src="catalog/patterns/patterns-3.jpg" alt="patterns-3" width="280" /></a><br /><sub><code>patterns-3</code></sub></td>
+    <td align="center" width="33%"><a href="catalog/patterns/patterns-4.c3d"><img src="catalog/patterns/patterns-4.jpg" alt="patterns-4" width="280" /></a><br /><sub><code>patterns-4</code></sub></td>
     <td align="center" width="33%"><a href="catalog/patterns/sky-broken-at-dawn.c3d"><img src="catalog/patterns/sky-broken-at-dawn.jpg" alt="sky-broken-at-dawn" width="280" /></a><br /><sub><code>sky-broken-at-dawn</code></sub></td>
-    <td align="center" width="33%"><a href="catalog/patterns/sky-broken.c3d"><img src="catalog/patterns/sky-broken.jpg" alt="sky-broken" width="280" /></a><br /><sub><code>sky-broken</code></sub></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="catalog/patterns/sky-broken.c3d"><img src="catalog/patterns/sky-broken.jpg" alt="sky-broken" width="280" /></a><br /><sub><code>sky-broken</code></sub></td>
     <td align="center" width="33%"><a href="catalog/patterns/sky-clear.c3d"><img src="catalog/patterns/sky-clear.jpg" alt="sky-clear" width="280" /></a><br /><sub><code>sky-clear</code></sub></td>
     <td align="center" width="33%"><a href="catalog/patterns/sky-fair-at-night.c3d"><img src="catalog/patterns/sky-fair-at-night.jpg" alt="sky-fair-at-night" width="280" /></a><br /><sub><code>sky-fair-at-night</code></sub></td>
-    <td align="center" width="33%"><a href="catalog/patterns/sky-fair.c3d"><img src="catalog/patterns/sky-fair.jpg" alt="sky-fair" width="280" /></a><br /><sub><code>sky-fair</code></sub></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="catalog/patterns/sky-fair.c3d"><img src="catalog/patterns/sky-fair.jpg" alt="sky-fair" width="280" /></a><br /><sub><code>sky-fair</code></sub></td>
     <td align="center" width="33%"><a href="catalog/patterns/sky-fog.c3d"><img src="catalog/patterns/sky-fog.jpg" alt="sky-fog" width="280" /></a><br /><sub><code>sky-fog</code></sub></td>
     <td align="center" width="33%"><a href="catalog/patterns/sky-hazy.c3d"><img src="catalog/patterns/sky-hazy.jpg" alt="sky-hazy" width="280" /></a><br /><sub><code>sky-hazy</code></sub></td>
-    <td align="center" width="33%"><a href="catalog/patterns/sky-mackerel-at-dusk.c3d"><img src="catalog/patterns/sky-mackerel-at-dusk.jpg" alt="sky-mackerel-at-dusk" width="280" /></a><br /><sub><code>sky-mackerel-at-dusk</code></sub></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="catalog/patterns/sky-mackerel-at-dusk.c3d"><img src="catalog/patterns/sky-mackerel-at-dusk.jpg" alt="sky-mackerel-at-dusk" width="280" /></a><br /><sub><code>sky-mackerel-at-dusk</code></sub></td>
     <td align="center" width="33%"><a href="catalog/patterns/sky-mackerel.c3d"><img src="catalog/patterns/sky-mackerel.jpg" alt="sky-mackerel" width="280" /></a><br /><sub><code>sky-mackerel</code></sub></td>
     <td align="center" width="33%"><a href="catalog/patterns/sky-mist.c3d"><img src="catalog/patterns/sky-mist.jpg" alt="sky-mist" width="280" /></a><br /><sub><code>sky-mist</code></sub></td>
-    <td align="center" width="33%"><a href="catalog/patterns/sky-overcast.c3d"><img src="catalog/patterns/sky-overcast.jpg" alt="sky-overcast" width="280" /></a><br /><sub><code>sky-overcast</code></sub></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="catalog/patterns/sky-overcast.c3d"><img src="catalog/patterns/sky-overcast.jpg" alt="sky-overcast" width="280" /></a><br /><sub><code>sky-overcast</code></sub></td>
     <td align="center" width="33%"><a href="catalog/patterns/sky-rain.c3d"><img src="catalog/patterns/sky-rain.jpg" alt="sky-rain" width="280" /></a><br /><sub><code>sky-rain</code></sub></td>
     <td align="center" width="33%"><a href="catalog/patterns/sky-storm.c3d"><img src="catalog/patterns/sky-storm.jpg" alt="sky-storm" width="280" /></a><br /><sub><code>sky-storm</code></sub></td>
-    <td align="center" width="33%"><a href="catalog/patterns/water-harbour.c3d"><img src="catalog/patterns/water-harbour.jpg" alt="water-harbour" width="280" /></a><br /><sub><code>water-harbour</code></sub></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="catalog/patterns/water-harbour.c3d"><img src="catalog/patterns/water-harbour.jpg" alt="water-harbour" width="280" /></a><br /><sub><code>water-harbour</code></sub></td>
     <td align="center" width="33%"><a href="catalog/patterns/water-lake.c3d"><img src="catalog/patterns/water-lake.jpg" alt="water-lake" width="280" /></a><br /><sub><code>water-lake</code></sub></td>
     <td align="center" width="33%"><a href="catalog/patterns/water-pond.c3d"><img src="catalog/patterns/water-pond.jpg" alt="water-pond" width="280" /></a><br /><sub><code>water-pond</code></sub></td>
-    <td align="center" width="33%"><a href="catalog/patterns/water-pool.c3d"><img src="catalog/patterns/water-pool.jpg" alt="water-pool" width="280" /></a><br /><sub><code>water-pool</code></sub></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="catalog/patterns/water-pool.c3d"><img src="catalog/patterns/water-pool.jpg" alt="water-pool" width="280" /></a><br /><sub><code>water-pool</code></sub></td>
     <td align="center" width="33%"><a href="catalog/patterns/water-river.c3d"><img src="catalog/patterns/water-river.jpg" alt="water-river" width="280" /></a><br /><sub><code>water-river</code></sub></td>
     <td align="center" width="33%"><a href="catalog/patterns/water-sea-wind-18.c3d"><img src="catalog/patterns/water-sea-wind-18.jpg" alt="water-sea-wind-18" width="280" /></a><br /><sub><code>water-sea-wind-18</code></sub></td>
-    <td align="center" width="33%"><a href="catalog/patterns/water-sea-wind-3.c3d"><img src="catalog/patterns/water-sea-wind-3.jpg" alt="water-sea-wind-3" width="280" /></a><br /><sub><code>water-sea-wind-3</code></sub></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="catalog/patterns/water-sea-wind-3.c3d"><img src="catalog/patterns/water-sea-wind-3.jpg" alt="water-sea-wind-3" width="280" /></a><br /><sub><code>water-sea-wind-3</code></sub></td>
     <td align="center" width="33%"><a href="catalog/patterns/water-sea-wind-9.c3d"><img src="catalog/patterns/water-sea-wind-9.jpg" alt="water-sea-wind-9" width="280" /></a><br /><sub><code>water-sea-wind-9</code></sub></td>
     <td align="center" width="33%"><a href="catalog/patterns/water-sea.c3d"><img src="catalog/patterns/water-sea.jpg" alt="water-sea" width="280" /></a><br /><sub><code>water-sea</code></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="33%"><a href="catalog/patterns/water-shore.c3d"><img src="catalog/patterns/water-shore.jpg" alt="water-shore" width="280" /></a><br /><sub><code>water-shore</code></sub></td>
   </tr>
 </table>
 

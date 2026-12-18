@@ -8,20 +8,20 @@ world sun on
 view transform agx
 display none
 
-# patterns-3, from left to right: grass; rust; fabric; checker.
+# patterns-3, from left to right: grass; rust; fabric; rock; bark.
 
 s Cam0
-position 5.25 5.106 2.66
-camera lookat 5.25 -0.035 0.09
+position 6.6 6.313 3.242
+camera lookat 6.6 -0.026 0.073
 fovy 30
 
 add /geo/ground box
-set width 63
+set width 80
 set height 0.1
-set depth 63
+set depth 80
 add geo
 name ground
-position 5.25 -0.05 0
+position 6.6 -0.05 0
 diffuse 0.62 0.6 0.55 1
 connect /geo/ground/geometry /obj/ground/geometry
 
@@ -59,7 +59,7 @@ roughness 0.85
 connect /geo/a2/geometry /obj/a2/geometry
 
 add /geo/a3 c3d::surfacePattern
-set kind "checker"
+set kind "rock"
 set width 2.4
 set depth 2.4
 set resolution 256
@@ -68,3 +68,14 @@ name a3
 position 9.3 0.01 0
 roughness 0.85
 connect /geo/a3/geometry /obj/a3/geometry
+
+add /geo/a4 c3d::surfacePattern
+set kind "bark"
+set width 2.4
+set depth 2.4
+set resolution 256
+add geo
+name a4
+position 12 0.01 0
+roughness 0.85
+connect /geo/a4/geometry /obj/a4/geometry

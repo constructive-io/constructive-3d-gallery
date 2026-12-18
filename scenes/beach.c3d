@@ -1,0 +1,93 @@
+# A beach late in the afternoon: a sea raised by a fresh wind comes in over sand that shelves to the shore.
+# The waves shorten, turn to lie along the beach, grow, and break; the swash runs up the sand and drains back.
+
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T18:40:00-07:00
+include skies/fair.c3d
+view transform agx
+view look film
+display none
+
+s Cam0
+position -46 5.5 121
+camera lookat 20 1.5 66
+fovy 46
+zfar 8000
+
+# The beach is the scene's own ground: it lies just under the water's level and stops at the waterline.
+add /geo/sand surfacePattern
+set realism fine
+set kind sand
+set params {"rippled": 0.35, "ripples": 14}
+set width 1200
+set depth 252
+add geo
+name sand
+position 0 -0.05 220
+connect /geo/sand/geometry /obj/sand/geometry
+
+# The sea: its waves are those a wind of 8 metres a second raises, and its south edge is the shore.
+add /geo/sea water
+set kind sea
+set windSpeed 8
+set wind 75
+set width 800
+set depth 600
+set cuts 256
+set shore south
+set slope 0.035
+add geo
+name sea
+position 0 0 -200
+connect /geo/sea/geometry /obj/sea/geometry
+
+# One palm is made; it stands in five places up the beach.
+add /geo/palm plant
+set realism fine
+set kind palm
+set height 9
+add geo
+name palm-1
+position 34 0 112
+rotate 67 0 1 0
+connect /geo/palm/geometry /obj/palm-1/geometry
+add geo
+name palm-2
+position 52 0 108
+rotate 134 0 1 0
+connect /geo/palm/geometry /obj/palm-2/geometry
+add geo
+name palm-3
+position 74 0 111
+rotate 201 0 1 0
+connect /geo/palm/geometry /obj/palm-3/geometry
+add geo
+name palm-4
+position 100 0 106
+rotate 268 0 1 0
+connect /geo/palm/geometry /obj/palm-4/geometry
+add geo
+name palm-5
+position 132 0 109
+rotate 335 0 1 0
+connect /geo/palm/geometry /obj/palm-5/geometry
+
+# Two people walking the waterline.
+add /geo/walker person
+set realism fine
+set pose walk
+add geo
+name walker
+position -6 0 107
+rotate 80 0 1 0
+connect /geo/walker/geometry /obj/walker/geometry
+add /geo/friend person
+set realism fine
+set kind tourist
+set pose walk
+add geo
+name friend
+position -4.9 0 108.1
+rotate 80 0 1 0
+connect /geo/friend/geometry /obj/friend/geometry
