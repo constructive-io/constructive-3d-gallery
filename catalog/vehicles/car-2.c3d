@@ -1,6 +1,3 @@
-use @constructive-3d/patterns
-use @constructive-3d/vehicles
-
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T15:30:00-07:00
@@ -8,7 +5,7 @@ include skies/fair.c3d
 view transform agx
 display none
 
-# car: suv, crossover, robotaxi, from left to right.
+# c3d::car: suv, crossover, robotaxi, from left to right.
 
 s Cam0
 position 0 2.5 15.5
@@ -25,7 +22,7 @@ name ground
 position 0 -0.03 0
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/car-suv car
+add /geo/car-suv c3d::car
 set kind suv
 set glass clear
 add geo
@@ -41,7 +38,7 @@ diffuse 1 1 1 0.25
 roughness 0.2
 connect /geo/car-suv/glass /obj/car-suv-glass/geometry
 
-add /geo/car-crossover car
+add /geo/car-crossover c3d::car
 set kind crossover
 set glass clear
 add geo
@@ -57,7 +54,7 @@ diffuse 1 1 1 0.25
 roughness 0.2
 connect /geo/car-crossover/glass /obj/car-crossover-glass/geometry
 
-add /geo/car-robotaxi car
+add /geo/car-robotaxi c3d::car
 set kind robotaxi
 set glass clear
 add geo

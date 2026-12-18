@@ -1,6 +1,3 @@
-use @constructive-3d/patterns
-use @constructive-3d/vehicles
-
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T15:30:00-07:00
@@ -8,7 +5,7 @@ include skies/fair.c3d
 view transform agx
 display none
 
-# car: muscle, pickup, van, from left to right.
+# c3d::car: muscle, pickup, van, from left to right.
 
 s Cam0
 position 0 2.5 15.5
@@ -25,7 +22,7 @@ name ground
 position 0 -0.03 0
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/car-muscle car
+add /geo/car-muscle c3d::car
 set kind muscle
 set glass clear
 add geo
@@ -41,7 +38,7 @@ diffuse 1 1 1 0.25
 roughness 0.2
 connect /geo/car-muscle/glass /obj/car-muscle-glass/geometry
 
-add /geo/car-pickup car
+add /geo/car-pickup c3d::car
 set kind pickup
 set glass clear
 add geo
@@ -57,7 +54,7 @@ diffuse 1 1 1 0.25
 roughness 0.2
 connect /geo/car-pickup/glass /obj/car-pickup-glass/geometry
 
-add /geo/car-van car
+add /geo/car-van c3d::car
 set kind van
 set glass clear
 add geo

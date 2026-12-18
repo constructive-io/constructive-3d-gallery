@@ -1,6 +1,3 @@
-use @constructive-3d/patterns
-use @constructive-3d/vehicles
-
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T15:30:00-07:00
@@ -8,7 +5,7 @@ include skies/fair.c3d
 view transform agx
 display none
 
-# tram: streetcar, from left to right.
+# c3d::tram: streetcar, from left to right.
 
 s Cam0
 position 0 4.4 25
@@ -25,7 +22,7 @@ name ground
 position 0 -0.03 0
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/tram-streetcar tram
+add /geo/tram-streetcar c3d::tram
 set kind streetcar
 add geo
 name tram-streetcar

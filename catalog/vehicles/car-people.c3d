@@ -1,6 +1,3 @@
-use @constructive-3d/patterns
-use @constructive-3d/vehicles
-
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T15:30:00-07:00
@@ -8,7 +5,7 @@ include skies/fair.c3d
 view transform agx
 display none
 
-# car with `people 4`: a driver and who else there are seats for: convertible, sedan, taxi, pickup, from left to right.
+# c3d::car with `people 4`: a driver and who else there are seats for: convertible, sedan, taxi, pickup, from left to right.
 
 s Cam0
 position 0 3 19
@@ -25,7 +22,7 @@ name ground
 position 0 -0.03 0
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/car-convertible car
+add /geo/car-convertible c3d::car
 set kind convertible
 set people 4
 set seed 3
@@ -43,7 +40,7 @@ diffuse 1 1 1 0.25
 roughness 0.2
 connect /geo/car-convertible/glass /obj/car-convertible-glass/geometry
 
-add /geo/car-sedan car
+add /geo/car-sedan c3d::car
 set kind sedan
 set people 4
 set seed 3
@@ -61,7 +58,7 @@ diffuse 1 1 1 0.25
 roughness 0.2
 connect /geo/car-sedan/glass /obj/car-sedan-glass/geometry
 
-add /geo/car-taxi car
+add /geo/car-taxi c3d::car
 set kind taxi
 set people 4
 set seed 3
@@ -79,7 +76,7 @@ diffuse 1 1 1 0.25
 roughness 0.2
 connect /geo/car-taxi/glass /obj/car-taxi-glass/geometry
 
-add /geo/car-pickup car
+add /geo/car-pickup c3d::car
 set kind pickup
 set people 4
 set seed 3

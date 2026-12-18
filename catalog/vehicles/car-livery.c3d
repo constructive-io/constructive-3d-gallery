@@ -1,6 +1,3 @@
-use @constructive-3d/patterns
-use @constructive-3d/vehicles
-
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T15:30:00-07:00
@@ -8,7 +5,7 @@ include skies/fair.c3d
 view transform agx
 display none
 
-# car, a sedan by livery: none, stripes, pinstripe, two-tone, checker, band, from left to right.
+# c3d::car, a sedan by livery: none, stripes, pinstripe, two-tone, checker, band, from left to right.
 
 s Cam0
 position 0 3 19
@@ -25,7 +22,7 @@ name ground
 position 0 -0.03 0
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/car-none car
+add /geo/car-none c3d::car
 set livery none
 set color "#a8352b"
 set bandColor "#efe9da"
@@ -43,7 +40,7 @@ diffuse 1 1 1 0.25
 roughness 0.2
 connect /geo/car-none/glass /obj/car-none-glass/geometry
 
-add /geo/car-stripes car
+add /geo/car-stripes c3d::car
 set livery stripes
 set color "#a8352b"
 set bandColor "#efe9da"
@@ -61,7 +58,7 @@ diffuse 1 1 1 0.25
 roughness 0.2
 connect /geo/car-stripes/glass /obj/car-stripes-glass/geometry
 
-add /geo/car-pinstripe car
+add /geo/car-pinstripe c3d::car
 set livery pinstripe
 set color "#a8352b"
 set bandColor "#efe9da"
@@ -79,7 +76,7 @@ diffuse 1 1 1 0.25
 roughness 0.2
 connect /geo/car-pinstripe/glass /obj/car-pinstripe-glass/geometry
 
-add /geo/car-two-tone car
+add /geo/car-two-tone c3d::car
 set livery two-tone
 set color "#a8352b"
 set bandColor "#efe9da"
@@ -97,7 +94,7 @@ diffuse 1 1 1 0.25
 roughness 0.2
 connect /geo/car-two-tone/glass /obj/car-two-tone-glass/geometry
 
-add /geo/car-checker car
+add /geo/car-checker c3d::car
 set livery checker
 set color "#a8352b"
 set bandColor "#efe9da"
@@ -115,7 +112,7 @@ diffuse 1 1 1 0.25
 roughness 0.2
 connect /geo/car-checker/glass /obj/car-checker-glass/geometry
 
-add /geo/car-band car
+add /geo/car-band c3d::car
 set livery band
 set color "#a8352b"
 set bandColor "#efe9da"

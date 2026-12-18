@@ -29,20 +29,21 @@ In `street-in-motion` one line, `expr /geo/street/time "$T"`, sets the street's 
 <table>
   <tr>
     <td align="center" width="33%"><a href="scenes/after-rain.c3d"><img src="scenes/after-rain.jpg" alt="A street after rain" width="280" /></a><br /><sub>A street after rain · <code>after-rain</code></sub></td>
+    <td align="center" width="33%"><a href="scenes/city-at-night.c3d"><img src="scenes/city-at-night.jpg" alt="city-at-night" width="280" /></a><br /><sub>city-at-night · <code>city-at-night</code></sub></td>
     <td align="center" width="33%"><a href="scenes/harbour-in-fog.c3d"><img src="scenes/harbour-in-fog.jpg" alt="A harbour in fog" width="280" /></a><br /><sub>A harbour in fog · <code>harbour-in-fog</code></sub></td>
-    <td align="center" width="33%"><a href="scenes/harbour.c3d"><img src="scenes/harbour.jpg" alt="A harbour town" width="280" /></a><br /><sub>A harbour town · <code>harbour</code></sub></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="scenes/harbour.c3d"><img src="scenes/harbour.jpg" alt="A harbour town" width="280" /></a><br /><sub>A harbour town · <code>harbour</code></sub></td>
     <td align="center" width="33%"><a href="scenes/high-street.c3d"><img src="scenes/high-street.jpg" alt="A high street at dusk" width="280" /></a><br /><sub>A high street at dusk · <code>high-street</code></sub></td>
     <td align="center" width="33%"><a href="scenes/lit-windows.c3d"><img src="scenes/lit-windows.jpg" alt="Lit windows after dark" width="280" /></a><br /><sub>Lit windows after dark · <code>lit-windows</code></sub></td>
-    <td align="center" width="33%"><a href="scenes/sea-at-dusk.c3d"><img src="scenes/sea-at-dusk.jpg" alt="The open sea at dusk" width="280" /></a><br /><sub>The open sea at dusk · <code>sea-at-dusk</code></sub></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="scenes/sea-at-dusk.c3d"><img src="scenes/sea-at-dusk.jpg" alt="The open sea at dusk" width="280" /></a><br /><sub>The open sea at dusk · <code>sea-at-dusk</code></sub></td>
     <td align="center" width="33%"><a href="scenes/square.c3d"><img src="scenes/square.jpg" alt="A garden square" width="280" /></a><br /><sub>A garden square · <code>square</code></sub></td>
     <td align="center" width="33%"><a href="scenes/street-in-motion.c3d"><img src="scenes/street-in-motion.jpg" alt="A street in motion" width="280" /></a><br /><sub>A street in motion · <code>street-in-motion</code></sub></td>
-    <td align="center" width="33%"><a href="scenes/town-from-outlines.c3d"><img src="scenes/town-from-outlines.jpg" alt="A town from outlines" width="280" /></a><br /><sub>A town from outlines · <code>town-from-outlines</code></sub></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="scenes/town-from-outlines.c3d"><img src="scenes/town-from-outlines.jpg" alt="A town from outlines" width="280" /></a><br /><sub>A town from outlines · <code>town-from-outlines</code></sub></td>
     <td align="center" width="33%"><a href="scenes/town-in-fog.c3d"><img src="scenes/town-in-fog.jpg" alt="A town in fog" width="280" /></a><br /><sub>A town in fog · <code>town-in-fog</code></sub></td>
   </tr>
 </table>
@@ -274,7 +275,7 @@ Every kind of every asset. Each package's page says what each setting does.
 
 ### Buildings
 
-[The page](https://github.com/constructive-io/constructive-3d/blob/main/docs/buildings/README.md) · 54 pictures
+[The page](https://github.com/constructive-io/constructive-3d/blob/main/docs/buildings/README.md) · 55 pictures
 
 <table>
   <tr>
@@ -366,6 +367,9 @@ Every kind of every asset. Each package's page says what each setting does.
     <td align="center" width="33%"><a href="catalog/buildings/row-shops.c3d"><img src="catalog/buildings/row-shops.jpg" alt="row-shops" width="280" /></a><br /><sub><code>row-shops</code></sub></td>
     <td align="center" width="33%"><a href="catalog/buildings/row-warehouse.c3d"><img src="catalog/buildings/row-warehouse.jpg" alt="row-warehouse" width="280" /></a><br /><sub><code>row-warehouse</code></sub></td>
     <td align="center" width="33%"><a href="catalog/buildings/row.c3d"><img src="catalog/buildings/row.jpg" alt="row" width="280" /></a><br /><sub><code>row</code></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="33%"><a href="catalog/buildings/windows-far.jpg"><img src="catalog/buildings/windows-far.jpg" alt="windows-far" width="280" /></a><br /><sub><code>windows-far</code></sub></td>
   </tr>
 </table>
 
