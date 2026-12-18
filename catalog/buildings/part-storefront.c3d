@@ -33,7 +33,7 @@ set width 7.2
 set height 3.81
 set depth 0.3
 set colors {"Wall":"#c2ae8e"}
-set parts {"Part":{"type":"storefront","wallColor":"#c2ae8e"}}
+set parts {"Part":{"type":"c3d::storefront","wallColor":"#c2ae8e"}}
 add geo
 name a0
 position 3.6 0 0
@@ -52,7 +52,7 @@ set width 8.64
 set height 3.81
 set depth 0.3
 set colors {"Wall":"#c2ae8e"}
-set parts {"Part":{"type":"storefront","wallColor":"#c2ae8e","bays":3,"awning":1.2,"color":"#2f3a52","awningColor":"#8a2f3a"}}
+set parts {"Part":{"type":"c3d::storefront","wallColor":"#c2ae8e","bays":3,"awning":1.2,"color":"#2f3a52","awningColor":"#8a2f3a"}}
 add geo
 name a1
 position 11.92 0 0
@@ -71,7 +71,7 @@ set width 7.2
 set height 3.81
 set depth 0.3
 set colors {"Wall":"#c2ae8e"}
-set parts {"Part":{"type":"storefront","wallColor":"#c2ae8e","doorAt":0.15,"recess":0.5,"color":"#274a3a"}}
+set parts {"Part":{"type":"c3d::storefront","wallColor":"#c2ae8e","doorAt":0.15,"recess":0.5,"color":"#274a3a"}}
 add geo
 name a2
 position 20.24 0 0

@@ -32,7 +32,7 @@ set rules ["Lot = extrude(3) Mass","Mass = comp { side: Wall | top: Roof }"]
 set width 8
 set depth 6
 set colors {"Wall":"#c2ae8e"}
-set parts {"Roof":{"type":"roof","wallColor":"#c2ae8e","kind":"flat"}}
+set parts {"Roof":{"type":"c3d::roof","wallColor":"#c2ae8e","kind":"flat"}}
 add geo
 name a0
 position 4 0 0
@@ -50,7 +50,7 @@ set rules ["Lot = extrude(3) Mass","Mass = comp { side: Wall | top: Roof }"]
 set width 8
 set depth 6
 set colors {"Wall":"#c2ae8e"}
-set parts {"Roof":{"type":"roof","wallColor":"#c2ae8e","kind":"hip"}}
+set parts {"Roof":{"type":"c3d::roof","wallColor":"#c2ae8e","kind":"hip"}}
 add geo
 name a1
 position 13.8 0 0
@@ -68,7 +68,7 @@ set rules ["Lot = extrude(3) Mass","Mass = comp { side: Wall | top: Roof }"]
 set width 8
 set depth 6
 set colors {"Wall":"#c2ae8e"}
-set parts {"Roof":{"type":"roof","wallColor":"#c2ae8e","kind":"gable"}}
+set parts {"Roof":{"type":"c3d::roof","wallColor":"#c2ae8e","kind":"gable"}}
 add geo
 name a2
 position 23.9 0 0
@@ -86,7 +86,7 @@ set rules ["Lot = extrude(3) Mass","Mass = comp { side: Wall | top: Roof }"]
 set width 8
 set depth 6
 set colors {"Wall":"#c2ae8e"}
-set parts {"Roof":{"type":"roof","wallColor":"#c2ae8e","kind":"shed"}}
+set parts {"Roof":{"type":"c3d::roof","wallColor":"#c2ae8e","kind":"shed"}}
 add geo
 name a3
 position 34 0 0
@@ -104,7 +104,7 @@ set rules ["Lot = extrude(3) Mass","Mass = comp { side: Wall | top: Roof }"]
 set width 8
 set depth 6
 set colors {"Wall":"#c2ae8e"}
-set parts {"Roof":{"type":"roof","wallColor":"#c2ae8e","kind":"mansard"}}
+set parts {"Roof":{"type":"c3d::roof","wallColor":"#c2ae8e","kind":"mansard"}}
 add geo
 name a4
 position 43.8 0 0
@@ -122,7 +122,7 @@ set rules ["Lot = extrude(3) Mass","Mass = comp { side: Wall | top: Roof }"]
 set width 12
 set depth 6
 set colors {"Wall":"#c2ae8e"}
-set parts {"Roof":{"type":"roof","wallColor":"#c2ae8e","kind":"hip","dormers":2,"pitch":38}}
+set parts {"Roof":{"type":"c3d::roof","wallColor":"#c2ae8e","kind":"hip","dormers":2,"pitch":38}}
 add geo
 name a5
 position 55.6 0 0

@@ -33,7 +33,7 @@ set width 5.76
 set height 1.8
 set depth 0.3
 set colors {"Wall":"#c2ae8e"}
-set parts {"Part":{"type":"cornice","color":"#f3ecd2","accentColor":"#2f6b73"}}
+set parts {"Part":{"type":"c3d::cornice","color":"#f3ecd2","accentColor":"#2f6b73"}}
 add geo
 name a0
 position 2.88 0 0
@@ -52,7 +52,7 @@ set width 5.76
 set height 1.8
 set depth 0.3
 set colors {"Wall":"#c2ae8e"}
-set parts {"Part":{"type":"cornice","pairs":1,"frieze":"swags","color":"#f3ecd2","accentColor":"#b5483c"}}
+set parts {"Part":{"type":"c3d::cornice","pairs":1,"frieze":"swags","color":"#f3ecd2","accentColor":"#b5483c"}}
 add geo
 name a1
 position 9.04 0 0
@@ -71,7 +71,7 @@ set width 5.76
 set height 1.8
 set depth 0.3
 set colors {"Wall":"#c2ae8e"}
-set parts {"Part":{"type":"cornice","scroll":0,"frieze":"discs","color":"#f3ecd2","accentColor":"#2f6b73"}}
+set parts {"Part":{"type":"c3d::cornice","scroll":0,"frieze":"discs","color":"#f3ecd2","accentColor":"#2f6b73"}}
 add geo
 name a2
 position 15.2 0 0
@@ -90,7 +90,7 @@ set width 5.76
 set height 1.8
 set depth 0.3
 set colors {"Wall":"#c2ae8e"}
-set parts {"Part":{"type":"cornice","brackets":0,"frieze":"plain","color":"#f3ecd2"}}
+set parts {"Part":{"type":"c3d::cornice","brackets":0,"frieze":"plain","color":"#f3ecd2"}}
 add geo
 name a3
 position 21.36 0 0

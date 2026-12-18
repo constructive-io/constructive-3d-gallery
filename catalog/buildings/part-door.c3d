@@ -33,7 +33,7 @@ set width 1.7
 set height 2.6
 set depth 0.3
 set colors {"Wall":"#c2ae8e"}
-set parts {"Part":{"type":"door","wallColor":"#c2ae8e","color":"#2f6b73"}}
+set parts {"Part":{"type":"c3d::door","wallColor":"#c2ae8e","color":"#2f6b73"}}
 add geo
 name a0
 position 0.85 0 0
@@ -52,7 +52,7 @@ set width 1.7
 set height 2.91
 set depth 0.3
 set colors {"Wall":"#c2ae8e"}
-set parts {"Part":{"type":"door","wallColor":"#c2ae8e","glazed":0.4,"transom":0.18,"color":"#5a2a2a"}}
+set parts {"Part":{"type":"c3d::door","wallColor":"#c2ae8e","glazed":0.4,"transom":0.18,"color":"#5a2a2a"}}
 add geo
 name a1
 position 2.95 0 0
@@ -71,7 +71,7 @@ set width 1.7
 set height 3.02
 set depth 0.3
 set colors {"Wall":"#c2ae8e"}
-set parts {"Part":{"type":"door","wallColor":"#c2ae8e","arch":0.6,"transom":0.2,"hood":0.2,"color":"#3a3352"}}
+set parts {"Part":{"type":"c3d::door","wallColor":"#c2ae8e","arch":0.6,"transom":0.2,"hood":0.2,"color":"#3a3352"}}
 add geo
 name a2
 position 5.05 0 0
@@ -90,7 +90,7 @@ set width 3.6
 set height 2.4
 set depth 0.3
 set colors {"Wall":"#c2ae8e"}
-set parts {"Part":{"type":"door","wallColor":"#c2ae8e","panels":3,"columns":4,"trim":0.09,"color":"#7d8794"}}
+set parts {"Part":{"type":"c3d::door","wallColor":"#c2ae8e","panels":3,"columns":4,"trim":0.09,"color":"#7d8794"}}
 add geo
 name a3
 position 8.1 0 0

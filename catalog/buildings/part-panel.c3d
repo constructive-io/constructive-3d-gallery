@@ -33,7 +33,7 @@ set width 1.6
 set height 1.4
 set depth 0.3
 set colors {"Wall":"#c2ae8e"}
-set parts {"Part":{"type":"wallPanel","motif":"plain","color":"#2f6b73","frameColor":"#f3ecd2","motifColor":"#d9a441"}}
+set parts {"Part":{"type":"c3d::wallPanel","motif":"plain","color":"#2f6b73","frameColor":"#f3ecd2","motifColor":"#d9a441"}}
 add geo
 name a0
 position 0.8 0 0
@@ -52,7 +52,7 @@ set width 1.6
 set height 1.4
 set depth 0.3
 set colors {"Wall":"#c2ae8e"}
-set parts {"Part":{"type":"wallPanel","motif":"diamond","color":"#2f6b73","frameColor":"#f3ecd2","motifColor":"#d9a441"}}
+set parts {"Part":{"type":"c3d::wallPanel","motif":"diamond","color":"#2f6b73","frameColor":"#f3ecd2","motifColor":"#d9a441"}}
 add geo
 name a1
 position 2.8 0 0
@@ -71,7 +71,7 @@ set width 1.6
 set height 1.4
 set depth 0.3
 set colors {"Wall":"#c2ae8e"}
-set parts {"Part":{"type":"wallPanel","motif":"sunburst","color":"#2f6b73","frameColor":"#f3ecd2","motifColor":"#d9a441"}}
+set parts {"Part":{"type":"c3d::wallPanel","motif":"sunburst","color":"#2f6b73","frameColor":"#f3ecd2","motifColor":"#d9a441"}}
 add geo
 name a2
 position 4.8 0 0
@@ -90,7 +90,7 @@ set width 1.6
 set height 1.4
 set depth 0.3
 set colors {"Wall":"#c2ae8e"}
-set parts {"Part":{"type":"wallPanel","motif":"disc","color":"#2f6b73","frameColor":"#f3ecd2","motifColor":"#d9a441"}}
+set parts {"Part":{"type":"c3d::wallPanel","motif":"disc","color":"#2f6b73","frameColor":"#f3ecd2","motifColor":"#d9a441"}}
 add geo
 name a3
 position 6.8 0 0
@@ -109,7 +109,7 @@ set width 1.6
 set height 1.4
 set depth 0.3
 set colors {"Wall":"#c2ae8e"}
-set parts {"Part":{"type":"wallPanel","motif":"cross","color":"#2f6b73","frameColor":"#f3ecd2","motifColor":"#d9a441"}}
+set parts {"Part":{"type":"c3d::wallPanel","motif":"cross","color":"#2f6b73","frameColor":"#f3ecd2","motifColor":"#d9a441"}}
 add geo
 name a4
 position 8.8 0 0

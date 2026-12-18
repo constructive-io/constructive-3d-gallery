@@ -33,7 +33,7 @@ set width 5.76
 set height 5
 set depth 0.3
 set colors {"Wall":"#c2ae8e"}
-set parts {"Part":{"type":"deck","railColor":"#f3ecd2","postColor":"#f3ecd2"}}
+set parts {"Part":{"type":"c3d::deck","railColor":"#f3ecd2","postColor":"#f3ecd2"}}
 add geo
 name a0
 position 2.88 0 0
@@ -52,7 +52,7 @@ set width 5.76
 set height 5
 set depth 0.3
 set colors {"Wall":"#c2ae8e"}
-set parts {"Part":{"type":"deck","stairs":"front","railColor":"#f3ecd2","postColor":"#f3ecd2"}}
+set parts {"Part":{"type":"c3d::deck","stairs":"front","railColor":"#f3ecd2","postColor":"#f3ecd2"}}
 add geo
 name a1
 position 9.84 0 0
@@ -71,7 +71,7 @@ set width 8.64
 set height 3.3
 set depth 0.3
 set colors {"Wall":"#c2ae8e"}
-set parts {"Part":{"type":"deck","stairs":"right","railColor":"#f3ecd2","postColor":"#f3ecd2"}}
+set parts {"Part":{"type":"c3d::deck","stairs":"right","railColor":"#f3ecd2","postColor":"#f3ecd2"}}
 add geo
 name a2
 position 18.24 0 0

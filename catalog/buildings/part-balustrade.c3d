@@ -33,7 +33,7 @@ set width 2.88
 set height 1.25
 set depth 0.3
 set colors {"Wall":"#c2ae8e"}
-set parts {"Part":{"type":"balustrade","kind":"turned","color":"#f3ecd2"}}
+set parts {"Part":{"type":"c3d::balustrade","kind":"turned","color":"#f3ecd2"}}
 add geo
 name a0
 position 1.44 0 0
@@ -52,7 +52,7 @@ set width 2.88
 set height 1.25
 set depth 0.3
 set colors {"Wall":"#c2ae8e"}
-set parts {"Part":{"type":"balustrade","kind":"square","color":"#f3ecd2"}}
+set parts {"Part":{"type":"c3d::balustrade","kind":"square","color":"#f3ecd2"}}
 add geo
 name a1
 position 4.72 0 0
@@ -71,7 +71,7 @@ set width 2.88
 set height 1.25
 set depth 0.3
 set colors {"Wall":"#c2ae8e"}
-set parts {"Part":{"type":"balustrade","kind":"spindle","color":"#f3ecd2"}}
+set parts {"Part":{"type":"c3d::balustrade","kind":"spindle","color":"#f3ecd2"}}
 add geo
 name a2
 position 8 0 0

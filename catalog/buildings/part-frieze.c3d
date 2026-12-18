@@ -33,7 +33,7 @@ set width 3.46
 set height 1.15
 set depth 0.3
 set colors {"Wall":"#c2ae8e"}
-set parts {"Part":{"type":"frieze","motif":"plain","color":"#f3ecd2","motifColor":"#2f6b73"}}
+set parts {"Part":{"type":"c3d::frieze","motif":"plain","color":"#f3ecd2","motifColor":"#2f6b73"}}
 add geo
 name a0
 position 1.73 0 0
@@ -52,7 +52,7 @@ set width 3.46
 set height 1.15
 set depth 0.3
 set colors {"Wall":"#c2ae8e"}
-set parts {"Part":{"type":"frieze","motif":"panels","color":"#f3ecd2","motifColor":"#2f6b73"}}
+set parts {"Part":{"type":"c3d::frieze","motif":"panels","color":"#f3ecd2","motifColor":"#2f6b73"}}
 add geo
 name a1
 position 5.59 0 0
@@ -71,7 +71,7 @@ set width 3.46
 set height 1.15
 set depth 0.3
 set colors {"Wall":"#c2ae8e"}
-set parts {"Part":{"type":"frieze","motif":"discs","color":"#f3ecd2","motifColor":"#2f6b73"}}
+set parts {"Part":{"type":"c3d::frieze","motif":"discs","color":"#f3ecd2","motifColor":"#2f6b73"}}
 add geo
 name a2
 position 9.45 0 0
@@ -90,7 +90,7 @@ set width 3.46
 set height 1.15
 set depth 0.3
 set colors {"Wall":"#c2ae8e"}
-set parts {"Part":{"type":"frieze","motif":"swags","color":"#f3ecd2","motifColor":"#2f6b73"}}
+set parts {"Part":{"type":"c3d::frieze","motif":"swags","color":"#f3ecd2","motifColor":"#2f6b73"}}
 add geo
 name a3
 position 13.31 0 0
@@ -109,7 +109,7 @@ set width 3.46
 set height 1.15
 set depth 0.3
 set colors {"Wall":"#c2ae8e"}
-set parts {"Part":{"type":"frieze","motif":"dentils","color":"#f3ecd2","motifColor":"#2f6b73"}}
+set parts {"Part":{"type":"c3d::frieze","motif":"dentils","color":"#f3ecd2","motifColor":"#2f6b73"}}
 add geo
 name a4
 position 17.17 0 0
@@ -128,7 +128,7 @@ set width 3.46
 set height 1.15
 set depth 0.3
 set colors {"Wall":"#c2ae8e"}
-set parts {"Part":{"type":"frieze","motif":"scallops","color":"#f3ecd2","motifColor":"#2f6b73"}}
+set parts {"Part":{"type":"c3d::frieze","motif":"scallops","color":"#f3ecd2","motifColor":"#2f6b73"}}
 add geo
 name a5
 position 21.03 0 0
@@ -147,7 +147,7 @@ set width 3.46
 set height 1.15
 set depth 0.3
 set colors {"Wall":"#c2ae8e"}
-set parts {"Part":{"type":"frieze","motif":"diamonds","color":"#f3ecd2","motifColor":"#2f6b73"}}
+set parts {"Part":{"type":"c3d::frieze","motif":"diamonds","color":"#f3ecd2","motifColor":"#2f6b73"}}
 add geo
 name a6
 position 24.89 0 0

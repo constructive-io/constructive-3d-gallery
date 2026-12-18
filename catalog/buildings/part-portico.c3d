@@ -33,7 +33,7 @@ set width 2.44
 set height 3.36
 set depth 0.3
 set colors {"Wall":"#c2ae8e"}
-set parts {"Part":{"type":"portico","color":"#f3ecd2"}}
+set parts {"Part":{"type":"c3d::portico","color":"#f3ecd2"}}
 add geo
 name a0
 position 1.22 0 0
@@ -52,7 +52,7 @@ set width 2.44
 set height 3.36
 set depth 0.3
 set colors {"Wall":"#c2ae8e"}
-set parts {"Part":{"type":"portico","round":1,"flutes":1,"capital":"corinthian","pediment":0,"dentils":1,"column":0.26,"color":"#f3ecd2","capitalColor":"#d9a441"}}
+set parts {"Part":{"type":"c3d::portico","round":1,"flutes":1,"capital":"corinthian","pediment":0,"dentils":1,"column":0.26,"color":"#f3ecd2","capitalColor":"#d9a441"}}
 add geo
 name a1
 position 4.06 0 0
@@ -71,7 +71,7 @@ set width 2.44
 set height 3.36
 set depth 0.3
 set colors {"Wall":"#c2ae8e"}
-set parts {"Part":{"type":"portico","round":1,"arch":1,"pediment":0,"balcony":0.8,"capital":"ionic","color":"#f3ecd2"}}
+set parts {"Part":{"type":"c3d::portico","round":1,"arch":1,"pediment":0,"balcony":0.8,"capital":"ionic","color":"#f3ecd2"}}
 add geo
 name a2
 position 6.9 0 0
@@ -90,7 +90,7 @@ set width 2.44
 set height 3.36
 set depth 0.3
 set colors {"Wall":"#c2ae8e"}
-set parts {"Part":{"type":"portico","spindles":0.4,"pediment":0,"balcony":0.8,"color":"#f3ecd2","accentColor":"#2f6b73"}}
+set parts {"Part":{"type":"c3d::portico","spindles":0.4,"pediment":0,"balcony":0.8,"color":"#f3ecd2","accentColor":"#2f6b73"}}
 add geo
 name a3
 position 9.74 0 0

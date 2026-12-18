@@ -31,7 +31,7 @@ add /geo/a0 buildingGrammar
 set rules ["Lot = Part"]
 set width 0.7
 set depth 0.7
-set parts {"Part":{"type":"chimney","height":2.4,"color":"#8a4f3d"}}
+set parts {"Part":{"type":"c3d::chimney","height":2.4,"color":"#8a4f3d"}}
 add geo
 name a0
 position 0.4 0 0
@@ -48,7 +48,7 @@ add /geo/a1 buildingGrammar
 set rules ["Lot = Part"]
 set width 1.4
 set depth 0.7
-set parts {"Part":{"type":"chimney","height":3,"color":"#8a4f3d"}}
+set parts {"Part":{"type":"c3d::chimney","height":3,"color":"#8a4f3d"}}
 add geo
 name a1
 position 1.95 0 0

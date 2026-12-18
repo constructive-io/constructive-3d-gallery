@@ -33,7 +33,7 @@ set width 2.3
 set height 2.91
 set depth 0.3
 set colors {"Wall":"#c2ae8e"}
-set parts {"Part":{"type":"stairs","wallColor":"#c2ae8e"}}
+set parts {"Part":{"type":"c3d::stairs","wallColor":"#c2ae8e"}}
 add geo
 name a0
 position 1.15 0 0
@@ -52,7 +52,7 @@ set width 2.3
 set height 2.91
 set depth 0.3
 set colors {"Wall":"#c2ae8e"}
-set parts {"Part":{"type":"stairs","wallColor":"#c2ae8e","balusters":1,"balusterColor":"#f3ecd2","postColor":"#f3ecd2"}}
+set parts {"Part":{"type":"c3d::stairs","wallColor":"#c2ae8e","balusters":1,"balusterColor":"#f3ecd2","postColor":"#f3ecd2"}}
 add geo
 name a1
 position 3.85 0 0
@@ -71,7 +71,7 @@ set width 2.3
 set height 2.91
 set depth 0.3
 set colors {"Wall":"#c2ae8e"}
-set parts {"Part":{"type":"stairs","wallColor":"#c2ae8e","balusters":1,"kind":"square","balusterColor":"#f3ecd2","postColor":"#f3ecd2"}}
+set parts {"Part":{"type":"c3d::stairs","wallColor":"#c2ae8e","balusters":1,"kind":"square","balusterColor":"#f3ecd2","postColor":"#f3ecd2"}}
 add geo
 name a2
 position 6.55 0 0

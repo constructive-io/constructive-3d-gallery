@@ -33,7 +33,7 @@ set width 1.7
 set height 2.7
 set depth 0.3
 set colors {"Wall":"#c2ae8e"}
-set parts {"Part":{"type":"window","wallColor":"#c2ae8e"}}
+set parts {"Part":{"type":"c3d::window","wallColor":"#c2ae8e"}}
 add geo
 name a0
 position 0.85 0 0
@@ -52,7 +52,7 @@ set width 1.7
 set height 3.4
 set depth 0.3
 set colors {"Wall":"#c2ae8e"}
-set parts {"Part":{"type":"window","wallColor":"#c2ae8e","arch":0.5,"hood":0.22,"keystone":0.14,"trim":0.12,"keyColor":"#2f6b73"}}
+set parts {"Part":{"type":"c3d::window","wallColor":"#c2ae8e","arch":0.5,"hood":0.22,"keystone":0.14,"trim":0.12,"keyColor":"#2f6b73"}}
 add geo
 name a1
 position 2.95 0 0
@@ -71,7 +71,7 @@ set width 1.7
 set height 3.2
 set depth 0.3
 set colors {"Wall":"#c2ae8e"}
-set parts {"Part":{"type":"window","wallColor":"#c2ae8e","hood":0.2,"pediment":1,"scroll":1}}
+set parts {"Part":{"type":"c3d::window","wallColor":"#c2ae8e","hood":0.2,"pediment":1,"scroll":1}}
 add geo
 name a2
 position 5.05 0 0
@@ -90,7 +90,7 @@ set width 1.7
 set height 3.4
 set depth 0.3
 set colors {"Wall":"#c2ae8e"}
-set parts {"Part":{"type":"window","wallColor":"#c2ae8e","arch":0.4,"colonnettes":0.12,"keystone":0.15,"trim":0.03,"sashColor":"#5a2a2a","capitalColor":"#d9a441"}}
+set parts {"Part":{"type":"c3d::window","wallColor":"#c2ae8e","arch":0.4,"colonnettes":0.12,"keystone":0.15,"trim":0.03,"sashColor":"#5a2a2a","capitalColor":"#d9a441"}}
 add geo
 name a3
 position 7.15 0 0
@@ -109,7 +109,7 @@ set width 3.46
 set height 3.4
 set depth 0.3
 set colors {"Wall":"#c2ae8e"}
-set parts {"Part":{"type":"window","wallColor":"#c2ae8e","rows":4,"columns":5,"arch":0.25,"trim":0,"frame":0.04}}
+set parts {"Part":{"type":"c3d::window","wallColor":"#c2ae8e","rows":4,"columns":5,"arch":0.25,"trim":0,"frame":0.04}}
 add geo
 name a4
 position 10.13 0 0
