@@ -1,0 +1,38 @@
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T16:10:00-07:00
+include skies/fair.c3d
+view transform agx
+display none
+
+# geo:bridge with a deck of truss, near a tower
+
+s Cam0
+position -150 52 58
+camera lookat -205 36 0
+fovy 40
+zfar 20000
+
+add /geo/ground geo:pattern
+set kind sand
+set width 6000
+set depth 6000
+add geo
+name ground
+position 0 -6 0
+connect /geo/ground/geometry /obj/ground/geometry
+
+add /geo/water geo:water
+set kind harbour
+set width 6000
+set depth 6000
+set cuts 160
+add geo
+name water
+connect /geo/water/geometry /obj/water/geometry
+
+add /geo/bridge-deck geo:bridge
+set deck truss
+add geo
+name bridge-deck
+connect /geo/bridge-deck/geometry /obj/bridge-deck/geometry

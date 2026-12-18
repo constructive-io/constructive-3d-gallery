@@ -1,0 +1,89 @@
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T15:30:00-07:00
+include skies/fair.c3d
+view transform agx
+display none
+
+# geo:person, one stride of a walk: travel from 0.117 to 1.283 of a stride of 1.4: step-1, step-2, step-3, step-4, step-5, step-6, from left to right.
+
+s Cam0
+position 0 1.8 11
+camera lookat 0 0.9 0
+fovy 22
+zfar 4000
+
+add /geo/ground geo:pattern
+set kind concrete
+set width 600
+set depth 600
+add geo
+name ground
+position 0 -0.03 0
+connect /geo/ground/geometry /obj/ground/geometry
+
+add /geo/person-step-1 geo:person
+set kind professional
+set pose walk
+set carries none
+set travel 0.117
+add geo
+name person-step-1
+position -3.75 0 0
+rotate 90 0 1 0
+connect /geo/person-step-1/geometry /obj/person-step-1/geometry
+
+add /geo/person-step-2 geo:person
+set kind professional
+set pose walk
+set carries none
+set travel 0.35
+add geo
+name person-step-2
+position -2.25 0 0
+rotate 90 0 1 0
+connect /geo/person-step-2/geometry /obj/person-step-2/geometry
+
+add /geo/person-step-3 geo:person
+set kind professional
+set pose walk
+set carries none
+set travel 0.583
+add geo
+name person-step-3
+position -0.75 0 0
+rotate 90 0 1 0
+connect /geo/person-step-3/geometry /obj/person-step-3/geometry
+
+add /geo/person-step-4 geo:person
+set kind professional
+set pose walk
+set carries none
+set travel 0.817
+add geo
+name person-step-4
+position 0.75 0 0
+rotate 90 0 1 0
+connect /geo/person-step-4/geometry /obj/person-step-4/geometry
+
+add /geo/person-step-5 geo:person
+set kind professional
+set pose walk
+set carries none
+set travel 1.05
+add geo
+name person-step-5
+position 2.25 0 0
+rotate 90 0 1 0
+connect /geo/person-step-5/geometry /obj/person-step-5/geometry
+
+add /geo/person-step-6 geo:person
+set kind professional
+set pose walk
+set carries none
+set travel 1.283
+add geo
+name person-step-6
+position 3.75 0 0
+rotate 90 0 1 0
+connect /geo/person-step-6/geometry /obj/person-step-6/geometry

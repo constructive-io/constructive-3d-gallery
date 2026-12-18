@@ -1,0 +1,83 @@
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T10:30:00-07:00
+world sky on
+world sky lighting on
+world sky intensity 0.7
+world sun on
+view transform agx
+display none
+
+# plant-tropical, from left to right: seed 1; seed 2; seed 3; shorter; wider; younger.
+
+s Cam0
+position 3.374 1.978 8.866
+camera lookat 6.506 0.136 -0.346
+fovy 30
+
+add /geo/ground geo:box
+set width 104
+set height 0.1
+set depth 104
+add geo
+name ground
+position 8.594 -0.05 0
+diffuse 0.62 0.6 0.55 1
+connect /geo/ground/geometry /obj/ground/geometry
+
+add /geo/a0 geo:plant
+set kind "tropical"
+set seed 1
+add geo
+name a0
+position 1.082 0 0
+roughness 0.85
+connect /geo/a0/geometry /obj/a0/geometry
+
+add /geo/a1 geo:plant
+set kind "tropical"
+set seed 2
+add geo
+name a1
+position 3.863 0 0
+roughness 0.85
+connect /geo/a1/geometry /obj/a1/geometry
+
+add /geo/a2 geo:plant
+set kind "tropical"
+set seed 3
+add geo
+name a2
+position 6.449 0 0
+roughness 0.85
+connect /geo/a2/geometry /obj/a2/geometry
+
+add /geo/a3 geo:plant
+set kind "tropical"
+set seed 1
+set height 0.84
+add geo
+name a3
+position 9.231 0 0
+roughness 0.85
+connect /geo/a3/geometry /obj/a3/geometry
+
+add /geo/a4 geo:plant
+set kind "tropical"
+set seed 1
+set spread 2.4
+add geo
+name a4
+position 12.582 0 0
+roughness 0.85
+connect /geo/a4/geometry /obj/a4/geometry
+
+add /geo/a5 geo:plant
+set kind "tropical"
+set seed 1
+set age 5
+add geo
+name a5
+position 15.815 0 0
+roughness 0.85
+connect /geo/a5/geometry /obj/a5/geometry

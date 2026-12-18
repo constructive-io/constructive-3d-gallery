@@ -1,0 +1,47 @@
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T15:30:00-07:00
+include skies/fair.c3d
+view transform agx
+display none
+
+# geo:bin: drum, slatted, box, from left to right.
+
+s Cam0
+position 0.6 1.5 4.6
+camera lookat 0 0.5 0
+fovy 26
+zfar 4000
+
+add /geo/ground geo:pattern
+set kind concrete
+set width 600
+set depth 600
+add geo
+name ground
+position 0 -0.03 0
+connect /geo/ground/geometry /obj/ground/geometry
+
+add /geo/bin-drum geo:bin
+set kind drum
+add geo
+name bin-drum
+position -1.5 0 0
+rotate -15 0 1 0
+connect /geo/bin-drum/geometry /obj/bin-drum/geometry
+
+add /geo/bin-slatted geo:bin
+set kind slatted
+add geo
+name bin-slatted
+position 0 0 0
+rotate -15 0 1 0
+connect /geo/bin-slatted/geometry /obj/bin-slatted/geometry
+
+add /geo/bin-box geo:bin
+set kind box
+add geo
+name bin-box
+position 1.5 0 0
+rotate -15 0 1 0
+connect /geo/bin-box/geometry /obj/bin-box/geometry

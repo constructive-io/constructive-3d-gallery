@@ -1,0 +1,102 @@
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T10:30:00-07:00
+world sky on
+world sky lighting on
+world sky intensity 0.7
+world sun on
+view transform agx
+display none
+
+# part-door, from left to right: as it comes; glazed, with a light over it; an arch and a hood; a garage door.
+
+s Cam0
+position 1.61 2.675 6.937
+camera lookat 4.033 1.25 -0.19
+fovy 30
+
+add /geo/ground geo:box
+set width 60
+set height 0.1
+set depth 60
+add geo
+name ground
+position 4.95 -0.05 0
+diffuse 0.62 0.6 0.55 1
+connect /geo/ground/geometry /obj/ground/geometry
+
+add /geo/a0 geo:grammar
+set rules ["Mass = comp { front: Front | side: Wall | top: Wall }","Front = split(x) { 0.3: Wall | 1.1: Bay | 0.3: Wall }","Bay = split(y) { 0: Wall | 2.3: Part | 0.3: Wall }"]
+set width 1.7
+set height 2.6
+set depth 0.3
+set colors {"Wall":"#c2ae8e"}
+set parts {"Part":{"type":"geo:door","wallColor":"#c2ae8e","color":"#2f6b73"}}
+add geo
+name a0
+position 0.85 0 0
+roughness 0.85
+connect /geo/a0/geometry /obj/a0/geometry
+add geo
+name g0
+position 0.85 0 0
+roughness 0.08
+metalness 0.35
+connect /geo/a0/glass /obj/g0/geometry
+
+add /geo/a1 geo:grammar
+set rules ["Mass = comp { front: Front | side: Wall | top: Wall }","Front = split(x) { 0.3: Wall | 1.1: Bay | 0.3: Wall }","Bay = split(y) { 0: Wall | 2.6: Part | 0.31: Wall }"]
+set width 1.7
+set height 2.91
+set depth 0.3
+set colors {"Wall":"#c2ae8e"}
+set parts {"Part":{"type":"geo:door","wallColor":"#c2ae8e","glazed":0.4,"transom":0.18,"color":"#5a2a2a"}}
+add geo
+name a1
+position 2.95 0 0
+roughness 0.85
+connect /geo/a1/geometry /obj/a1/geometry
+add geo
+name g1
+position 2.95 0 0
+roughness 0.08
+metalness 0.35
+connect /geo/a1/glass /obj/g1/geometry
+
+add /geo/a2 geo:grammar
+set rules ["Mass = comp { front: Front | side: Wall | top: Wall }","Front = split(x) { 0.3: Wall | 1.1: Bay | 0.3: Wall }","Bay = split(y) { 0: Wall | 2.7: Part | 0.32: Wall }"]
+set width 1.7
+set height 3.02
+set depth 0.3
+set colors {"Wall":"#c2ae8e"}
+set parts {"Part":{"type":"geo:door","wallColor":"#c2ae8e","arch":0.6,"transom":0.2,"hood":0.2,"color":"#3a3352"}}
+add geo
+name a2
+position 5.05 0 0
+roughness 0.85
+connect /geo/a2/geometry /obj/a2/geometry
+add geo
+name g2
+position 5.05 0 0
+roughness 0.08
+metalness 0.35
+connect /geo/a2/glass /obj/g2/geometry
+
+add /geo/a3 geo:grammar
+set rules ["Mass = comp { front: Front | side: Wall | top: Wall }","Front = split(x) { 0.55: Wall | 2.5: Bay | 0.55: Wall }","Bay = split(y) { 0: Wall | 2.1: Part | 0.3: Wall }"]
+set width 3.6
+set height 2.4
+set depth 0.3
+set colors {"Wall":"#c2ae8e"}
+set parts {"Part":{"type":"geo:door","wallColor":"#c2ae8e","panels":3,"columns":4,"trim":0.09,"color":"#7d8794"}}
+add geo
+name a3
+position 8.1 0 0
+roughness 0.85
+connect /geo/a3/geometry /obj/a3/geometry
+add geo
+name g3
+position 8.1 0 0
+roughness 0.08
+metalness 0.35
+connect /geo/a3/glass /obj/g3/geometry

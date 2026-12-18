@@ -1,0 +1,65 @@
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T15:30:00-07:00
+include skies/fair.c3d
+view transform agx
+display none
+
+# geo:signal: post, mast, walk, from left to right.
+
+s Cam0
+position -1.5 3.6 13.5
+camera lookat -1.5 3.3 0
+fovy 30
+zfar 4000
+
+add /geo/ground geo:pattern
+set kind concrete
+set width 600
+set depth 600
+add geo
+name ground
+position 0 -0.03 0
+connect /geo/ground/geometry /obj/ground/geometry
+
+add /geo/signal-post geo:signal
+set kind post
+add geo
+name signal-post
+position -5 0 0
+rotate -90 0 1 0
+connect /geo/signal-post/geometry /obj/signal-post/geometry
+add geo
+name signal-post-light
+position -5 0 0
+rotate -90 0 1 0
+emission 2.4 2.1 1.4 1
+connect /geo/signal-post/lantern /obj/signal-post-light/geometry
+
+add /geo/signal-mast geo:signal
+set kind mast
+add geo
+name signal-mast
+position 0 0 0
+rotate -90 0 1 0
+connect /geo/signal-mast/geometry /obj/signal-mast/geometry
+add geo
+name signal-mast-light
+position 0 0 0
+rotate -90 0 1 0
+emission 2.4 2.1 1.4 1
+connect /geo/signal-mast/lantern /obj/signal-mast-light/geometry
+
+add /geo/signal-walk geo:signal
+set kind walk
+add geo
+name signal-walk
+position 5 0 0
+rotate -90 0 1 0
+connect /geo/signal-walk/geometry /obj/signal-walk/geometry
+add geo
+name signal-walk-light
+position 5 0 0
+rotate -90 0 1 0
+emission 2.4 2.1 1.4 1
+connect /geo/signal-walk/lantern /obj/signal-walk-light/geometry

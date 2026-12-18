@@ -1,0 +1,30 @@
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T15:30:00-07:00
+include skies/fair.c3d
+view transform agx
+display none
+
+# geo:tree-grate: square, from left to right.
+
+s Cam0
+position 0.8 1.6 2.6
+camera lookat 0 0 0
+fovy 34
+zfar 4000
+
+add /geo/ground geo:pattern
+set kind concrete
+set width 600
+set depth 600
+add geo
+name ground
+position 0 -0.03 0
+connect /geo/ground/geometry /obj/ground/geometry
+
+add /geo/tree-grate-square geo:tree-grate
+set kind square
+add geo
+name tree-grate-square
+position 0 0 0
+connect /geo/tree-grate-square/geometry /obj/tree-grate-square/geometry

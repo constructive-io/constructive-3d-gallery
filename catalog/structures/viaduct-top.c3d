@@ -1,0 +1,29 @@
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T16:10:00-07:00
+include skies/fair.c3d
+view transform agx
+display none
+
+# geo:viaduct, the kind rail, from above its deck
+
+s Cam0
+position -30 14.5 10
+camera lookat 0 10.6 0
+fovy 40
+zfar 20000
+
+add /geo/ground geo:pattern
+set kind grass
+set width 6000
+set depth 6000
+add geo
+name ground
+position 0 -0.03 0
+connect /geo/ground/geometry /obj/ground/geometry
+
+add /geo/viaduct-top geo:viaduct
+set kind rail
+add geo
+name viaduct-top
+connect /geo/viaduct-top/geometry /obj/viaduct-top/geometry

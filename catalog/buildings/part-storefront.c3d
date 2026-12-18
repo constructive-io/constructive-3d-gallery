@@ -1,0 +1,83 @@
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T10:30:00-07:00
+world sky on
+world sky lighting on
+world sky intensity 0.7
+world sun on
+view transform agx
+display none
+
+# part-storefront, from left to right: as it comes; three panes a window, a striped awning; the door at one end.
+
+s Cam0
+position 4.631 3.435 10.989
+camera lookat 8.595 1.103 -0.67
+fovy 30
+
+add /geo/ground geo:box
+set width 144
+set height 0.1
+set depth 144
+add geo
+name ground
+position 11.92 -0.05 0
+diffuse 0.62 0.6 0.55 1
+connect /geo/ground/geometry /obj/ground/geometry
+
+add /geo/a0 geo:grammar
+set rules ["Mass = comp { front: Front | side: Wall | top: Wall }","Front = split(x) { 1.1: Wall | 5: Bay | 1.1: Wall }","Bay = split(y) { 0: Wall | 3.4: Part | 0.41: Wall }"]
+set width 7.2
+set height 3.81
+set depth 0.3
+set colors {"Wall":"#c2ae8e"}
+set parts {"Part":{"type":"geo:storefront","wallColor":"#c2ae8e"}}
+add geo
+name a0
+position 3.6 0 0
+roughness 0.85
+connect /geo/a0/geometry /obj/a0/geometry
+add geo
+name g0
+position 3.6 0 0
+roughness 0.08
+metalness 0.35
+connect /geo/a0/glass /obj/g0/geometry
+
+add /geo/a1 geo:grammar
+set rules ["Mass = comp { front: Front | side: Wall | top: Wall }","Front = split(x) { 1.32: Wall | 6: Bay | 1.32: Wall }","Bay = split(y) { 0: Wall | 3.4: Part | 0.41: Wall }"]
+set width 8.64
+set height 3.81
+set depth 0.3
+set colors {"Wall":"#c2ae8e"}
+set parts {"Part":{"type":"geo:storefront","wallColor":"#c2ae8e","bays":3,"awning":1.2,"color":"#2f3a52","awningColor":"#8a2f3a"}}
+add geo
+name a1
+position 11.92 0 0
+roughness 0.85
+connect /geo/a1/geometry /obj/a1/geometry
+add geo
+name g1
+position 11.92 0 0
+roughness 0.08
+metalness 0.35
+connect /geo/a1/glass /obj/g1/geometry
+
+add /geo/a2 geo:grammar
+set rules ["Mass = comp { front: Front | side: Wall | top: Wall }","Front = split(x) { 1.1: Wall | 5: Bay | 1.1: Wall }","Bay = split(y) { 0: Wall | 3.4: Part | 0.41: Wall }"]
+set width 7.2
+set height 3.81
+set depth 0.3
+set colors {"Wall":"#c2ae8e"}
+set parts {"Part":{"type":"geo:storefront","wallColor":"#c2ae8e","doorAt":0.15,"recess":0.5,"color":"#274a3a"}}
+add geo
+name a2
+position 20.24 0 0
+roughness 0.85
+connect /geo/a2/geometry /obj/a2/geometry
+add geo
+name g2
+position 20.24 0 0
+roughness 0.08
+metalness 0.35
+connect /geo/a2/glass /obj/g2/geometry

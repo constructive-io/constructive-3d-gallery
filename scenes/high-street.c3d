@@ -1,0 +1,86 @@
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T20:48:00-07:00
+include skies/fair.c3d
+view transform agx
+display none
+
+# A high street at dusk: a main street with cars and people, a row of houses down each side, a tree at every
+# pit, the lanterns lit and a light at every lamp.
+# Try: an earlier hour in `world datetime`, set kind avenue, set people 1, another seed on either row.
+
+s Cam0
+position -44 3.6 1.2
+camera lookat 10 3.4 -0.4
+fovy 44
+zfar 4000
+
+add /geo/ground geo:pattern
+set kind concrete
+set width 600
+set depth 600
+add geo
+name ground
+position 0 -0.03 0
+connect /geo/ground/geometry /obj/ground/geometry
+
+add /geo/street geo:street
+set kind main
+set length 110
+set people 0.8
+add geo
+name street
+connect /geo/street/geometry /obj/street/geometry
+add geo
+name lanterns
+emission 5 4.2 2.6 1
+connect /geo/street/lanterns /obj/lanterns/geometry
+add light
+name lights
+light point
+light intensity 50
+connect /geo/street/lamps /obj/lights/points
+
+add /geo/tree geo:plant
+set kind tree
+set height 6
+set spread 3.6
+add /geo/trees geo:copy
+set orient none
+set instances on
+connect /geo/street/trees /geo/trees/points
+connect /geo/tree/geometry /geo/trees/geometry
+add geo
+name trees
+connect /geo/trees/geometry /obj/trees/geometry
+
+# A row of houses stands along x, its fronts to +z. One row faces the street from each side.
+add /geo/north geo:row
+set count 14
+set seed 4
+add geo
+name north
+position 0 0 -11.5
+roughness 0.85
+connect /geo/north/geometry /obj/north/geometry
+add geo
+name north-glass
+position 0 0 -11.5
+roughness 0.08
+connect /geo/north/glass /obj/north-glass/geometry
+
+add /geo/south geo:row
+set count 14
+set seed 9
+add geo
+name south
+position 0 0 11.5
+rotate 180 0 1 0
+roughness 0.85
+connect /geo/south/geometry /obj/south/geometry
+add geo
+name south-glass
+position 0 0 11.5
+rotate 180 0 1 0
+roughness 0.08
+connect /geo/south/glass /obj/south-glass/geometry

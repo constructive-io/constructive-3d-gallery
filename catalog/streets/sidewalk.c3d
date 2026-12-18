@@ -1,0 +1,32 @@
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T15:30:00-07:00
+include skies/fair.c3d
+view transform agx
+display none
+
+# geo:sidewalk.
+
+s Cam0
+position -9.5 2.8 -4.2
+camera lookat -1 0 1.6
+fovy 44
+zfar 4000
+
+add /geo/ground geo:pattern
+set kind asphalt
+set width 600
+set depth 600
+add geo
+name ground
+position 0 -0.03 0
+connect /geo/ground/geometry /obj/ground/geometry
+
+add /geo/part geo:sidewalk
+set length 24
+set pits 8
+set drives [-7]
+set zones [[-1, 5, "red"], [5, 10, "yellow"]]
+add geo
+name part
+connect /geo/part/geometry /obj/part/geometry

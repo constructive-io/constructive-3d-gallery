@@ -1,0 +1,47 @@
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T15:30:00-07:00
+include skies/fair.c3d
+view transform agx
+display none
+
+# geo:monument: statue, column, obelisk, from left to right.
+
+s Cam0
+position 0 8 56
+camera lookat 0 12 0
+fovy 30
+zfar 4000
+
+add /geo/ground geo:pattern
+set kind stone
+set width 600
+set depth 600
+add geo
+name ground
+position 0 -0.03 0
+connect /geo/ground/geometry /obj/ground/geometry
+
+add /geo/monument-statue geo:monument
+set kind statue
+add geo
+name monument-statue
+position -11 0 0
+rotate 20 0 1 0
+connect /geo/monument-statue/geometry /obj/monument-statue/geometry
+
+add /geo/monument-column geo:monument
+set kind column
+add geo
+name monument-column
+position 0 0 0
+rotate 20 0 1 0
+connect /geo/monument-column/geometry /obj/monument-column/geometry
+
+add /geo/monument-obelisk geo:monument
+set kind obelisk
+add geo
+name monument-obelisk
+position 11 0 0
+rotate 20 0 1 0
+connect /geo/monument-obelisk/geometry /obj/monument-obelisk/geometry
