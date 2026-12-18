@@ -1,0 +1,47 @@
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T15:30:00-07:00
+include skies/fair.c3d
+view transform agx
+display none
+
+# geo:bike-rack: hoop, wave, ring, from left to right.
+
+s Cam0
+position 1 1.7 6.2
+camera lookat 0 0.4 0
+fovy 26
+zfar 4000
+
+add /geo/ground geo:pattern
+set kind concrete
+set width 600
+set depth 600
+add geo
+name ground
+position 0 -0.03 0
+connect /geo/ground/geometry /obj/ground/geometry
+
+add /geo/bike-rack-hoop geo:bike-rack
+set kind hoop
+add geo
+name bike-rack-hoop
+position -2.6 0 0
+rotate -25 0 1 0
+connect /geo/bike-rack-hoop/geometry /obj/bike-rack-hoop/geometry
+
+add /geo/bike-rack-wave geo:bike-rack
+set kind wave
+add geo
+name bike-rack-wave
+position 0 0 0
+rotate -25 0 1 0
+connect /geo/bike-rack-wave/geometry /obj/bike-rack-wave/geometry
+
+add /geo/bike-rack-ring geo:bike-rack
+set kind ring
+add geo
+name bike-rack-ring
+position 2.6 0 0
+rotate -25 0 1 0
+connect /geo/bike-rack-ring/geometry /obj/bike-rack-ring/geometry

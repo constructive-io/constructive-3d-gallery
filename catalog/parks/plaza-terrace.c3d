@@ -1,0 +1,30 @@
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T15:30:00-07:00
+include skies/fair.c3d
+view transform agx
+display none
+
+# geo:plaza, the kind terrace: terrace, from left to right.
+
+s Cam0
+position -10 15 40
+camera lookat 0 0 0
+fovy 34
+zfar 4000
+
+add /geo/ground geo:pattern
+set kind grass
+set width 600
+set depth 600
+add geo
+name ground
+position 0 -0.03 0
+connect /geo/ground/geometry /obj/ground/geometry
+
+add /geo/plaza-terrace geo:plaza
+set kind terrace
+add geo
+name plaza-terrace
+position 0 0 0
+connect /geo/plaza-terrace/geometry /obj/plaza-terrace/geometry

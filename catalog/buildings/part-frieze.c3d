@@ -1,0 +1,159 @@
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T10:30:00-07:00
+world sky on
+world sky lighting on
+world sky intensity 0.7
+world sun on
+view transform agx
+display none
+
+# part-frieze, from left to right: plain; panels; discs; swags; dentils; scallops; diamonds.
+
+s Cam0
+position 5.279 2.496 10.661
+camera lookat 9.322 0.117 -1.232
+fovy 30
+
+add /geo/ground geo:box
+set width 160
+set height 0.1
+set depth 160
+add geo
+name ground
+position 13.31 -0.05 0
+diffuse 0.62 0.6 0.55 1
+connect /geo/ground/geometry /obj/ground/geometry
+
+add /geo/a0 geo:grammar
+set rules ["Mass = comp { front: Front | side: Wall | top: Wall }","Front = split(x) { 0.53: Wall | 2.4: Bay | 0.53: Wall }","Bay = split(y) { 0.4: Wall | 0.45: Part | 0.3: Wall }"]
+set width 3.46
+set height 1.15
+set depth 0.3
+set colors {"Wall":"#c2ae8e"}
+set parts {"Part":{"type":"geo:frieze","motif":"plain","color":"#f3ecd2","motifColor":"#2f6b73"}}
+add geo
+name a0
+position 1.73 0 0
+roughness 0.85
+connect /geo/a0/geometry /obj/a0/geometry
+add geo
+name g0
+position 1.73 0 0
+roughness 0.08
+metalness 0.35
+connect /geo/a0/glass /obj/g0/geometry
+
+add /geo/a1 geo:grammar
+set rules ["Mass = comp { front: Front | side: Wall | top: Wall }","Front = split(x) { 0.53: Wall | 2.4: Bay | 0.53: Wall }","Bay = split(y) { 0.4: Wall | 0.45: Part | 0.3: Wall }"]
+set width 3.46
+set height 1.15
+set depth 0.3
+set colors {"Wall":"#c2ae8e"}
+set parts {"Part":{"type":"geo:frieze","motif":"panels","color":"#f3ecd2","motifColor":"#2f6b73"}}
+add geo
+name a1
+position 5.59 0 0
+roughness 0.85
+connect /geo/a1/geometry /obj/a1/geometry
+add geo
+name g1
+position 5.59 0 0
+roughness 0.08
+metalness 0.35
+connect /geo/a1/glass /obj/g1/geometry
+
+add /geo/a2 geo:grammar
+set rules ["Mass = comp { front: Front | side: Wall | top: Wall }","Front = split(x) { 0.53: Wall | 2.4: Bay | 0.53: Wall }","Bay = split(y) { 0.4: Wall | 0.45: Part | 0.3: Wall }"]
+set width 3.46
+set height 1.15
+set depth 0.3
+set colors {"Wall":"#c2ae8e"}
+set parts {"Part":{"type":"geo:frieze","motif":"discs","color":"#f3ecd2","motifColor":"#2f6b73"}}
+add geo
+name a2
+position 9.45 0 0
+roughness 0.85
+connect /geo/a2/geometry /obj/a2/geometry
+add geo
+name g2
+position 9.45 0 0
+roughness 0.08
+metalness 0.35
+connect /geo/a2/glass /obj/g2/geometry
+
+add /geo/a3 geo:grammar
+set rules ["Mass = comp { front: Front | side: Wall | top: Wall }","Front = split(x) { 0.53: Wall | 2.4: Bay | 0.53: Wall }","Bay = split(y) { 0.4: Wall | 0.45: Part | 0.3: Wall }"]
+set width 3.46
+set height 1.15
+set depth 0.3
+set colors {"Wall":"#c2ae8e"}
+set parts {"Part":{"type":"geo:frieze","motif":"swags","color":"#f3ecd2","motifColor":"#2f6b73"}}
+add geo
+name a3
+position 13.31 0 0
+roughness 0.85
+connect /geo/a3/geometry /obj/a3/geometry
+add geo
+name g3
+position 13.31 0 0
+roughness 0.08
+metalness 0.35
+connect /geo/a3/glass /obj/g3/geometry
+
+add /geo/a4 geo:grammar
+set rules ["Mass = comp { front: Front | side: Wall | top: Wall }","Front = split(x) { 0.53: Wall | 2.4: Bay | 0.53: Wall }","Bay = split(y) { 0.4: Wall | 0.45: Part | 0.3: Wall }"]
+set width 3.46
+set height 1.15
+set depth 0.3
+set colors {"Wall":"#c2ae8e"}
+set parts {"Part":{"type":"geo:frieze","motif":"dentils","color":"#f3ecd2","motifColor":"#2f6b73"}}
+add geo
+name a4
+position 17.17 0 0
+roughness 0.85
+connect /geo/a4/geometry /obj/a4/geometry
+add geo
+name g4
+position 17.17 0 0
+roughness 0.08
+metalness 0.35
+connect /geo/a4/glass /obj/g4/geometry
+
+add /geo/a5 geo:grammar
+set rules ["Mass = comp { front: Front | side: Wall | top: Wall }","Front = split(x) { 0.53: Wall | 2.4: Bay | 0.53: Wall }","Bay = split(y) { 0.4: Wall | 0.45: Part | 0.3: Wall }"]
+set width 3.46
+set height 1.15
+set depth 0.3
+set colors {"Wall":"#c2ae8e"}
+set parts {"Part":{"type":"geo:frieze","motif":"scallops","color":"#f3ecd2","motifColor":"#2f6b73"}}
+add geo
+name a5
+position 21.03 0 0
+roughness 0.85
+connect /geo/a5/geometry /obj/a5/geometry
+add geo
+name g5
+position 21.03 0 0
+roughness 0.08
+metalness 0.35
+connect /geo/a5/glass /obj/g5/geometry
+
+add /geo/a6 geo:grammar
+set rules ["Mass = comp { front: Front | side: Wall | top: Wall }","Front = split(x) { 0.53: Wall | 2.4: Bay | 0.53: Wall }","Bay = split(y) { 0.4: Wall | 0.45: Part | 0.3: Wall }"]
+set width 3.46
+set height 1.15
+set depth 0.3
+set colors {"Wall":"#c2ae8e"}
+set parts {"Part":{"type":"geo:frieze","motif":"diamonds","color":"#f3ecd2","motifColor":"#2f6b73"}}
+add geo
+name a6
+position 24.89 0 0
+roughness 0.85
+connect /geo/a6/geometry /obj/a6/geometry
+add geo
+name g6
+position 24.89 0 0
+roughness 0.08
+metalness 0.35
+connect /geo/a6/glass /obj/g6/geometry

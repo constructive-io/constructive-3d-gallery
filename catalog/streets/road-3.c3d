@@ -1,0 +1,51 @@
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T15:30:00-07:00
+include skies/fair.c3d
+view transform agx
+display none
+
+# geo:road: cable, streetcar, from left to right.
+
+s Cam0
+position 0 52 92
+camera lookat 0 0 3
+fovy 31
+zfar 4000
+
+add /geo/ground geo:pattern
+set kind concrete
+set width 600
+set depth 600
+add geo
+name ground
+position 0 -0.03 0
+connect /geo/ground/geometry /obj/ground/geometry
+
+add /geo/road-cable geo:road
+set kind cable
+set length 44
+set crosswalks start
+set stops start
+set covers 20
+set drains 22
+set wear 0.35
+add geo
+name road-cable
+position -11 0 0
+rotate 90 0 1 0
+connect /geo/road-cable/geometry /obj/road-cable/geometry
+
+add /geo/road-streetcar geo:road
+set kind streetcar
+set length 44
+set crosswalks start
+set stops start
+set covers 20
+set drains 22
+set wear 0.35
+add geo
+name road-streetcar
+position 11 0 0
+rotate 90 0 1 0
+connect /geo/road-streetcar/geometry /obj/road-streetcar/geometry

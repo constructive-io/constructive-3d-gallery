@@ -1,0 +1,71 @@
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T15:30:00-07:00
+include skies/fair.c3d
+view transform agx
+display none
+
+# geo:car: shuttle, convertible, lowrider, from left to right.
+
+s Cam0
+position 0 2.5 15.5
+camera lookat 0 0.65 0
+fovy 21
+zfar 4000
+
+add /geo/ground geo:pattern
+set kind concrete
+set width 600
+set depth 600
+add geo
+name ground
+position 0 -0.03 0
+connect /geo/ground/geometry /obj/ground/geometry
+
+add /geo/car-shuttle geo:car
+set kind shuttle
+set glass clear
+add geo
+name car-shuttle
+position -6.6 0 0
+rotate -38 0 1 0
+connect /geo/car-shuttle/geometry /obj/car-shuttle/geometry
+add geo
+name car-shuttle-glass
+position -6.6 0 0
+rotate -38 0 1 0
+diffuse 1 1 1 0.25
+roughness 0.2
+connect /geo/car-shuttle/glass /obj/car-shuttle-glass/geometry
+
+add /geo/car-convertible geo:car
+set kind convertible
+set glass clear
+add geo
+name car-convertible
+position 0 0 0
+rotate -38 0 1 0
+connect /geo/car-convertible/geometry /obj/car-convertible/geometry
+add geo
+name car-convertible-glass
+position 0 0 0
+rotate -38 0 1 0
+diffuse 1 1 1 0.25
+roughness 0.2
+connect /geo/car-convertible/glass /obj/car-convertible-glass/geometry
+
+add /geo/car-lowrider geo:car
+set kind lowrider
+set glass clear
+add geo
+name car-lowrider
+position 6.6 0 0
+rotate -38 0 1 0
+connect /geo/car-lowrider/geometry /obj/car-lowrider/geometry
+add geo
+name car-lowrider-glass
+position 6.6 0 0
+rotate -38 0 1 0
+diffuse 1 1 1 0.25
+roughness 0.2
+connect /geo/car-lowrider/glass /obj/car-lowrider-glass/geometry

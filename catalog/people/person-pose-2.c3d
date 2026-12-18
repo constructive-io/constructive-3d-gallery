@@ -1,0 +1,73 @@
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T15:30:00-07:00
+include skies/fair.c3d
+view transform agx
+display none
+
+# geo:person, a commuter by pose: stroll, carry-board, ride-board, sit, look-up, from left to right.
+
+s Cam0
+position 0 1.8 11
+camera lookat 0 0.9 0
+fovy 22
+zfar 4000
+
+add /geo/ground geo:pattern
+set kind concrete
+set width 600
+set depth 600
+add geo
+name ground
+position 0 -0.03 0
+connect /geo/ground/geometry /obj/ground/geometry
+
+add /geo/person-stroll geo:person
+set kind commuter
+set carries none
+set pose stroll
+add geo
+name person-stroll
+position -2.6 0 0
+rotate 18 0 1 0
+connect /geo/person-stroll/geometry /obj/person-stroll/geometry
+
+add /geo/person-carry-board geo:person
+set kind commuter
+set carries none
+set pose carry-board
+add geo
+name person-carry-board
+position -1.3 0 0
+rotate 18 0 1 0
+connect /geo/person-carry-board/geometry /obj/person-carry-board/geometry
+
+add /geo/person-ride-board geo:person
+set kind commuter
+set carries none
+set pose ride-board
+add geo
+name person-ride-board
+position 0 0 0
+rotate 18 0 1 0
+connect /geo/person-ride-board/geometry /obj/person-ride-board/geometry
+
+add /geo/person-sit geo:person
+set kind commuter
+set carries none
+set pose sit
+add geo
+name person-sit
+position 1.3 0 0
+rotate 18 0 1 0
+connect /geo/person-sit/geometry /obj/person-sit/geometry
+
+add /geo/person-look-up geo:person
+set kind commuter
+set carries none
+set pose look-up
+add geo
+name person-look-up
+position 2.6 0 0
+rotate 18 0 1 0
+connect /geo/person-look-up/geometry /obj/person-look-up/geometry

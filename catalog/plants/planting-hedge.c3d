@@ -1,0 +1,71 @@
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T15:00:00-07:00
+world sky on
+world sky lighting on
+world sky intensity 0.7
+world sun on
+view transform agx
+display none
+
+# planting-hedge, from left to right: box; low; round; tall; loose.
+
+s Cam0
+position 3.978 3.959 7.85
+camera lookat 6.442 0.509 -0.364
+fovy 30
+
+add /geo/ground geo:box
+set width 102
+set height 0.1
+set depth 102
+add geo
+name ground
+position 8.446 -0.05 0
+diffuse 0.62 0.6 0.55 1
+connect /geo/ground/geometry /obj/ground/geometry
+
+add /geo/a0 geo:hedge
+set kind "box"
+set length 3
+add geo
+name a0
+position 1.537 0 0
+roughness 0.85
+connect /geo/a0/geometry /obj/a0/geometry
+
+add /geo/a1 geo:hedge
+set kind "low"
+set length 3
+add geo
+name a1
+position 4.974 0 0
+roughness 0.85
+connect /geo/a1/geometry /obj/a1/geometry
+
+add /geo/a2 geo:hedge
+set kind "round"
+set length 3
+add geo
+name a2
+position 8.396 0 0
+roughness 0.85
+connect /geo/a2/geometry /obj/a2/geometry
+
+add /geo/a3 geo:hedge
+set kind "tall"
+set length 3
+add geo
+name a3
+position 11.862 0 0
+roughness 0.85
+connect /geo/a3/geometry /obj/a3/geometry
+
+add /geo/a4 geo:hedge
+set kind "loose"
+set length 3
+add geo
+name a4
+position 15.331 0 0
+roughness 0.85
+connect /geo/a4/geometry /obj/a4/geometry

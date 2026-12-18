@@ -1,0 +1,86 @@
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T10:30:00-07:00
+world sky on
+world sky lighting on
+world sky intensity 0.7
+world sun on
+view transform agx
+display none
+
+# part-shingles, from left to right: fishscale; diamond; square; sawtooth; hexagon.
+
+s Cam0
+position 2.274 1.35 4.642
+camera lookat 4.035 0.314 -0.537
+fovy 30
+
+add /geo/ground geo:box
+set width 70
+set height 0.1
+set depth 70
+add geo
+name ground
+position 5.8 -0.05 0
+diffuse 0.62 0.6 0.55 1
+connect /geo/ground/geometry /obj/ground/geometry
+
+add /geo/a0 geo:shingles
+set pattern "fishscale"
+set width 2
+set height 1.2
+set color "#9db7cf"
+set altColor "#c9d6e3"
+add geo
+name a0
+position 0 0 0
+roughness 0.85
+connect /geo/a0/geometry /obj/a0/geometry
+
+add /geo/a1 geo:shingles
+set pattern "diamond"
+set width 2
+set height 1.2
+set color "#9db7cf"
+set altColor "#c9d6e3"
+add geo
+name a1
+position 2.4 0 0
+roughness 0.85
+connect /geo/a1/geometry /obj/a1/geometry
+
+add /geo/a2 geo:shingles
+set pattern "square"
+set width 2
+set height 1.2
+set color "#9db7cf"
+set altColor "#c9d6e3"
+add geo
+name a2
+position 4.8 0 0
+roughness 0.85
+connect /geo/a2/geometry /obj/a2/geometry
+
+add /geo/a3 geo:shingles
+set pattern "sawtooth"
+set width 2
+set height 1.2
+set color "#9db7cf"
+set altColor "#c9d6e3"
+add geo
+name a3
+position 7.2 0 0
+roughness 0.85
+connect /geo/a3/geometry /obj/a3/geometry
+
+add /geo/a4 geo:shingles
+set pattern "hexagon"
+set width 2
+set height 1.2
+set color "#9db7cf"
+set altColor "#c9d6e3"
+add geo
+name a4
+position 9.6 0 0
+roughness 0.85
+connect /geo/a4/geometry /obj/a4/geometry

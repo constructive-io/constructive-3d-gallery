@@ -1,0 +1,71 @@
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T15:30:00-07:00
+include skies/fair.c3d
+view transform agx
+display none
+
+# geo:car: muscle, pickup, van, from left to right.
+
+s Cam0
+position 0 2.5 15.5
+camera lookat 0 0.65 0
+fovy 21
+zfar 4000
+
+add /geo/ground geo:pattern
+set kind concrete
+set width 600
+set depth 600
+add geo
+name ground
+position 0 -0.03 0
+connect /geo/ground/geometry /obj/ground/geometry
+
+add /geo/car-muscle geo:car
+set kind muscle
+set glass clear
+add geo
+name car-muscle
+position -6.6 0 0
+rotate -38 0 1 0
+connect /geo/car-muscle/geometry /obj/car-muscle/geometry
+add geo
+name car-muscle-glass
+position -6.6 0 0
+rotate -38 0 1 0
+diffuse 1 1 1 0.25
+roughness 0.2
+connect /geo/car-muscle/glass /obj/car-muscle-glass/geometry
+
+add /geo/car-pickup geo:car
+set kind pickup
+set glass clear
+add geo
+name car-pickup
+position 0 0 0
+rotate -38 0 1 0
+connect /geo/car-pickup/geometry /obj/car-pickup/geometry
+add geo
+name car-pickup-glass
+position 0 0 0
+rotate -38 0 1 0
+diffuse 1 1 1 0.25
+roughness 0.2
+connect /geo/car-pickup/glass /obj/car-pickup-glass/geometry
+
+add /geo/car-van geo:car
+set kind van
+set glass clear
+add geo
+name car-van
+position 6.6 0 0
+rotate -38 0 1 0
+connect /geo/car-van/geometry /obj/car-van/geometry
+add geo
+name car-van-glass
+position 6.6 0 0
+rotate -38 0 1 0
+diffuse 1 1 1 0.25
+roughness 0.2
+connect /geo/car-van/glass /obj/car-van-glass/geometry

@@ -1,0 +1,71 @@
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T15:30:00-07:00
+include skies/fair.c3d
+view transform agx
+display none
+
+# geo:car: suv, crossover, robotaxi, from left to right.
+
+s Cam0
+position 0 2.5 15.5
+camera lookat 0 0.65 0
+fovy 21
+zfar 4000
+
+add /geo/ground geo:pattern
+set kind concrete
+set width 600
+set depth 600
+add geo
+name ground
+position 0 -0.03 0
+connect /geo/ground/geometry /obj/ground/geometry
+
+add /geo/car-suv geo:car
+set kind suv
+set glass clear
+add geo
+name car-suv
+position -6.6 0 0
+rotate -38 0 1 0
+connect /geo/car-suv/geometry /obj/car-suv/geometry
+add geo
+name car-suv-glass
+position -6.6 0 0
+rotate -38 0 1 0
+diffuse 1 1 1 0.25
+roughness 0.2
+connect /geo/car-suv/glass /obj/car-suv-glass/geometry
+
+add /geo/car-crossover geo:car
+set kind crossover
+set glass clear
+add geo
+name car-crossover
+position 0 0 0
+rotate -38 0 1 0
+connect /geo/car-crossover/geometry /obj/car-crossover/geometry
+add geo
+name car-crossover-glass
+position 0 0 0
+rotate -38 0 1 0
+diffuse 1 1 1 0.25
+roughness 0.2
+connect /geo/car-crossover/glass /obj/car-crossover-glass/geometry
+
+add /geo/car-robotaxi geo:car
+set kind robotaxi
+set glass clear
+add geo
+name car-robotaxi
+position 6.6 0 0
+rotate -38 0 1 0
+connect /geo/car-robotaxi/geometry /obj/car-robotaxi/geometry
+add geo
+name car-robotaxi-glass
+position 6.6 0 0
+rotate -38 0 1 0
+diffuse 1 1 1 0.25
+roughness 0.2
+connect /geo/car-robotaxi/glass /obj/car-robotaxi-glass/geometry
