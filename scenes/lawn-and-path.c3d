@@ -1,0 +1,90 @@
+use @constructive-3d/patterns
+use @constructive-3d/plants
+
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-05-20T16:40:00-07:00
+include skies/fair.c3d
+view transform agx
+view look film
+display none
+
+# Ground meeting ground: two lawns with a gravel path between them and bare earth beyond. `ragged` on a flat piece
+# of surface is how far in from its outline the edge wanders, in metres: no edge here is a ruled line.
+# Try: set ragged 0 on a lawn to see the ruled edge, another seed for another edge, ragged 1 for a rougher one.
+
+s Cam0
+position 2.5 2.1 9
+camera lookat -1 0 -3
+fovy 48
+zfar 6000
+
+add /geo/earth surfacePattern
+set realism fine
+set kind earth
+set width 240
+set depth 240
+add geo
+name earth
+connect /geo/earth/geometry /obj/earth/geometry
+
+add /geo/path surfacePattern
+set realism fine
+set kind gravel
+set width 4.6
+set depth 120
+add geo
+name path
+position 0 0.01 -30
+connect /geo/path/geometry /obj/path/geometry
+
+# A patch worn bare in the left lawn, where people cut the corner.
+add /geo/worn surfacePattern
+set realism fine
+set kind earth
+set width 3.4
+set depth 2.4
+set ragged 1.1
+set seed 9
+add geo
+name worn
+position -4.6 0.03 1.5
+rotate 20 0 1 0
+connect /geo/worn/geometry /obj/worn/geometry
+
+add /geo/left surfacePattern
+set realism fine
+set kind grass
+set width 40
+set depth 120
+set ragged 0.45
+set seed 1
+add geo
+name lawn-left
+position -21.2 0.02 -30
+connect /geo/left/geometry /obj/lawn-left/geometry
+
+add /geo/right surfacePattern
+set realism fine
+set kind grass
+set width 40
+set depth 120
+set ragged 0.45
+set seed 2
+add geo
+name lawn-right
+position 21.2 0.02 -30
+connect /geo/right/geometry /obj/lawn-right/geometry
+
+add /geo/oak plant
+set realism fine
+set kind oak
+add geo
+name oak-1
+position -8 0 -14
+connect /geo/oak/geometry /obj/oak-1/geometry
+add geo
+name oak-2
+position 9 0 -26
+rotate 150 0 1 0
+connect /geo/oak/geometry /obj/oak-2/geometry

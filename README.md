@@ -40,19 +40,20 @@ In `street-in-motion` one line, `expr /geo/street/time "$T"`, sets the street's 
   <tr>
     <td align="center" width="33%"><a href="scenes/harbour.c3d"><img src="scenes/harbour.jpg" alt="A harbour town" width="280" /></a><br /><sub>A harbour town · <code>harbour</code></sub></td>
     <td align="center" width="33%"><a href="scenes/high-street.c3d"><img src="scenes/high-street.jpg" alt="A high street at dusk" width="280" /></a><br /><sub>A high street at dusk · <code>high-street</code></sub></td>
-    <td align="center" width="33%"><a href="scenes/lit-windows.c3d"><img src="scenes/lit-windows.jpg" alt="Lit windows after dark" width="280" /></a><br /><sub>Lit windows after dark · <code>lit-windows</code></sub></td>
+    <td align="center" width="33%"><a href="scenes/lawn-and-path.c3d"><img src="scenes/lawn-and-path.jpg" alt="Lawns meeting a gravel path along a ragged edge" width="280" /></a><br /><sub>Lawns meeting a gravel path along a ragged edge · <code>lawn-and-path</code></sub></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="scenes/lit-windows.c3d"><img src="scenes/lit-windows.jpg" alt="Lit windows after dark" width="280" /></a><br /><sub>Lit windows after dark · <code>lit-windows</code></sub></td>
     <td align="center" width="33%"><a href="scenes/pond-in-rain.c3d"><img src="scenes/pond-in-rain.jpg" alt="A garden pond in the rain" width="280" /></a><br /><sub>A garden pond in the rain · <code>pond-in-rain</code></sub></td>
     <td align="center" width="33%"><a href="scenes/sea-at-dusk.c3d"><img src="scenes/sea-at-dusk.jpg" alt="The open sea at dusk" width="280" /></a><br /><sub>The open sea at dusk · <code>sea-at-dusk</code></sub></td>
-    <td align="center" width="33%"><a href="scenes/square.c3d"><img src="scenes/square.jpg" alt="A garden square" width="280" /></a><br /><sub>A garden square · <code>square</code></sub></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="scenes/square.c3d"><img src="scenes/square.jpg" alt="A garden square" width="280" /></a><br /><sub>A garden square · <code>square</code></sub></td>
     <td align="center" width="33%"><a href="scenes/street-in-motion.c3d"><img src="scenes/street-in-motion.jpg" alt="A street in motion" width="280" /></a><br /><sub>A street in motion · <code>street-in-motion</code></sub></td>
     <td align="center" width="33%"><a href="scenes/towers-over-the-sea.c3d"><img src="scenes/towers-over-the-sea.jpg" alt="Towering cumulus over the open sea" width="280" /></a><br /><sub>Towering cumulus over the open sea · <code>towers-over-the-sea</code></sub></td>
-    <td align="center" width="33%"><a href="scenes/town-from-outlines.c3d"><img src="scenes/town-from-outlines.jpg" alt="A town from outlines" width="280" /></a><br /><sub>A town from outlines · <code>town-from-outlines</code></sub></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="scenes/town-from-outlines.c3d"><img src="scenes/town-from-outlines.jpg" alt="A town from outlines" width="280" /></a><br /><sub>A town from outlines · <code>town-from-outlines</code></sub></td>
     <td align="center" width="33%"><a href="scenes/town-in-fog.c3d"><img src="scenes/town-in-fog.jpg" alt="A town in fog" width="280" /></a><br /><sub>A town in fog · <code>town-in-fog</code></sub></td>
   </tr>
 </table>
