@@ -1,0 +1,48 @@
+use @constructive-3d/patterns
+use @constructive-3d/plants
+
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-08-28T17:10:00-07:00
+include skies/fair.c3d
+view transform agx
+view look film
+display none
+
+# A lawn at the end of a dry summer: gone to straw where its soil is thinnest, still green under the trees' side.
+# `set params {"dry": ...}` on grass says how parched it is, from 0 (watered) to 1 (straw nearly all over).
+# Try: {"dry": 0.3}, {"dry": 1}, a date in April with {"dry": 0}.
+
+s Cam0
+position 0 1.6 16
+camera lookat 0 0.6 0
+fovy 48
+zfar 6000
+
+add /geo/lawn surfacePattern
+set realism fine
+set kind grass
+set params {"dry": 0.6}
+set width 240
+set depth 240
+add geo
+name lawn
+connect /geo/lawn/geometry /obj/lawn/geometry
+
+add /geo/oak plant
+set realism fine
+set kind oak
+add geo
+name oak-1
+position -9 0 -6
+connect /geo/oak/geometry /obj/oak-1/geometry
+add geo
+name oak-2
+position 12 0 -16
+rotate 150 0 1 0
+connect /geo/oak/geometry /obj/oak-2/geometry
+add geo
+name oak-3
+position -26 0 -30
+rotate 70 0 1 0
+connect /geo/oak/geometry /obj/oak-3/geometry

@@ -5,7 +5,7 @@ use @constructive-3d/streets
 
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
-world datetime 2026-06-18T20:48:00-07:00
+world datetime 2026-06-18T21:02:00-07:00
 include skies/fair.c3d
 view transform agx
 view look film
@@ -46,7 +46,7 @@ connect /geo/street/lanterns /obj/lanterns/geometry
 add light
 name lights
 light point
-light intensity 50
+light intensity 14
 connect /geo/street/lamps /obj/lights/points
 
 add /geo/tree plant

@@ -1,0 +1,38 @@
+use @constructive-3d/patterns
+
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T18:50:00-07:00
+world sky on
+world sky lighting on
+world environment nishita
+world sun on
+view transform agx
+view look film
+display none
+
+# Towering cumulus over the open sea, late in the afternoon: a few great heaps far apart, each several times as tall
+# as a fair-weather cloud, bright on the side the sun is on.
+# Try: set coverage 0.5 on the clouds, set kind cumulus, a later minute in `world datetime`.
+
+s Cam0
+position 0 4 0
+camera lookat -30 17 -100
+fovy 52
+zfar 20000
+
+add /geo/sea water
+set kind sea
+set width 1400
+set depth 1400
+set cuts 256
+add geo
+name sea
+connect /geo/sea/geometry /obj/sea/geometry
+
+add /geo/sky clouds
+set kind towering
+set params {"coverage": 0.4}
+add geo
+name clouds
+connect /geo/sky/geometry /obj/clouds/geometry
