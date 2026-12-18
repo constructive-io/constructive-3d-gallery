@@ -1,3 +1,6 @@
+use @constructive-3d/patterns
+use @constructive-3d/streets
+
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T15:30:00-07:00
@@ -5,7 +8,7 @@ include skies/fair.c3d
 view transform agx
 display none
 
-# geo:sidewalk, by paving: slabs, scored, plain, tinted, brick, from left to right.
+# sidewalk, by paving: slabs, scored, plain, tinted, brick, from left to right.
 
 s Cam0
 position 0 6.6 -7
@@ -13,7 +16,7 @@ camera lookat 0 0 1.2
 fovy 36
 zfar 4000
 
-add /geo/ground geo:pattern
+add /geo/ground surfacePattern
 set kind asphalt
 set width 600
 set depth 600
@@ -22,7 +25,7 @@ name ground
 position 0 -0.03 0
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/sidewalk-slabs geo:sidewalk
+add /geo/sidewalk-slabs sidewalk
 set paving slabs
 set length 3
 set width 2.4
@@ -31,7 +34,7 @@ name sidewalk-slabs
 position 7 0 0
 connect /geo/sidewalk-slabs/geometry /obj/sidewalk-slabs/geometry
 
-add /geo/sidewalk-scored geo:sidewalk
+add /geo/sidewalk-scored sidewalk
 set paving scored
 set length 3
 set width 2.4
@@ -40,7 +43,7 @@ name sidewalk-scored
 position 3.5 0 0
 connect /geo/sidewalk-scored/geometry /obj/sidewalk-scored/geometry
 
-add /geo/sidewalk-plain geo:sidewalk
+add /geo/sidewalk-plain sidewalk
 set paving plain
 set length 3
 set width 2.4
@@ -49,7 +52,7 @@ name sidewalk-plain
 position 0 0 0
 connect /geo/sidewalk-plain/geometry /obj/sidewalk-plain/geometry
 
-add /geo/sidewalk-tinted geo:sidewalk
+add /geo/sidewalk-tinted sidewalk
 set paving tinted
 set length 3
 set width 2.4
@@ -58,7 +61,7 @@ name sidewalk-tinted
 position -3.5 0 0
 connect /geo/sidewalk-tinted/geometry /obj/sidewalk-tinted/geometry
 
-add /geo/sidewalk-brick geo:sidewalk
+add /geo/sidewalk-brick sidewalk
 set paving brick
 set length 3
 set width 2.4

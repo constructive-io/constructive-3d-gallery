@@ -1,3 +1,5 @@
+use @constructive-3d/buildings
+
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T10:30:00-07:00
@@ -15,7 +17,7 @@ position 12.119 7.388 28.048
 camera lookat 22.489 1.288 -2.453
 fovy 30
 
-add /geo/ground geo:box
+add /geo/ground box
 set width 372
 set height 0.1
 set depth 372
@@ -25,12 +27,12 @@ position 30.95 -0.05 0
 diffuse 0.62 0.6 0.55 1
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/a0 geo:grammar
+add /geo/a0 buildingGrammar
 set rules ["Lot = extrude(3) Mass","Mass = comp { side: Wall | top: Roof }"]
 set width 8
 set depth 6
 set colors {"Wall":"#c2ae8e"}
-set parts {"Roof":{"type":"geo:roof","wallColor":"#c2ae8e","kind":"flat"}}
+set parts {"Roof":{"type":"roof","wallColor":"#c2ae8e","kind":"flat"}}
 add geo
 name a0
 position 4 0 0
@@ -43,12 +45,12 @@ roughness 0.08
 metalness 0.35
 connect /geo/a0/glass /obj/g0/geometry
 
-add /geo/a1 geo:grammar
+add /geo/a1 buildingGrammar
 set rules ["Lot = extrude(3) Mass","Mass = comp { side: Wall | top: Roof }"]
 set width 8
 set depth 6
 set colors {"Wall":"#c2ae8e"}
-set parts {"Roof":{"type":"geo:roof","wallColor":"#c2ae8e","kind":"hip"}}
+set parts {"Roof":{"type":"roof","wallColor":"#c2ae8e","kind":"hip"}}
 add geo
 name a1
 position 13.8 0 0
@@ -61,12 +63,12 @@ roughness 0.08
 metalness 0.35
 connect /geo/a1/glass /obj/g1/geometry
 
-add /geo/a2 geo:grammar
+add /geo/a2 buildingGrammar
 set rules ["Lot = extrude(3) Mass","Mass = comp { side: Wall | top: Roof }"]
 set width 8
 set depth 6
 set colors {"Wall":"#c2ae8e"}
-set parts {"Roof":{"type":"geo:roof","wallColor":"#c2ae8e","kind":"gable"}}
+set parts {"Roof":{"type":"roof","wallColor":"#c2ae8e","kind":"gable"}}
 add geo
 name a2
 position 23.9 0 0
@@ -79,12 +81,12 @@ roughness 0.08
 metalness 0.35
 connect /geo/a2/glass /obj/g2/geometry
 
-add /geo/a3 geo:grammar
+add /geo/a3 buildingGrammar
 set rules ["Lot = extrude(3) Mass","Mass = comp { side: Wall | top: Roof }"]
 set width 8
 set depth 6
 set colors {"Wall":"#c2ae8e"}
-set parts {"Roof":{"type":"geo:roof","wallColor":"#c2ae8e","kind":"shed"}}
+set parts {"Roof":{"type":"roof","wallColor":"#c2ae8e","kind":"shed"}}
 add geo
 name a3
 position 34 0 0
@@ -97,12 +99,12 @@ roughness 0.08
 metalness 0.35
 connect /geo/a3/glass /obj/g3/geometry
 
-add /geo/a4 geo:grammar
+add /geo/a4 buildingGrammar
 set rules ["Lot = extrude(3) Mass","Mass = comp { side: Wall | top: Roof }"]
 set width 8
 set depth 6
 set colors {"Wall":"#c2ae8e"}
-set parts {"Roof":{"type":"geo:roof","wallColor":"#c2ae8e","kind":"mansard"}}
+set parts {"Roof":{"type":"roof","wallColor":"#c2ae8e","kind":"mansard"}}
 add geo
 name a4
 position 43.8 0 0
@@ -115,12 +117,12 @@ roughness 0.08
 metalness 0.35
 connect /geo/a4/glass /obj/g4/geometry
 
-add /geo/a5 geo:grammar
+add /geo/a5 buildingGrammar
 set rules ["Lot = extrude(3) Mass","Mass = comp { side: Wall | top: Roof }"]
 set width 12
 set depth 6
 set colors {"Wall":"#c2ae8e"}
-set parts {"Roof":{"type":"geo:roof","wallColor":"#c2ae8e","kind":"hip","dormers":2,"pitch":38}}
+set parts {"Roof":{"type":"roof","wallColor":"#c2ae8e","kind":"hip","dormers":2,"pitch":38}}
 add geo
 name a5
 position 55.6 0 0

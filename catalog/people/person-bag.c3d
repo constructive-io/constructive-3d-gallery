@@ -1,3 +1,6 @@
+use @constructive-3d/patterns
+use @constructive-3d/people
+
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T15:30:00-07:00
@@ -5,7 +8,7 @@ include skies/fair.c3d
 view transform agx
 display none
 
-# geo:person, a shopper by bag: none, daypack, courier, messenger, from left to right.
+# person, a shopper by bag: none, daypack, courier, messenger, from left to right.
 
 s Cam0
 position 0 1.75 8.2
@@ -13,7 +16,7 @@ camera lookat 0 0.92 0
 fovy 22
 zfar 4000
 
-add /geo/ground geo:pattern
+add /geo/ground surfacePattern
 set kind concrete
 set width 600
 set depth 600
@@ -22,7 +25,7 @@ name ground
 position 0 -0.03 0
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/person-none geo:person
+add /geo/person-none person
 set kind shopper
 set carries none
 set bag none
@@ -32,7 +35,7 @@ position -2.025 0 0
 rotate 150 0 1 0
 connect /geo/person-none/geometry /obj/person-none/geometry
 
-add /geo/person-daypack geo:person
+add /geo/person-daypack person
 set kind shopper
 set carries none
 set bag daypack
@@ -42,7 +45,7 @@ position -0.675 0 0
 rotate 150 0 1 0
 connect /geo/person-daypack/geometry /obj/person-daypack/geometry
 
-add /geo/person-courier geo:person
+add /geo/person-courier person
 set kind shopper
 set carries none
 set bag courier
@@ -52,7 +55,7 @@ position 0.675 0 0
 rotate 150 0 1 0
 connect /geo/person-courier/geometry /obj/person-courier/geometry
 
-add /geo/person-messenger geo:person
+add /geo/person-messenger person
 set kind shopper
 set carries none
 set bag messenger

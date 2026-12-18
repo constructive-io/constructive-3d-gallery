@@ -1,3 +1,6 @@
+use @constructive-3d/patterns
+use @constructive-3d/streets
+
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T15:30:00-07:00
@@ -5,7 +8,7 @@ include skies/fair.c3d
 view transform agx
 display none
 
-# geo:line: solid, dashed, dotted, double, solid-dashed, dashed-solid, double-dashed, wide, from left to right.
+# roadLine: solid, dashed, dotted, double, solid-dashed, dashed-solid, double-dashed, wide, from left to right.
 
 s Cam0
 position 0 13 27
@@ -13,7 +16,7 @@ camera lookat 0 0 1
 fovy 26
 zfar 4000
 
-add /geo/ground geo:pattern
+add /geo/ground surfacePattern
 set kind asphalt
 set width 600
 set depth 600
@@ -22,7 +25,7 @@ name ground
 position 0 -0.03 0
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/line-solid geo:line
+add /geo/line-solid roadLine
 set kind solid
 set length 30
 add geo
@@ -31,7 +34,7 @@ position -5.95 0 0
 rotate 90 0 1 0
 connect /geo/line-solid/geometry /obj/line-solid/geometry
 
-add /geo/line-dashed geo:line
+add /geo/line-dashed roadLine
 set kind dashed
 set length 30
 add geo
@@ -40,7 +43,7 @@ position -4.25 0 0
 rotate 90 0 1 0
 connect /geo/line-dashed/geometry /obj/line-dashed/geometry
 
-add /geo/line-dotted geo:line
+add /geo/line-dotted roadLine
 set kind dotted
 set length 30
 add geo
@@ -49,7 +52,7 @@ position -2.55 0 0
 rotate 90 0 1 0
 connect /geo/line-dotted/geometry /obj/line-dotted/geometry
 
-add /geo/line-double geo:line
+add /geo/line-double roadLine
 set kind double
 set length 30
 set color yellow
@@ -59,7 +62,7 @@ position -0.85 0 0
 rotate 90 0 1 0
 connect /geo/line-double/geometry /obj/line-double/geometry
 
-add /geo/line-solid-dashed geo:line
+add /geo/line-solid-dashed roadLine
 set kind solid-dashed
 set length 30
 set color yellow
@@ -69,7 +72,7 @@ position 0.85 0 0
 rotate 90 0 1 0
 connect /geo/line-solid-dashed/geometry /obj/line-solid-dashed/geometry
 
-add /geo/line-dashed-solid geo:line
+add /geo/line-dashed-solid roadLine
 set kind dashed-solid
 set length 30
 set color yellow
@@ -79,7 +82,7 @@ position 2.55 0 0
 rotate 90 0 1 0
 connect /geo/line-dashed-solid/geometry /obj/line-dashed-solid/geometry
 
-add /geo/line-double-dashed geo:line
+add /geo/line-double-dashed roadLine
 set kind double-dashed
 set length 30
 set color yellow
@@ -89,7 +92,7 @@ position 4.25 0 0
 rotate 90 0 1 0
 connect /geo/line-double-dashed/geometry /obj/line-double-dashed/geometry
 
-add /geo/line-wide geo:line
+add /geo/line-wide roadLine
 set kind wide
 set length 30
 add geo

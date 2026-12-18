@@ -1,3 +1,5 @@
+use @constructive-3d/buildings
+
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T10:30:00-07:00
@@ -15,7 +17,7 @@ position 1.838 1.284 4.075
 camera lookat 3.343 0.399 -0.351
 fovy 30
 
-add /geo/ground geo:box
+add /geo/ground box
 set width 57
 set height 0.1
 set depth 57
@@ -25,13 +27,13 @@ position 4.72 -0.05 0
 diffuse 0.62 0.6 0.55 1
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/a0 geo:grammar
+add /geo/a0 buildingGrammar
 set rules ["Mass = comp { front: Front | side: Wall | top: Wall }","Front = split(x) { 0.44: Wall | 2: Bay | 0.44: Wall }","Bay = split(y) { 0: Wall | 0.95: Wall Part | 0.3: Wall }"]
 set width 2.88
 set height 1.25
 set depth 0.3
 set colors {"Wall":"#c2ae8e"}
-set parts {"Part":{"type":"geo:balustrade","kind":"turned","color":"#f3ecd2"}}
+set parts {"Part":{"type":"balustrade","kind":"turned","color":"#f3ecd2"}}
 add geo
 name a0
 position 1.44 0 0
@@ -44,13 +46,13 @@ roughness 0.08
 metalness 0.35
 connect /geo/a0/glass /obj/g0/geometry
 
-add /geo/a1 geo:grammar
+add /geo/a1 buildingGrammar
 set rules ["Mass = comp { front: Front | side: Wall | top: Wall }","Front = split(x) { 0.44: Wall | 2: Bay | 0.44: Wall }","Bay = split(y) { 0: Wall | 0.95: Wall Part | 0.3: Wall }"]
 set width 2.88
 set height 1.25
 set depth 0.3
 set colors {"Wall":"#c2ae8e"}
-set parts {"Part":{"type":"geo:balustrade","kind":"square","color":"#f3ecd2"}}
+set parts {"Part":{"type":"balustrade","kind":"square","color":"#f3ecd2"}}
 add geo
 name a1
 position 4.72 0 0
@@ -63,13 +65,13 @@ roughness 0.08
 metalness 0.35
 connect /geo/a1/glass /obj/g1/geometry
 
-add /geo/a2 geo:grammar
+add /geo/a2 buildingGrammar
 set rules ["Mass = comp { front: Front | side: Wall | top: Wall }","Front = split(x) { 0.44: Wall | 2: Bay | 0.44: Wall }","Bay = split(y) { 0: Wall | 0.95: Wall Part | 0.3: Wall }"]
 set width 2.88
 set height 1.25
 set depth 0.3
 set colors {"Wall":"#c2ae8e"}
-set parts {"Part":{"type":"geo:balustrade","kind":"spindle","color":"#f3ecd2"}}
+set parts {"Part":{"type":"balustrade","kind":"spindle","color":"#f3ecd2"}}
 add geo
 name a2
 position 8 0 0

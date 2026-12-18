@@ -1,3 +1,6 @@
+use @constructive-3d/patterns
+use @constructive-3d/streets
+
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T15:30:00-07:00
@@ -5,7 +8,7 @@ include skies/fair.c3d
 view transform agx
 display none
 
-# geo:curb, by paint: none, red, yellow, white, green, blue, from left to right.
+# curb, by paint: none, red, yellow, white, green, blue, from left to right.
 
 s Cam0
 position 0 3.4 -8.5
@@ -13,7 +16,7 @@ camera lookat 0 0 -0.4
 fovy 32
 zfar 4000
 
-add /geo/ground geo:pattern
+add /geo/ground surfacePattern
 set kind asphalt
 set width 600
 set depth 600
@@ -22,7 +25,7 @@ name ground
 position 0 -0.03 0
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/curb-none geo:curb
+add /geo/curb-none curb
 set paint none
 set length 2
 add geo
@@ -30,7 +33,7 @@ name curb-none
 position 6 0 0
 connect /geo/curb-none/geometry /obj/curb-none/geometry
 
-add /geo/curb-red geo:curb
+add /geo/curb-red curb
 set paint red
 set length 2
 add geo
@@ -38,7 +41,7 @@ name curb-red
 position 3.6 0 0
 connect /geo/curb-red/geometry /obj/curb-red/geometry
 
-add /geo/curb-yellow geo:curb
+add /geo/curb-yellow curb
 set paint yellow
 set length 2
 add geo
@@ -46,7 +49,7 @@ name curb-yellow
 position 1.2 0 0
 connect /geo/curb-yellow/geometry /obj/curb-yellow/geometry
 
-add /geo/curb-white geo:curb
+add /geo/curb-white curb
 set paint white
 set length 2
 add geo
@@ -54,7 +57,7 @@ name curb-white
 position -1.2 0 0
 connect /geo/curb-white/geometry /obj/curb-white/geometry
 
-add /geo/curb-green geo:curb
+add /geo/curb-green curb
 set paint green
 set length 2
 add geo
@@ -62,7 +65,7 @@ name curb-green
 position -3.6 0 0
 connect /geo/curb-green/geometry /obj/curb-green/geometry
 
-add /geo/curb-blue geo:curb
+add /geo/curb-blue curb
 set paint blue
 set length 2
 add geo

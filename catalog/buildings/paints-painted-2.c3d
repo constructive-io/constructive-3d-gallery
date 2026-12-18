@@ -1,3 +1,5 @@
+use @constructive-3d/buildings
+
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T10:30:00-07:00
@@ -15,7 +17,7 @@ position 10.132 12.818 45.885
 camera lookat 24.977 4.086 2.223
 fovy 30
 
-add /geo/ground geo:box
+add /geo/ground box
 set width 341
 set height 0.1
 set depth 341
@@ -25,7 +27,7 @@ position 28.348 -0.05 0
 diffuse 0.62 0.6 0.55 1
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/a0 geo:building
+add /geo/a0 building
 set kind "victorian"
 set seed 2
 set paint "olive"
@@ -41,7 +43,7 @@ roughness 0.08
 metalness 0.35
 connect /geo/a0/glass /obj/g0/geometry
 
-add /geo/a1 geo:building
+add /geo/a1 building
 set kind "victorian"
 set seed 2
 set paint "butter"
@@ -57,7 +59,7 @@ roughness 0.08
 metalness 0.35
 connect /geo/a1/glass /obj/g1/geometry
 
-add /geo/a2 geo:building
+add /geo/a2 building
 set kind "victorian"
 set seed 2
 set paint "sky"
@@ -73,7 +75,7 @@ roughness 0.08
 metalness 0.35
 connect /geo/a2/glass /obj/g2/geometry
 
-add /geo/a3 geo:building
+add /geo/a3 building
 set kind "victorian"
 set seed 2
 set paint "plum"
@@ -89,7 +91,7 @@ roughness 0.08
 metalness 0.35
 connect /geo/a3/glass /obj/g3/geometry
 
-add /geo/a4 geo:building
+add /geo/a4 building
 set kind "victorian"
 set seed 2
 set paint "midnight"
@@ -105,7 +107,7 @@ roughness 0.08
 metalness 0.35
 connect /geo/a4/glass /obj/g4/geometry
 
-add /geo/a5 geo:building
+add /geo/a5 building
 set kind "victorian"
 set seed 2
 set paint "rose"

@@ -1,3 +1,5 @@
+use @constructive-3d/buildings
+
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T10:30:00-07:00
@@ -15,7 +17,7 @@ position 1.869 1.309 4.055
 camera lookat 3.386 0.417 -0.407
 fovy 30
 
-add /geo/ground geo:box
+add /geo/ground box
 set width 58
 set height 0.1
 set depth 58
@@ -25,13 +27,13 @@ position 4.8 -0.05 0
 diffuse 0.62 0.6 0.55 1
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/a0 geo:grammar
+add /geo/a0 buildingGrammar
 set rules ["Mass = comp { front: Front | side: Wall | top: Wall }","Front = split(x) { 0.3: Wall | 1: Bay | 0.3: Wall }","Bay = split(y) { 0.4: Wall | 0.7: Part | 0.3: Wall }"]
 set width 1.6
 set height 1.4
 set depth 0.3
 set colors {"Wall":"#c2ae8e"}
-set parts {"Part":{"type":"geo:panel","motif":"plain","color":"#2f6b73","frameColor":"#f3ecd2","motifColor":"#d9a441"}}
+set parts {"Part":{"type":"wallPanel","motif":"plain","color":"#2f6b73","frameColor":"#f3ecd2","motifColor":"#d9a441"}}
 add geo
 name a0
 position 0.8 0 0
@@ -44,13 +46,13 @@ roughness 0.08
 metalness 0.35
 connect /geo/a0/glass /obj/g0/geometry
 
-add /geo/a1 geo:grammar
+add /geo/a1 buildingGrammar
 set rules ["Mass = comp { front: Front | side: Wall | top: Wall }","Front = split(x) { 0.3: Wall | 1: Bay | 0.3: Wall }","Bay = split(y) { 0.4: Wall | 0.7: Part | 0.3: Wall }"]
 set width 1.6
 set height 1.4
 set depth 0.3
 set colors {"Wall":"#c2ae8e"}
-set parts {"Part":{"type":"geo:panel","motif":"diamond","color":"#2f6b73","frameColor":"#f3ecd2","motifColor":"#d9a441"}}
+set parts {"Part":{"type":"wallPanel","motif":"diamond","color":"#2f6b73","frameColor":"#f3ecd2","motifColor":"#d9a441"}}
 add geo
 name a1
 position 2.8 0 0
@@ -63,13 +65,13 @@ roughness 0.08
 metalness 0.35
 connect /geo/a1/glass /obj/g1/geometry
 
-add /geo/a2 geo:grammar
+add /geo/a2 buildingGrammar
 set rules ["Mass = comp { front: Front | side: Wall | top: Wall }","Front = split(x) { 0.3: Wall | 1: Bay | 0.3: Wall }","Bay = split(y) { 0.4: Wall | 0.7: Part | 0.3: Wall }"]
 set width 1.6
 set height 1.4
 set depth 0.3
 set colors {"Wall":"#c2ae8e"}
-set parts {"Part":{"type":"geo:panel","motif":"sunburst","color":"#2f6b73","frameColor":"#f3ecd2","motifColor":"#d9a441"}}
+set parts {"Part":{"type":"wallPanel","motif":"sunburst","color":"#2f6b73","frameColor":"#f3ecd2","motifColor":"#d9a441"}}
 add geo
 name a2
 position 4.8 0 0
@@ -82,13 +84,13 @@ roughness 0.08
 metalness 0.35
 connect /geo/a2/glass /obj/g2/geometry
 
-add /geo/a3 geo:grammar
+add /geo/a3 buildingGrammar
 set rules ["Mass = comp { front: Front | side: Wall | top: Wall }","Front = split(x) { 0.3: Wall | 1: Bay | 0.3: Wall }","Bay = split(y) { 0.4: Wall | 0.7: Part | 0.3: Wall }"]
 set width 1.6
 set height 1.4
 set depth 0.3
 set colors {"Wall":"#c2ae8e"}
-set parts {"Part":{"type":"geo:panel","motif":"disc","color":"#2f6b73","frameColor":"#f3ecd2","motifColor":"#d9a441"}}
+set parts {"Part":{"type":"wallPanel","motif":"disc","color":"#2f6b73","frameColor":"#f3ecd2","motifColor":"#d9a441"}}
 add geo
 name a3
 position 6.8 0 0
@@ -101,13 +103,13 @@ roughness 0.08
 metalness 0.35
 connect /geo/a3/glass /obj/g3/geometry
 
-add /geo/a4 geo:grammar
+add /geo/a4 buildingGrammar
 set rules ["Mass = comp { front: Front | side: Wall | top: Wall }","Front = split(x) { 0.3: Wall | 1: Bay | 0.3: Wall }","Bay = split(y) { 0.4: Wall | 0.7: Part | 0.3: Wall }"]
 set width 1.6
 set height 1.4
 set depth 0.3
 set colors {"Wall":"#c2ae8e"}
-set parts {"Part":{"type":"geo:panel","motif":"cross","color":"#2f6b73","frameColor":"#f3ecd2","motifColor":"#d9a441"}}
+set parts {"Part":{"type":"wallPanel","motif":"cross","color":"#2f6b73","frameColor":"#f3ecd2","motifColor":"#d9a441"}}
 add geo
 name a4
 position 8.8 0 0

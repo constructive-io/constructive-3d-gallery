@@ -1,3 +1,5 @@
+use @constructive-3d/buildings
+
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T10:30:00-07:00
@@ -15,7 +17,7 @@ position 11.316 14.094 36.001
 camera lookat 26.118 5.386 -7.535
 fovy 30
 
-add /geo/ground geo:box
+add /geo/ground box
 set width 378
 set height 0.1
 set depth 378
@@ -25,7 +27,7 @@ position 31.492 -0.05 0
 diffuse 0.62 0.6 0.55 1
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/a0 geo:row
+add /geo/a0 buildingRow
 set kinds ["georgian"]
 set count 5
 set lot 12.5

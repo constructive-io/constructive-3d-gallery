@@ -1,3 +1,6 @@
+use @constructive-3d/patterns
+use @constructive-3d/people
+
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T15:30:00-07:00
@@ -5,7 +8,7 @@ include skies/fair.c3d
 view transform agx
 display none
 
-# geo:person, a shopper by hair: short, long, ponytail, afro, buzz, bob, from left to right.
+# person, a shopper by hair: short, long, ponytail, afro, buzz, bob, from left to right.
 
 s Cam0
 position 0 1.82 3.3
@@ -13,7 +16,7 @@ camera lookat 0 1.66 0
 fovy 20
 zfar 4000
 
-add /geo/ground geo:pattern
+add /geo/ground surfacePattern
 set kind concrete
 set width 600
 set depth 600
@@ -22,7 +25,7 @@ name ground
 position 0 -0.03 0
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/person-short geo:person
+add /geo/person-short person
 set kind shopper
 set hat none
 set hair short
@@ -32,7 +35,7 @@ position -1.35 0 0
 rotate 24 0 1 0
 connect /geo/person-short/geometry /obj/person-short/geometry
 
-add /geo/person-long geo:person
+add /geo/person-long person
 set kind shopper
 set hat none
 set hair long
@@ -42,7 +45,7 @@ position -0.81 0 0
 rotate 24 0 1 0
 connect /geo/person-long/geometry /obj/person-long/geometry
 
-add /geo/person-ponytail geo:person
+add /geo/person-ponytail person
 set kind shopper
 set hat none
 set hair ponytail
@@ -52,7 +55,7 @@ position -0.27 0 0
 rotate 24 0 1 0
 connect /geo/person-ponytail/geometry /obj/person-ponytail/geometry
 
-add /geo/person-afro geo:person
+add /geo/person-afro person
 set kind shopper
 set hat none
 set hair afro
@@ -62,7 +65,7 @@ position 0.27 0 0
 rotate 24 0 1 0
 connect /geo/person-afro/geometry /obj/person-afro/geometry
 
-add /geo/person-buzz geo:person
+add /geo/person-buzz person
 set kind shopper
 set hat none
 set hair buzz
@@ -72,7 +75,7 @@ position 0.81 0 0
 rotate 24 0 1 0
 connect /geo/person-buzz/geometry /obj/person-buzz/geometry
 
-add /geo/person-bob geo:person
+add /geo/person-bob person
 set kind shopper
 set hat none
 set hair bob

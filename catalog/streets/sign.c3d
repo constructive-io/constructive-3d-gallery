@@ -1,3 +1,6 @@
+use @constructive-3d/patterns
+use @constructive-3d/streets
+
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T15:30:00-07:00
@@ -5,7 +8,7 @@ include skies/fair.c3d
 view transform agx
 display none
 
-# geo:sign: stop, yield, round, panel, name, from left to right.
+# streetSign: stop, yield, round, panel, name, from left to right.
 
 s Cam0
 position 0.2 2.5 8.2
@@ -13,7 +16,7 @@ camera lookat 0 2.45 0
 fovy 22
 zfar 4000
 
-add /geo/ground geo:pattern
+add /geo/ground surfacePattern
 set kind concrete
 set width 600
 set depth 600
@@ -22,7 +25,7 @@ name ground
 position 0 -0.03 0
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/sign-stop geo:sign
+add /geo/sign-stop streetSign
 set kind stop
 add geo
 name sign-stop
@@ -30,7 +33,7 @@ position -3 0 0
 rotate 8 0 1 0
 connect /geo/sign-stop/geometry /obj/sign-stop/geometry
 
-add /geo/sign-yield geo:sign
+add /geo/sign-yield streetSign
 set kind yield
 add geo
 name sign-yield
@@ -38,7 +41,7 @@ position -1.5 0 0
 rotate 8 0 1 0
 connect /geo/sign-yield/geometry /obj/sign-yield/geometry
 
-add /geo/sign-round geo:sign
+add /geo/sign-round streetSign
 set kind round
 add geo
 name sign-round
@@ -46,7 +49,7 @@ position 0 0 0
 rotate 8 0 1 0
 connect /geo/sign-round/geometry /obj/sign-round/geometry
 
-add /geo/sign-panel geo:sign
+add /geo/sign-panel streetSign
 set kind panel
 add geo
 name sign-panel
@@ -54,7 +57,7 @@ position 1.5 0 0
 rotate 8 0 1 0
 connect /geo/sign-panel/geometry /obj/sign-panel/geometry
 
-add /geo/sign-name geo:sign
+add /geo/sign-name streetSign
 set kind name
 add geo
 name sign-name

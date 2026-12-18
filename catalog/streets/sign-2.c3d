@@ -1,3 +1,6 @@
+use @constructive-3d/patterns
+use @constructive-3d/streets
+
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T15:30:00-07:00
@@ -5,7 +8,7 @@ include skies/fair.c3d
 view transform agx
 display none
 
-# geo:sign: speed, oneway, warning, bus, from left to right.
+# streetSign: speed, oneway, warning, bus, from left to right.
 
 s Cam0
 position 0.2 2.5 8.2
@@ -13,7 +16,7 @@ camera lookat 0 2.45 0
 fovy 22
 zfar 4000
 
-add /geo/ground geo:pattern
+add /geo/ground surfacePattern
 set kind concrete
 set width 600
 set depth 600
@@ -22,7 +25,7 @@ name ground
 position 0 -0.03 0
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/sign-speed geo:sign
+add /geo/sign-speed streetSign
 set kind speed
 add geo
 name sign-speed
@@ -30,7 +33,7 @@ position -2.25 0 0
 rotate 8 0 1 0
 connect /geo/sign-speed/geometry /obj/sign-speed/geometry
 
-add /geo/sign-oneway geo:sign
+add /geo/sign-oneway streetSign
 set kind oneway
 add geo
 name sign-oneway
@@ -38,7 +41,7 @@ position -0.75 0 0
 rotate 8 0 1 0
 connect /geo/sign-oneway/geometry /obj/sign-oneway/geometry
 
-add /geo/sign-warning geo:sign
+add /geo/sign-warning streetSign
 set kind warning
 add geo
 name sign-warning
@@ -46,7 +49,7 @@ position 0.75 0 0
 rotate 8 0 1 0
 connect /geo/sign-warning/geometry /obj/sign-warning/geometry
 
-add /geo/sign-bus geo:sign
+add /geo/sign-bus streetSign
 set kind bus
 add geo
 name sign-bus

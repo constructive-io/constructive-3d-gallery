@@ -1,3 +1,5 @@
+use @constructive-3d/buildings
+
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T10:30:00-07:00
@@ -15,7 +17,7 @@ position 3.409 2.045 7.016
 camera lookat 6.068 0.48 -0.806
 fovy 30
 
-add /geo/ground geo:box
+add /geo/ground box
 set width 105
 set height 0.1
 set depth 105
@@ -25,7 +27,7 @@ position 8.7 -0.05 0
 diffuse 0.62 0.6 0.55 1
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/a0 geo:fence
+add /geo/a0 fence
 set kind "iron"
 set height 1.4
 set gate 1.2
@@ -36,7 +38,7 @@ position 0 0 0
 roughness 0.85
 connect /geo/a0/geometry /obj/a0/geometry
 
-add /geo/a1 geo:fence
+add /geo/a1 fence
 set spacing 0.16
 set picket 0.07
 set height 0.9
@@ -48,7 +50,7 @@ position 7.2 0 0
 roughness 0.85
 connect /geo/a1/geometry /obj/a1/geometry
 
-add /geo/a2 geo:fence
+add /geo/a2 fence
 set kind "board"
 set height 1.6
 set width 5

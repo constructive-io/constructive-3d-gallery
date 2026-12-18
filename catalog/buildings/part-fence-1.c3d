@@ -1,3 +1,5 @@
+use @constructive-3d/buildings
+
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T10:30:00-07:00
@@ -15,7 +17,7 @@ position 4.007 2.29 8.184
 camera lookat 7.113 0.462 -0.953
 fovy 30
 
-add /geo/ground geo:box
+add /geo/ground box
 set width 123
 set height 0.1
 set depth 123
@@ -25,7 +27,7 @@ position 10.2 -0.05 0
 diffuse 0.62 0.6 0.55 1
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/a0 geo:fence
+add /geo/a0 fence
 set gate 1
 add geo
 name a0
@@ -33,7 +35,7 @@ position 0 0 0
 roughness 0.85
 connect /geo/a0/geometry /obj/a0/geometry
 
-add /geo/a1 geo:fence
+add /geo/a1 fence
 set kind "board"
 set height 1.8
 set color "#9a7a58"
@@ -43,7 +45,7 @@ position 7.2 0 0
 roughness 0.85
 connect /geo/a1/geometry /obj/a1/geometry
 
-add /geo/a2 geo:fence
+add /geo/a2 fence
 set kind "rail"
 set height 1.2
 set bay 2

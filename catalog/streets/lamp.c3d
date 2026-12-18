@@ -1,3 +1,6 @@
+use @constructive-3d/patterns
+use @constructive-3d/streets
+
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T15:30:00-07:00
@@ -5,7 +8,7 @@ include skies/fair.c3d
 view transform agx
 display none
 
-# geo:lamp: acorn, lantern, globe, twin, triple, crook, cobra, modern, path, from left to right.
+# streetLamp: acorn, lantern, globe, twin, triple, crook, cobra, modern, path, from left to right.
 
 s Cam0
 position 0 5 20.5
@@ -13,7 +16,7 @@ camera lookat 0 4.9 0
 fovy 30
 zfar 4000
 
-add /geo/ground geo:pattern
+add /geo/ground surfacePattern
 set kind concrete
 set width 600
 set depth 600
@@ -22,7 +25,7 @@ name ground
 position 0 -0.03 0
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/lamp-acorn geo:lamp
+add /geo/lamp-acorn streetLamp
 set kind acorn
 add geo
 name lamp-acorn
@@ -36,7 +39,7 @@ rotate 90 0 1 0
 emission 2.4 2.1 1.4 1
 connect /geo/lamp-acorn/lantern /obj/lamp-acorn-light/geometry
 
-add /geo/lamp-lantern geo:lamp
+add /geo/lamp-lantern streetLamp
 set kind lantern
 add geo
 name lamp-lantern
@@ -50,7 +53,7 @@ rotate 90 0 1 0
 emission 2.4 2.1 1.4 1
 connect /geo/lamp-lantern/lantern /obj/lamp-lantern-light/geometry
 
-add /geo/lamp-globe geo:lamp
+add /geo/lamp-globe streetLamp
 set kind globe
 add geo
 name lamp-globe
@@ -64,7 +67,7 @@ rotate 90 0 1 0
 emission 2.4 2.1 1.4 1
 connect /geo/lamp-globe/lantern /obj/lamp-globe-light/geometry
 
-add /geo/lamp-twin geo:lamp
+add /geo/lamp-twin streetLamp
 set kind twin
 add geo
 name lamp-twin
@@ -78,7 +81,7 @@ rotate 90 0 1 0
 emission 2.4 2.1 1.4 1
 connect /geo/lamp-twin/lantern /obj/lamp-twin-light/geometry
 
-add /geo/lamp-triple geo:lamp
+add /geo/lamp-triple streetLamp
 set kind triple
 add geo
 name lamp-triple
@@ -92,7 +95,7 @@ rotate 90 0 1 0
 emission 2.4 2.1 1.4 1
 connect /geo/lamp-triple/lantern /obj/lamp-triple-light/geometry
 
-add /geo/lamp-crook geo:lamp
+add /geo/lamp-crook streetLamp
 set kind crook
 add geo
 name lamp-crook
@@ -106,7 +109,7 @@ rotate 90 0 1 0
 emission 2.4 2.1 1.4 1
 connect /geo/lamp-crook/lantern /obj/lamp-crook-light/geometry
 
-add /geo/lamp-cobra geo:lamp
+add /geo/lamp-cobra streetLamp
 set kind cobra
 add geo
 name lamp-cobra
@@ -120,7 +123,7 @@ rotate 90 0 1 0
 emission 2.4 2.1 1.4 1
 connect /geo/lamp-cobra/lantern /obj/lamp-cobra-light/geometry
 
-add /geo/lamp-modern geo:lamp
+add /geo/lamp-modern streetLamp
 set kind modern
 add geo
 name lamp-modern
@@ -134,7 +137,7 @@ rotate 90 0 1 0
 emission 2.4 2.1 1.4 1
 connect /geo/lamp-modern/lantern /obj/lamp-modern-light/geometry
 
-add /geo/lamp-path geo:lamp
+add /geo/lamp-path streetLamp
 set kind path
 add geo
 name lamp-path

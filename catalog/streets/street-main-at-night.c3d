@@ -1,3 +1,7 @@
+use @constructive-3d/patterns
+use @constructive-3d/plants
+use @constructive-3d/streets
+
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T21:40:00-07:00
@@ -13,7 +17,7 @@ camera lookat 10 2.4 7
 fovy 46
 zfar 4000
 
-add /geo/ground geo:pattern
+add /geo/ground surfacePattern
 set kind concrete
 set width 600
 set depth 600
@@ -22,7 +26,7 @@ name ground
 position 0 -0.03 0
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/street geo:street
+add /geo/street street
 set kind main
 set length 90
 add geo
@@ -39,12 +43,12 @@ light point
 light intensity 60
 connect /geo/street/lamps /obj/lights/points
 
-add /geo/tree geo:plant
+add /geo/tree plant
 set kind tree
 set height 6
 set spread 3.6
 set seed 4
-add /geo/trees geo:copy
+add /geo/trees copy
 set orient none
 set instances on
 connect /geo/street/trees /geo/trees/points

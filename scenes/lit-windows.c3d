@@ -1,3 +1,6 @@
+use @constructive-3d/buildings
+use @constructive-3d/patterns
+
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T21:05:00-07:00
@@ -5,7 +8,7 @@ include skies/fair.c3d
 view transform agx
 display none
 
-# A row of houses after dark. geo:lit takes the row's glass and gives it back as lit windows, warm and cool,
+# A row of houses after dark. windowLighting takes the row's glass and gives it back as lit windows, warm and cool,
 # and dark ones; each is drawn as an object of its own.
 # Try: set share 0.8, set cool 0.6, another seed on /geo/lit, set reach 0 (each pane by itself).
 
@@ -15,7 +18,7 @@ camera lookat 2 6 0
 fovy 40
 zfar 4000
 
-add /geo/ground geo:pattern
+add /geo/ground surfacePattern
 set kind concrete
 set width 600
 set depth 600
@@ -24,7 +27,7 @@ name ground
 position 0 -0.03 0
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/row geo:row
+add /geo/row buildingRow
 set count 9
 set seed 4
 add geo
@@ -32,7 +35,7 @@ name row
 roughness 0.85
 connect /geo/row/geometry /obj/row/geometry
 
-add /geo/lit geo:lit
+add /geo/lit windowLighting
 set share 0.45
 connect /geo/row/glass /geo/lit/glass
 add geo

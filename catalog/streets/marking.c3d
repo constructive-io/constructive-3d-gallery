@@ -1,3 +1,6 @@
+use @constructive-3d/patterns
+use @constructive-3d/streets
+
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T15:30:00-07:00
@@ -5,7 +8,7 @@ include skies/fair.c3d
 view transform agx
 display none
 
-# geo:marking: arrow, left, right, left-straight, straight-right, bike, bike-lane, sharrow, diamond, from left to right.
+# roadMarking: arrow, left, right, left-straight, straight-right, bike, bike-lane, sharrow, diamond, from left to right.
 
 s Cam0
 position 0 13 15.5
@@ -13,7 +16,7 @@ camera lookat 0 0 0.6
 fovy 29
 zfar 4000
 
-add /geo/ground geo:pattern
+add /geo/ground surfacePattern
 set kind asphalt
 set width 600
 set depth 600
@@ -22,7 +25,7 @@ name ground
 position 0 -0.03 0
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/marking-arrow geo:marking
+add /geo/marking-arrow roadMarking
 set kind arrow
 add geo
 name marking-arrow
@@ -30,7 +33,7 @@ position -12.4 0 0
 rotate 90 0 1 0
 connect /geo/marking-arrow/geometry /obj/marking-arrow/geometry
 
-add /geo/marking-left geo:marking
+add /geo/marking-left roadMarking
 set kind left
 add geo
 name marking-left
@@ -38,7 +41,7 @@ position -9.3 0 0
 rotate 90 0 1 0
 connect /geo/marking-left/geometry /obj/marking-left/geometry
 
-add /geo/marking-right geo:marking
+add /geo/marking-right roadMarking
 set kind right
 add geo
 name marking-right
@@ -46,7 +49,7 @@ position -6.2 0 0
 rotate 90 0 1 0
 connect /geo/marking-right/geometry /obj/marking-right/geometry
 
-add /geo/marking-left-straight geo:marking
+add /geo/marking-left-straight roadMarking
 set kind left-straight
 add geo
 name marking-left-straight
@@ -54,7 +57,7 @@ position -3.1 0 0
 rotate 90 0 1 0
 connect /geo/marking-left-straight/geometry /obj/marking-left-straight/geometry
 
-add /geo/marking-straight-right geo:marking
+add /geo/marking-straight-right roadMarking
 set kind straight-right
 add geo
 name marking-straight-right
@@ -62,7 +65,7 @@ position 0 0 0
 rotate 90 0 1 0
 connect /geo/marking-straight-right/geometry /obj/marking-straight-right/geometry
 
-add /geo/marking-bike geo:marking
+add /geo/marking-bike roadMarking
 set kind bike
 add geo
 name marking-bike
@@ -70,7 +73,7 @@ position 3.1 0 0
 rotate 90 0 1 0
 connect /geo/marking-bike/geometry /obj/marking-bike/geometry
 
-add /geo/marking-bike-lane geo:marking
+add /geo/marking-bike-lane roadMarking
 set kind bike-lane
 add geo
 name marking-bike-lane
@@ -78,7 +81,7 @@ position 6.2 0 0
 rotate 90 0 1 0
 connect /geo/marking-bike-lane/geometry /obj/marking-bike-lane/geometry
 
-add /geo/marking-sharrow geo:marking
+add /geo/marking-sharrow roadMarking
 set kind sharrow
 add geo
 name marking-sharrow
@@ -86,7 +89,7 @@ position 9.3 0 0
 rotate 90 0 1 0
 connect /geo/marking-sharrow/geometry /obj/marking-sharrow/geometry
 
-add /geo/marking-diamond geo:marking
+add /geo/marking-diamond roadMarking
 set kind diamond
 add geo
 name marking-diamond

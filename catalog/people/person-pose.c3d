@@ -1,3 +1,6 @@
+use @constructive-3d/patterns
+use @constructive-3d/people
+
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T15:30:00-07:00
@@ -5,7 +8,7 @@ include skies/fair.c3d
 view transform agx
 display none
 
-# geo:person, a commuter by pose: idle, sit-ground, jog, walk, swagger, wave, from left to right.
+# person, a commuter by pose: idle, sit-ground, jog, walk, swagger, wave, from left to right.
 
 s Cam0
 position 0 1.8 11
@@ -13,7 +16,7 @@ camera lookat 0 0.9 0
 fovy 22
 zfar 4000
 
-add /geo/ground geo:pattern
+add /geo/ground surfacePattern
 set kind concrete
 set width 600
 set depth 600
@@ -22,7 +25,7 @@ name ground
 position 0 -0.03 0
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/person-idle geo:person
+add /geo/person-idle person
 set kind commuter
 set carries none
 set pose idle
@@ -32,7 +35,7 @@ position -3.25 0 0
 rotate 18 0 1 0
 connect /geo/person-idle/geometry /obj/person-idle/geometry
 
-add /geo/person-sit-ground geo:person
+add /geo/person-sit-ground person
 set kind commuter
 set carries none
 set pose sit-ground
@@ -42,7 +45,7 @@ position -1.95 0 0
 rotate 18 0 1 0
 connect /geo/person-sit-ground/geometry /obj/person-sit-ground/geometry
 
-add /geo/person-jog geo:person
+add /geo/person-jog person
 set kind commuter
 set carries none
 set pose jog
@@ -52,7 +55,7 @@ position -0.65 0 0
 rotate 18 0 1 0
 connect /geo/person-jog/geometry /obj/person-jog/geometry
 
-add /geo/person-walk geo:person
+add /geo/person-walk person
 set kind commuter
 set carries none
 set pose walk
@@ -62,7 +65,7 @@ position 0.65 0 0
 rotate 18 0 1 0
 connect /geo/person-walk/geometry /obj/person-walk/geometry
 
-add /geo/person-swagger geo:person
+add /geo/person-swagger person
 set kind commuter
 set carries none
 set pose swagger
@@ -72,7 +75,7 @@ position 1.95 0 0
 rotate 18 0 1 0
 connect /geo/person-swagger/geometry /obj/person-swagger/geometry
 
-add /geo/person-wave geo:person
+add /geo/person-wave person
 set kind commuter
 set carries none
 set pose wave

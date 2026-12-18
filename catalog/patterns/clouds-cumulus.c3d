@@ -1,3 +1,5 @@
+use @constructive-3d/patterns
+
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T15:30:00-07:00
@@ -14,7 +16,7 @@ position 0 1.7 0
 camera lookat 0 42 -100
 fovy 62
 
-add /geo/ground geo:box
+add /geo/ground box
 set width 4000
 set height 0.1
 set depth 4000
@@ -24,7 +26,7 @@ position 0 -0.05 0
 diffuse 0.36 0.46 0.3 1
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/sky geo:clouds
+add /geo/sky clouds
 set kind "cumulus"
 add geo
 name clouds

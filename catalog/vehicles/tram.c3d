@@ -1,3 +1,6 @@
+use @constructive-3d/patterns
+use @constructive-3d/vehicles
+
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T15:30:00-07:00
@@ -5,7 +8,7 @@ include skies/fair.c3d
 view transform agx
 display none
 
-# geo:tram: cablecar, from left to right.
+# tram: cablecar, from left to right.
 
 s Cam0
 position 0 4.4 25
@@ -13,7 +16,7 @@ camera lookat 0 1.7 0
 fovy 26
 zfar 4000
 
-add /geo/ground geo:pattern
+add /geo/ground surfacePattern
 set kind asphalt
 set width 600
 set depth 600
@@ -22,7 +25,7 @@ name ground
 position 0 -0.03 0
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/tram-cablecar geo:tram
+add /geo/tram-cablecar tram
 set kind cablecar
 add geo
 name tram-cablecar

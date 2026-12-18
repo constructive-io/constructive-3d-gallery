@@ -1,3 +1,6 @@
+use @constructive-3d/patterns
+use @constructive-3d/people
+
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T15:30:00-07:00
@@ -5,7 +8,7 @@ include skies/fair.c3d
 view transform agx
 display none
 
-# geo:person, a jogger by carries: none, cup, tote, board, riding, from left to right.
+# person, a jogger by carries: none, cup, tote, board, riding, from left to right.
 
 s Cam0
 position 0 1.75 8.2
@@ -13,7 +16,7 @@ camera lookat 0 0.92 0
 fovy 22
 zfar 4000
 
-add /geo/ground geo:pattern
+add /geo/ground surfacePattern
 set kind concrete
 set width 600
 set depth 600
@@ -22,7 +25,7 @@ name ground
 position 0 -0.03 0
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/person-none geo:person
+add /geo/person-none person
 set kind jogger
 set pose stroll
 set carries none
@@ -32,7 +35,7 @@ position -2.7 0 0
 rotate 18 0 1 0
 connect /geo/person-none/geometry /obj/person-none/geometry
 
-add /geo/person-cup geo:person
+add /geo/person-cup person
 set kind jogger
 set pose stroll
 set carries cup
@@ -42,7 +45,7 @@ position -1.35 0 0
 rotate 18 0 1 0
 connect /geo/person-cup/geometry /obj/person-cup/geometry
 
-add /geo/person-tote geo:person
+add /geo/person-tote person
 set kind jogger
 set pose stroll
 set carries tote
@@ -52,7 +55,7 @@ position 0 0 0
 rotate 18 0 1 0
 connect /geo/person-tote/geometry /obj/person-tote/geometry
 
-add /geo/person-board geo:person
+add /geo/person-board person
 set kind jogger
 set pose stroll
 set carries board
@@ -63,7 +66,7 @@ position 1.35 0 0
 rotate 18 0 1 0
 connect /geo/person-board/geometry /obj/person-board/geometry
 
-add /geo/person-riding geo:person
+add /geo/person-riding person
 set kind jogger
 set pose stroll
 set carries riding

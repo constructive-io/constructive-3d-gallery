@@ -1,3 +1,8 @@
+use @constructive-3d/buildings
+use @constructive-3d/patterns
+use @constructive-3d/plants
+use @constructive-3d/streets
+
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T17:20:00-07:00
@@ -16,7 +21,7 @@ camera lookat 2 1.5 -1
 fovy 40
 zfar 4000
 
-add /geo/ground geo:pattern
+add /geo/ground surfacePattern
 set kind concrete
 set width 600
 set depth 600
@@ -25,7 +30,7 @@ name ground
 position 0 -0.03 0
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/street geo:street
+add /geo/street street
 set kind main
 set length 110
 set people 0.9
@@ -38,11 +43,11 @@ name lanterns
 emission 1.6 1.5 1.2 1
 connect /geo/street/lanterns /obj/lanterns/geometry
 
-add /geo/tree geo:plant
+add /geo/tree plant
 set kind tree
 set height 6
 set spread 3.6
-add /geo/trees geo:copy
+add /geo/trees copy
 set orient none
 set instances on
 connect /geo/street/trees /geo/trees/points
@@ -52,7 +57,7 @@ name trees
 connect /geo/trees/geometry /obj/trees/geometry
 
 # A row of houses stands along x, its fronts to +z.
-add /geo/north geo:row
+add /geo/north buildingRow
 set count 14
 set seed 4
 add geo

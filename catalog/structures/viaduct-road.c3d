@@ -1,3 +1,6 @@
+use @constructive-3d/patterns
+use @constructive-3d/structures
+
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T16:10:00-07:00
@@ -5,7 +8,7 @@ include skies/fair.c3d
 view transform agx
 display none
 
-# geo:viaduct, the kind road
+# viaduct, the kind road
 
 s Cam0
 position -22 18 88
@@ -13,7 +16,7 @@ camera lookat 0 6.5 0
 fovy 35
 zfar 20000
 
-add /geo/ground geo:pattern
+add /geo/ground surfacePattern
 set kind grass
 set width 6000
 set depth 6000
@@ -22,7 +25,7 @@ name ground
 position 0 -0.03 0
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/viaduct-road geo:viaduct
+add /geo/viaduct-road viaduct
 set kind road
 add geo
 name viaduct-road

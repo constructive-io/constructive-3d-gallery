@@ -1,3 +1,6 @@
+use @constructive-3d/patterns
+use @constructive-3d/streets
+
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T15:30:00-07:00
@@ -5,7 +8,7 @@ include skies/fair.c3d
 view transform agx
 display none
 
-# geo:road: two-way, one-way, four-lane, turn-lane, country, from left to right.
+# road: two-way, one-way, four-lane, turn-lane, country, from left to right.
 
 s Cam0
 position 0 52 92
@@ -13,7 +16,7 @@ camera lookat 0 0 3
 fovy 31
 zfar 4000
 
-add /geo/ground geo:pattern
+add /geo/ground surfacePattern
 set kind concrete
 set width 600
 set depth 600
@@ -22,7 +25,7 @@ name ground
 position 0 -0.03 0
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/road-two-way geo:road
+add /geo/road-two-way road
 set kind two-way
 set length 44
 set crosswalks start
@@ -36,7 +39,7 @@ position -44 0 0
 rotate 90 0 1 0
 connect /geo/road-two-way/geometry /obj/road-two-way/geometry
 
-add /geo/road-one-way geo:road
+add /geo/road-one-way road
 set kind one-way
 set length 44
 set crosswalks start
@@ -50,7 +53,7 @@ position -22 0 0
 rotate 90 0 1 0
 connect /geo/road-one-way/geometry /obj/road-one-way/geometry
 
-add /geo/road-four-lane geo:road
+add /geo/road-four-lane road
 set kind four-lane
 set length 44
 set crosswalks start
@@ -64,7 +67,7 @@ position 0 0 0
 rotate 90 0 1 0
 connect /geo/road-four-lane/geometry /obj/road-four-lane/geometry
 
-add /geo/road-turn-lane geo:road
+add /geo/road-turn-lane road
 set kind turn-lane
 set length 44
 set crosswalks start
@@ -78,7 +81,7 @@ position 22 0 0
 rotate 90 0 1 0
 connect /geo/road-turn-lane/geometry /obj/road-turn-lane/geometry
 
-add /geo/road-country geo:road
+add /geo/road-country road
 set kind country
 set length 44
 set crosswalks start

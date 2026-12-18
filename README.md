@@ -8,12 +8,15 @@ They are kept here, and not with the software, so that the software stays small 
 ## Render one yourself
 
 ```sh
-npm install -g constructive-3d
+npm install -g constructive-3d@0.22.0
 constructive-3d render catalog/people/person.c3d --frames 0-0 --out out
 ```
 
 Rendering needs Chrome or Chromium (`--browser <executable>` if it is not found). `constructive-3d check <scene>`
 says what is wrong with a scene.
+
+Scene files declare their asset libraries with `use @constructive-3d/<package>`. Operator names follow
+`[ctx:][ns::]name[::ver]`; the gallery uses short names such as `person` and `surfacePattern`.
 
 ## Example scenes
 
@@ -481,8 +484,6 @@ Every kind of every asset. Each package's page says what each setting does.
 - `scenes/` is for larger examples: a scene, and its picture beside it under the same name.
 - `./index.ts` regenerates this page with Node.js 22.18 or newer.
 
-## Credits
-
-This gallery grew out of [Vim3D](https://github.com/vim3d/vim3d). Thanks to its contributors for laying the groundwork.
+## License
 
 Licensed under [BSD-3-Clause](LICENSE).

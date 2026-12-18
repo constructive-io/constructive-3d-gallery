@@ -1,3 +1,6 @@
+use @constructive-3d/patterns
+use @constructive-3d/vehicles
+
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T15:30:00-07:00
@@ -5,7 +8,7 @@ include skies/fair.c3d
 view transform agx
 display none
 
-# geo:car, a sedan by livery: none, stripes, pinstripe, two-tone, checker, band, from left to right.
+# car, a sedan by livery: none, stripes, pinstripe, two-tone, checker, band, from left to right.
 
 s Cam0
 position 0 3 19
@@ -13,7 +16,7 @@ camera lookat 0 0.7 0
 fovy 21
 zfar 4000
 
-add /geo/ground geo:pattern
+add /geo/ground surfacePattern
 set kind concrete
 set width 600
 set depth 600
@@ -22,7 +25,7 @@ name ground
 position 0 -0.03 0
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/car-none geo:car
+add /geo/car-none car
 set livery none
 set color "#a8352b"
 set bandColor "#efe9da"
@@ -40,7 +43,7 @@ diffuse 1 1 1 0.25
 roughness 0.2
 connect /geo/car-none/glass /obj/car-none-glass/geometry
 
-add /geo/car-stripes geo:car
+add /geo/car-stripes car
 set livery stripes
 set color "#a8352b"
 set bandColor "#efe9da"
@@ -58,7 +61,7 @@ diffuse 1 1 1 0.25
 roughness 0.2
 connect /geo/car-stripes/glass /obj/car-stripes-glass/geometry
 
-add /geo/car-pinstripe geo:car
+add /geo/car-pinstripe car
 set livery pinstripe
 set color "#a8352b"
 set bandColor "#efe9da"
@@ -76,7 +79,7 @@ diffuse 1 1 1 0.25
 roughness 0.2
 connect /geo/car-pinstripe/glass /obj/car-pinstripe-glass/geometry
 
-add /geo/car-two-tone geo:car
+add /geo/car-two-tone car
 set livery two-tone
 set color "#a8352b"
 set bandColor "#efe9da"
@@ -94,7 +97,7 @@ diffuse 1 1 1 0.25
 roughness 0.2
 connect /geo/car-two-tone/glass /obj/car-two-tone-glass/geometry
 
-add /geo/car-checker geo:car
+add /geo/car-checker car
 set livery checker
 set color "#a8352b"
 set bandColor "#efe9da"
@@ -112,7 +115,7 @@ diffuse 1 1 1 0.25
 roughness 0.2
 connect /geo/car-checker/glass /obj/car-checker-glass/geometry
 
-add /geo/car-band geo:car
+add /geo/car-band car
 set livery band
 set color "#a8352b"
 set bandColor "#efe9da"

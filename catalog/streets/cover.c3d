@@ -1,3 +1,6 @@
+use @constructive-3d/patterns
+use @constructive-3d/streets
+
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T15:30:00-07:00
@@ -5,7 +8,7 @@ include skies/fair.c3d
 view transform agx
 display none
 
-# geo:cover: manhole, drain, utility, valve, vault, from left to right.
+# utilityCover: manhole, drain, utility, valve, vault, from left to right.
 
 s Cam0
 position 0 4.2 5.2
@@ -13,7 +16,7 @@ camera lookat 0 0 0.3
 fovy 31
 zfar 4000
 
-add /geo/ground geo:pattern
+add /geo/ground surfacePattern
 set kind asphalt
 set width 600
 set depth 600
@@ -22,35 +25,35 @@ name ground
 position 0 -0.03 0
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/cover-manhole geo:cover
+add /geo/cover-manhole utilityCover
 set kind manhole
 add geo
 name cover-manhole
 position -3.2 0 0
 connect /geo/cover-manhole/geometry /obj/cover-manhole/geometry
 
-add /geo/cover-drain geo:cover
+add /geo/cover-drain utilityCover
 set kind drain
 add geo
 name cover-drain
 position -1.6 0 0
 connect /geo/cover-drain/geometry /obj/cover-drain/geometry
 
-add /geo/cover-utility geo:cover
+add /geo/cover-utility utilityCover
 set kind utility
 add geo
 name cover-utility
 position 0 0 0
 connect /geo/cover-utility/geometry /obj/cover-utility/geometry
 
-add /geo/cover-valve geo:cover
+add /geo/cover-valve utilityCover
 set kind valve
 add geo
 name cover-valve
 position 1.6 0 0
 connect /geo/cover-valve/geometry /obj/cover-valve/geometry
 
-add /geo/cover-vault geo:cover
+add /geo/cover-vault utilityCover
 set kind vault
 add geo
 name cover-vault

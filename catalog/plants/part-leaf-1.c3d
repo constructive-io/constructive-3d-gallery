@@ -1,3 +1,5 @@
+use @constructive-3d/plants
+
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T10:30:00-07:00
@@ -15,7 +17,7 @@ position 3.621 3.458 1.537
 camera lookat 3.621 0.051 0.004
 fovy 30
 
-add /geo/ground geo:box
+add /geo/ground box
 set width 44
 set height 0.1
 set depth 44
@@ -25,7 +27,7 @@ position 3.621 -0.05 0
 diffuse 0.62 0.6 0.55 1
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/a0 geo:leaf
+add /geo/a0 leaf
 set shape "strap"
 set width 0.14
 set arch 8
@@ -37,7 +39,7 @@ position 0 0.047 0
 roughness 0.85
 connect /geo/a0/geometry /obj/a0/geometry
 
-add /geo/a1 geo:leaf
+add /geo/a1 leaf
 set shape "sword"
 set width 0.14
 set arch 8
@@ -49,7 +51,7 @@ position 1.249 0.047 0
 roughness 0.85
 connect /geo/a1/geometry /obj/a1/geometry
 
-add /geo/a2 geo:leaf
+add /geo/a2 leaf
 set shape "lance"
 set width 0.5
 set arch 8
@@ -61,7 +63,7 @@ position 2.497 0.047 0
 roughness 0.85
 connect /geo/a2/geometry /obj/a2/geometry
 
-add /geo/a3 geo:leaf
+add /geo/a3 leaf
 set shape "ovate"
 set width 0.5
 set arch 8
@@ -73,7 +75,7 @@ position 3.746 0.047 0
 roughness 0.85
 connect /geo/a3/geometry /obj/a3/geometry
 
-add /geo/a4 geo:leaf
+add /geo/a4 leaf
 set shape "heart"
 set width 0.5
 set arch 8
@@ -85,7 +87,7 @@ position 4.995 0.047 0
 roughness 0.85
 connect /geo/a4/geometry /obj/a4/geometry
 
-add /geo/a5 geo:leaf
+add /geo/a5 leaf
 set shape "round"
 set width 0.5
 set arch 8

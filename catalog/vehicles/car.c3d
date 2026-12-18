@@ -1,3 +1,6 @@
+use @constructive-3d/patterns
+use @constructive-3d/vehicles
+
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T15:30:00-07:00
@@ -5,7 +8,7 @@ include skies/fair.c3d
 view transform agx
 display none
 
-# geo:car: sedan, taxi, hatchback, from left to right.
+# car: sedan, taxi, hatchback, from left to right.
 
 s Cam0
 position 0 2.5 15.5
@@ -13,7 +16,7 @@ camera lookat 0 0.65 0
 fovy 21
 zfar 4000
 
-add /geo/ground geo:pattern
+add /geo/ground surfacePattern
 set kind concrete
 set width 600
 set depth 600
@@ -22,7 +25,7 @@ name ground
 position 0 -0.03 0
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/car-sedan geo:car
+add /geo/car-sedan car
 set kind sedan
 set glass clear
 add geo
@@ -38,7 +41,7 @@ diffuse 1 1 1 0.25
 roughness 0.2
 connect /geo/car-sedan/glass /obj/car-sedan-glass/geometry
 
-add /geo/car-taxi geo:car
+add /geo/car-taxi car
 set kind taxi
 set glass clear
 add geo
@@ -54,7 +57,7 @@ diffuse 1 1 1 0.25
 roughness 0.2
 connect /geo/car-taxi/glass /obj/car-taxi-glass/geometry
 
-add /geo/car-hatchback geo:car
+add /geo/car-hatchback car
 set kind hatchback
 set glass clear
 add geo

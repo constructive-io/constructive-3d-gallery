@@ -1,3 +1,5 @@
+use @constructive-3d/buildings
+
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T10:30:00-07:00
@@ -15,7 +17,7 @@ position 4.631 3.435 10.989
 camera lookat 8.595 1.103 -0.67
 fovy 30
 
-add /geo/ground geo:box
+add /geo/ground box
 set width 144
 set height 0.1
 set depth 144
@@ -25,13 +27,13 @@ position 11.92 -0.05 0
 diffuse 0.62 0.6 0.55 1
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/a0 geo:grammar
+add /geo/a0 buildingGrammar
 set rules ["Mass = comp { front: Front | side: Wall | top: Wall }","Front = split(x) { 1.1: Wall | 5: Bay | 1.1: Wall }","Bay = split(y) { 0: Wall | 3.4: Part | 0.41: Wall }"]
 set width 7.2
 set height 3.81
 set depth 0.3
 set colors {"Wall":"#c2ae8e"}
-set parts {"Part":{"type":"geo:storefront","wallColor":"#c2ae8e"}}
+set parts {"Part":{"type":"storefront","wallColor":"#c2ae8e"}}
 add geo
 name a0
 position 3.6 0 0
@@ -44,13 +46,13 @@ roughness 0.08
 metalness 0.35
 connect /geo/a0/glass /obj/g0/geometry
 
-add /geo/a1 geo:grammar
+add /geo/a1 buildingGrammar
 set rules ["Mass = comp { front: Front | side: Wall | top: Wall }","Front = split(x) { 1.32: Wall | 6: Bay | 1.32: Wall }","Bay = split(y) { 0: Wall | 3.4: Part | 0.41: Wall }"]
 set width 8.64
 set height 3.81
 set depth 0.3
 set colors {"Wall":"#c2ae8e"}
-set parts {"Part":{"type":"geo:storefront","wallColor":"#c2ae8e","bays":3,"awning":1.2,"color":"#2f3a52","awningColor":"#8a2f3a"}}
+set parts {"Part":{"type":"storefront","wallColor":"#c2ae8e","bays":3,"awning":1.2,"color":"#2f3a52","awningColor":"#8a2f3a"}}
 add geo
 name a1
 position 11.92 0 0
@@ -63,13 +65,13 @@ roughness 0.08
 metalness 0.35
 connect /geo/a1/glass /obj/g1/geometry
 
-add /geo/a2 geo:grammar
+add /geo/a2 buildingGrammar
 set rules ["Mass = comp { front: Front | side: Wall | top: Wall }","Front = split(x) { 1.1: Wall | 5: Bay | 1.1: Wall }","Bay = split(y) { 0: Wall | 3.4: Part | 0.41: Wall }"]
 set width 7.2
 set height 3.81
 set depth 0.3
 set colors {"Wall":"#c2ae8e"}
-set parts {"Part":{"type":"geo:storefront","wallColor":"#c2ae8e","doorAt":0.15,"recess":0.5,"color":"#274a3a"}}
+set parts {"Part":{"type":"storefront","wallColor":"#c2ae8e","doorAt":0.15,"recess":0.5,"color":"#274a3a"}}
 add geo
 name a2
 position 20.24 0 0

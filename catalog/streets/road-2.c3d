@@ -1,3 +1,6 @@
+use @constructive-3d/patterns
+use @constructive-3d/streets
+
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T15:30:00-07:00
@@ -5,7 +8,7 @@ include skies/fair.c3d
 view transform agx
 display none
 
-# geo:road: bike-lanes, green-lanes, protected, transit, boulevard, from left to right.
+# road: bike-lanes, green-lanes, protected, transit, boulevard, from left to right.
 
 s Cam0
 position 0 52 92
@@ -13,7 +16,7 @@ camera lookat 0 0 3
 fovy 31
 zfar 4000
 
-add /geo/ground geo:pattern
+add /geo/ground surfacePattern
 set kind concrete
 set width 600
 set depth 600
@@ -22,7 +25,7 @@ name ground
 position 0 -0.03 0
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/road-bike-lanes geo:road
+add /geo/road-bike-lanes road
 set kind bike-lanes
 set length 44
 set crosswalks start
@@ -36,7 +39,7 @@ position -44 0 0
 rotate 90 0 1 0
 connect /geo/road-bike-lanes/geometry /obj/road-bike-lanes/geometry
 
-add /geo/road-green-lanes geo:road
+add /geo/road-green-lanes road
 set kind green-lanes
 set length 44
 set crosswalks start
@@ -50,7 +53,7 @@ position -22 0 0
 rotate 90 0 1 0
 connect /geo/road-green-lanes/geometry /obj/road-green-lanes/geometry
 
-add /geo/road-protected geo:road
+add /geo/road-protected road
 set kind protected
 set length 44
 set crosswalks start
@@ -64,7 +67,7 @@ position 0 0 0
 rotate 90 0 1 0
 connect /geo/road-protected/geometry /obj/road-protected/geometry
 
-add /geo/road-transit geo:road
+add /geo/road-transit road
 set kind transit
 set length 44
 set crosswalks start
@@ -78,7 +81,7 @@ position 22 0 0
 rotate 90 0 1 0
 connect /geo/road-transit/geometry /obj/road-transit/geometry
 
-add /geo/road-boulevard geo:road
+add /geo/road-boulevard road
 set kind boulevard
 set length 44
 set crosswalks start
