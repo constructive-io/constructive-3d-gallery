@@ -423,7 +423,7 @@ Every kind of every asset. Each package's page says what each setting does.
 
 ### Skies, clouds, water and surfaces
 
-[The page](https://github.com/constructive-io/constructive-3d/blob/main/docs/patterns/README.md) · 33 pictures
+[The page](https://github.com/constructive-io/constructive-3d/blob/main/docs/patterns/README.md) · 35 pictures
 
 <table>
   <tr>
@@ -438,46 +438,50 @@ Every kind of every asset. Each package's page says what each setting does.
   </tr>
   <tr>
     <td align="center" width="33%"><a href="catalog/patterns/clouds-cumulus.c3d"><img src="catalog/patterns/clouds-cumulus.jpg" alt="clouds-cumulus" width="280" /></a><br /><sub><code>clouds-cumulus</code></sub></td>
+    <td align="center" width="33%"><a href="catalog/patterns/clouds-nimbus.c3d"><img src="catalog/patterns/clouds-nimbus.jpg" alt="clouds-nimbus" width="280" /></a><br /><sub><code>clouds-nimbus</code></sub></td>
     <td align="center" width="33%"><a href="catalog/patterns/clouds-overcast.c3d"><img src="catalog/patterns/clouds-overcast.jpg" alt="clouds-overcast" width="280" /></a><br /><sub><code>clouds-overcast</code></sub></td>
-    <td align="center" width="33%"><a href="catalog/patterns/clouds-stratocumulus.c3d"><img src="catalog/patterns/clouds-stratocumulus.jpg" alt="clouds-stratocumulus" width="280" /></a><br /><sub><code>clouds-stratocumulus</code></sub></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="catalog/patterns/clouds-puffs.c3d"><img src="catalog/patterns/clouds-puffs.jpg" alt="clouds-puffs" width="280" /></a><br /><sub><code>clouds-puffs</code></sub></td>
+    <td align="center" width="33%"><a href="catalog/patterns/clouds-stratocumulus.c3d"><img src="catalog/patterns/clouds-stratocumulus.jpg" alt="clouds-stratocumulus" width="280" /></a><br /><sub><code>clouds-stratocumulus</code></sub></td>
     <td align="center" width="33%"><a href="catalog/patterns/clouds-stratus.c3d"><img src="catalog/patterns/clouds-stratus.jpg" alt="clouds-stratus" width="280" /></a><br /><sub><code>clouds-stratus</code></sub></td>
+  </tr>
+  <tr>
     <td align="center" width="33%"><a href="catalog/patterns/pattern-changed.c3d"><img src="catalog/patterns/pattern-changed.jpg" alt="pattern-changed" width="280" /></a><br /><sub><code>pattern-changed</code></sub></td>
     <td align="center" width="33%"><a href="catalog/patterns/patterns-1.c3d"><img src="catalog/patterns/patterns-1.jpg" alt="patterns-1" width="280" /></a><br /><sub><code>patterns-1</code></sub></td>
+    <td align="center" width="33%"><a href="catalog/patterns/patterns-2.c3d"><img src="catalog/patterns/patterns-2.jpg" alt="patterns-2" width="280" /></a><br /><sub><code>patterns-2</code></sub></td>
   </tr>
   <tr>
-    <td align="center" width="33%"><a href="catalog/patterns/patterns-2.c3d"><img src="catalog/patterns/patterns-2.jpg" alt="patterns-2" width="280" /></a><br /><sub><code>patterns-2</code></sub></td>
     <td align="center" width="33%"><a href="catalog/patterns/patterns-3.c3d"><img src="catalog/patterns/patterns-3.jpg" alt="patterns-3" width="280" /></a><br /><sub><code>patterns-3</code></sub></td>
     <td align="center" width="33%"><a href="catalog/patterns/sky-broken-at-dawn.c3d"><img src="catalog/patterns/sky-broken-at-dawn.jpg" alt="sky-broken-at-dawn" width="280" /></a><br /><sub><code>sky-broken-at-dawn</code></sub></td>
+    <td align="center" width="33%"><a href="catalog/patterns/sky-broken.c3d"><img src="catalog/patterns/sky-broken.jpg" alt="sky-broken" width="280" /></a><br /><sub><code>sky-broken</code></sub></td>
   </tr>
   <tr>
-    <td align="center" width="33%"><a href="catalog/patterns/sky-broken.c3d"><img src="catalog/patterns/sky-broken.jpg" alt="sky-broken" width="280" /></a><br /><sub><code>sky-broken</code></sub></td>
     <td align="center" width="33%"><a href="catalog/patterns/sky-clear.c3d"><img src="catalog/patterns/sky-clear.jpg" alt="sky-clear" width="280" /></a><br /><sub><code>sky-clear</code></sub></td>
     <td align="center" width="33%"><a href="catalog/patterns/sky-fair-at-night.c3d"><img src="catalog/patterns/sky-fair-at-night.jpg" alt="sky-fair-at-night" width="280" /></a><br /><sub><code>sky-fair-at-night</code></sub></td>
+    <td align="center" width="33%"><a href="catalog/patterns/sky-fair.c3d"><img src="catalog/patterns/sky-fair.jpg" alt="sky-fair" width="280" /></a><br /><sub><code>sky-fair</code></sub></td>
   </tr>
   <tr>
-    <td align="center" width="33%"><a href="catalog/patterns/sky-fair.c3d"><img src="catalog/patterns/sky-fair.jpg" alt="sky-fair" width="280" /></a><br /><sub><code>sky-fair</code></sub></td>
     <td align="center" width="33%"><a href="catalog/patterns/sky-fog.c3d"><img src="catalog/patterns/sky-fog.jpg" alt="sky-fog" width="280" /></a><br /><sub><code>sky-fog</code></sub></td>
     <td align="center" width="33%"><a href="catalog/patterns/sky-hazy.c3d"><img src="catalog/patterns/sky-hazy.jpg" alt="sky-hazy" width="280" /></a><br /><sub><code>sky-hazy</code></sub></td>
+    <td align="center" width="33%"><a href="catalog/patterns/sky-mackerel-at-dusk.c3d"><img src="catalog/patterns/sky-mackerel-at-dusk.jpg" alt="sky-mackerel-at-dusk" width="280" /></a><br /><sub><code>sky-mackerel-at-dusk</code></sub></td>
   </tr>
   <tr>
-    <td align="center" width="33%"><a href="catalog/patterns/sky-mackerel-at-dusk.c3d"><img src="catalog/patterns/sky-mackerel-at-dusk.jpg" alt="sky-mackerel-at-dusk" width="280" /></a><br /><sub><code>sky-mackerel-at-dusk</code></sub></td>
     <td align="center" width="33%"><a href="catalog/patterns/sky-mackerel.c3d"><img src="catalog/patterns/sky-mackerel.jpg" alt="sky-mackerel" width="280" /></a><br /><sub><code>sky-mackerel</code></sub></td>
     <td align="center" width="33%"><a href="catalog/patterns/sky-mist.c3d"><img src="catalog/patterns/sky-mist.jpg" alt="sky-mist" width="280" /></a><br /><sub><code>sky-mist</code></sub></td>
+    <td align="center" width="33%"><a href="catalog/patterns/sky-overcast.c3d"><img src="catalog/patterns/sky-overcast.jpg" alt="sky-overcast" width="280" /></a><br /><sub><code>sky-overcast</code></sub></td>
   </tr>
   <tr>
-    <td align="center" width="33%"><a href="catalog/patterns/sky-overcast.c3d"><img src="catalog/patterns/sky-overcast.jpg" alt="sky-overcast" width="280" /></a><br /><sub><code>sky-overcast</code></sub></td>
     <td align="center" width="33%"><a href="catalog/patterns/sky-rain.c3d"><img src="catalog/patterns/sky-rain.jpg" alt="sky-rain" width="280" /></a><br /><sub><code>sky-rain</code></sub></td>
     <td align="center" width="33%"><a href="catalog/patterns/sky-storm.c3d"><img src="catalog/patterns/sky-storm.jpg" alt="sky-storm" width="280" /></a><br /><sub><code>sky-storm</code></sub></td>
+    <td align="center" width="33%"><a href="catalog/patterns/water-harbour.c3d"><img src="catalog/patterns/water-harbour.jpg" alt="water-harbour" width="280" /></a><br /><sub><code>water-harbour</code></sub></td>
   </tr>
   <tr>
-    <td align="center" width="33%"><a href="catalog/patterns/water-harbour.c3d"><img src="catalog/patterns/water-harbour.jpg" alt="water-harbour" width="280" /></a><br /><sub><code>water-harbour</code></sub></td>
     <td align="center" width="33%"><a href="catalog/patterns/water-lake.c3d"><img src="catalog/patterns/water-lake.jpg" alt="water-lake" width="280" /></a><br /><sub><code>water-lake</code></sub></td>
     <td align="center" width="33%"><a href="catalog/patterns/water-pond.c3d"><img src="catalog/patterns/water-pond.jpg" alt="water-pond" width="280" /></a><br /><sub><code>water-pond</code></sub></td>
+    <td align="center" width="33%"><a href="catalog/patterns/water-pool.c3d"><img src="catalog/patterns/water-pool.jpg" alt="water-pool" width="280" /></a><br /><sub><code>water-pool</code></sub></td>
   </tr>
   <tr>
-    <td align="center" width="33%"><a href="catalog/patterns/water-pool.c3d"><img src="catalog/patterns/water-pool.jpg" alt="water-pool" width="280" /></a><br /><sub><code>water-pool</code></sub></td>
     <td align="center" width="33%"><a href="catalog/patterns/water-river.c3d"><img src="catalog/patterns/water-river.jpg" alt="water-river" width="280" /></a><br /><sub><code>water-river</code></sub></td>
     <td align="center" width="33%"><a href="catalog/patterns/water-sea.c3d"><img src="catalog/patterns/water-sea.jpg" alt="water-sea" width="280" /></a><br /><sub><code>water-sea</code></sub></td>
   </tr>
