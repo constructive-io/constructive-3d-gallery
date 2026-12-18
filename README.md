@@ -423,7 +423,7 @@ Every kind of every asset. Each package's page says what each setting does.
 
 ### Skies, clouds, water and surfaces
 
-[The page](https://github.com/constructive-io/constructive-3d/blob/main/docs/patterns/README.md) · 35 pictures
+[The page](https://github.com/constructive-io/constructive-3d/blob/main/docs/patterns/README.md) · 38 pictures
 
 <table>
   <tr>
@@ -483,6 +483,11 @@ Every kind of every asset. Each package's page says what each setting does.
   </tr>
   <tr>
     <td align="center" width="33%"><a href="catalog/patterns/water-river.c3d"><img src="catalog/patterns/water-river.jpg" alt="water-river" width="280" /></a><br /><sub><code>water-river</code></sub></td>
+    <td align="center" width="33%"><a href="catalog/patterns/water-sea-wind-18.c3d"><img src="catalog/patterns/water-sea-wind-18.jpg" alt="water-sea-wind-18" width="280" /></a><br /><sub><code>water-sea-wind-18</code></sub></td>
+    <td align="center" width="33%"><a href="catalog/patterns/water-sea-wind-3.c3d"><img src="catalog/patterns/water-sea-wind-3.jpg" alt="water-sea-wind-3" width="280" /></a><br /><sub><code>water-sea-wind-3</code></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="33%"><a href="catalog/patterns/water-sea-wind-9.c3d"><img src="catalog/patterns/water-sea-wind-9.jpg" alt="water-sea-wind-9" width="280" /></a><br /><sub><code>water-sea-wind-9</code></sub></td>
     <td align="center" width="33%"><a href="catalog/patterns/water-sea.c3d"><img src="catalog/patterns/water-sea.jpg" alt="water-sea" width="280" /></a><br /><sub><code>water-sea</code></sub></td>
   </tr>
 </table>

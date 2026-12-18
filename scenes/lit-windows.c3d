@@ -9,9 +9,9 @@ view transform agx
 view look film
 display none
 
-# A row of houses after dark. windowLighting takes the row's glass and gives it back as lit windows, warm and cool,
-# and dark ones; each is drawn as an object of its own.
-# Try: set share 0.8, set cool 0.6, another seed on /geo/lit, set reach 0 (each pane by itself).
+# A row of houses after dark. Nothing is wired to light them: behind each window is a room, and its lamp comes on
+# at its own moment of dusk. Lamps, walls, curtains and blinds show through the glass.
+# Try: set lights 0.9 on /geo/row, world datetime 2026-06-18T20:20:00-07:00 (dusk), or T15:00 (day), set realism plain.
 
 s Cam0
 position -16 5.5 27
@@ -38,19 +38,9 @@ name row
 roughness 0.85
 connect /geo/row/geometry /obj/row/geometry
 
-add /geo/lit windowLighting
-set share 0.45
-connect /geo/row/glass /geo/lit/glass
+# The windows light themselves after dark, each room at its own moment of dusk.
+# Try: set lights 0.9 on the node the glass comes from, or a later hour in world datetime.
 add geo
-name windows-warm
-emission 1.7 0.95 0.35 1
-connect /geo/lit/warm /obj/windows-warm/geometry
-add geo
-name windows-cool
-emission 0.6 0.9 1.5 1
-connect /geo/lit/cool /obj/windows-cool/geometry
-add geo
-name windows-dark
+name glass
 roughness 0.08
-metalness 0.35
-connect /geo/lit/dark /obj/windows-dark/geometry
+connect /geo/row/glass /obj/glass/geometry
