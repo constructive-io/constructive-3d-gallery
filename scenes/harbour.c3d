@@ -8,6 +8,7 @@ world timezone America/Los_Angeles
 world datetime 2026-06-18T19:20:00-07:00
 include skies/fair.c3d
 view transform agx
+view look film
 display none
 
 # A harbour town: water, a stone quay, a streetcar street along it with a tram, a row of houses behind, palms

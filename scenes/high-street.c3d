@@ -8,6 +8,7 @@ world timezone America/Los_Angeles
 world datetime 2026-06-18T20:48:00-07:00
 include skies/fair.c3d
 view transform agx
+view look film
 display none
 
 # A high street at dusk: a main street with cars and people, a row of houses down each side, a tree at every

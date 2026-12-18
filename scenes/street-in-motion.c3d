@@ -8,6 +8,7 @@ world timezone America/Los_Angeles
 world datetime 2026-06-18T17:20:00-07:00
 include skies/fair.c3d
 view transform agx
+view look film
 display none
 
 # A street in motion: `time` on the street is driven by the scene's time, so its people walk the sidewalks in step

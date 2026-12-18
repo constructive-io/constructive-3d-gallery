@@ -9,6 +9,7 @@ world timezone America/Los_Angeles
 world datetime 2026-06-18T16:10:00-07:00
 include skies/fair.c3d
 view transform agx
+view look film
 display none
 
 # A garden square: a lawn with a hedge round it, beds, benches and trees in blossom, people in it, a street

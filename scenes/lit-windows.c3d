@@ -6,6 +6,7 @@ world timezone America/Los_Angeles
 world datetime 2026-06-18T21:05:00-07:00
 include skies/fair.c3d
 view transform agx
+view look film
 display none
 
 # A row of houses after dark. windowLighting takes the row's glass and gives it back as lit windows, warm and cool,

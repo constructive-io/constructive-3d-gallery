@@ -6,6 +6,7 @@ world timezone America/Los_Angeles
 world datetime 2026-06-18T20:52:00-07:00
 include skies/fair.c3d
 view transform agx
+view look film
 display none
 
 # A town from outlines. cityBlocks stands a building on every outline in `lots`, as map data has them: each a
