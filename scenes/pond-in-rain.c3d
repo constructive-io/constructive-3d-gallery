@@ -1,0 +1,87 @@
+use @constructive-3d/patterns
+use @constructive-3d/plants
+
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T15:30:00-07:00
+world wet 0.7
+include skies/broken.c3d
+view transform agx
+view look film
+display none
+
+# A garden pond in the rain. Each drop leaves a ring that runs out and fades (`set rain`), and the pond mirrors the
+# trees on its far bank (`set mirror scene`).
+# Try: set rain 1 for a downpour, set rain 0.15 for the first drops, set kind lake.
+
+s Cam0
+position 1.5 1.15 13.5
+camera lookat 0 0.2 0
+fovy 46
+zfar 6000
+
+add /geo/pond water
+set kind pond
+set rain 0.6
+set mirror scene
+set width 44
+set depth 30
+set cuts 96
+add geo
+name pond
+connect /geo/pond/geometry /obj/pond/geometry
+
+# The lawn round it: four pieces, just above the water.
+add /geo/lawn surfacePattern
+set realism fine
+set kind grass
+set width 160
+set depth 60
+add geo
+name lawn-north
+position 0 0.03 -45
+connect /geo/lawn/geometry /obj/lawn-north/geometry
+add geo
+name lawn-south
+position 0 0.03 45
+connect /geo/lawn/geometry /obj/lawn-south/geometry
+add /geo/side surfacePattern
+set realism fine
+set kind grass
+set width 58
+set depth 30
+add geo
+name lawn-west
+position -51 0.03 0
+connect /geo/side/geometry /obj/lawn-west/geometry
+add geo
+name lawn-east
+position 51 0.03 0
+connect /geo/side/geometry /obj/lawn-east/geometry
+
+# One oak and one willow are made; they stand along the far bank.
+add /geo/oak plant
+set realism fine
+set kind oak
+add geo
+name oak-1
+position -11 0.03 -19
+connect /geo/oak/geometry /obj/oak-1/geometry
+add geo
+name oak-2
+position 9 0.03 -22
+rotate 140 0 1 0
+connect /geo/oak/geometry /obj/oak-2/geometry
+add geo
+name oak-3
+position 24 0.03 -18
+rotate 250 0 1 0
+connect /geo/oak/geometry /obj/oak-3/geometry
+add /geo/willow plant
+set realism fine
+set kind willow
+add geo
+name willow-1
+position -1 0.03 -17.5
+rotate 60 0 1 0
+connect /geo/willow/geometry /obj/willow-1/geometry

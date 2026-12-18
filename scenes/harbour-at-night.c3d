@@ -1,0 +1,128 @@
+use @constructive-3d/buildings
+use @constructive-3d/patterns
+use @constructive-3d/plants
+use @constructive-3d/streets
+
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T21:10:00-07:00
+include skies/fair.c3d
+view transform agx
+view look film
+display none
+
+# The harbour town after dark, seen from out on the water. The water mirrors the scene (`set mirror scene`):
+# every lit window and street lamp has its image in it, drawn out toward the eye and broken by the ripples.
+# Try: set windSpeed 0.5 for a calmer night and longer images, or set mirror sky to see the water without them.
+
+s Cam0
+position -30 3.2 -84
+camera lookat 4 6 0
+fovy 42
+zfar 6000
+
+add /geo/water water
+set kind harbour
+set windSpeed 2
+set mirror scene
+set width 500
+set depth 400
+set cuts 160
+add geo
+name water
+position 0 -0.6 -216
+connect /geo/water/geometry /obj/water/geometry
+
+add /geo/quay surfacePattern
+set realism fine
+set kind stone
+set width 500
+set depth 120
+add geo
+name quay
+position 0 -0.03 44
+connect /geo/quay/geometry /obj/quay/geometry
+
+# The walk along the water: a path with lamps and benches, and people on it.
+add /geo/walk street
+set realism fine
+set kind path
+set length 140
+set people 0.9
+add geo
+name walk
+position 0 0 -11
+connect /geo/walk/geometry /obj/walk/geometry
+add geo
+name walk-lanterns
+position 0 0 -11
+emission 3 2.6 1.8 1
+connect /geo/walk/lanterns /obj/walk-lanterns/geometry
+
+add /geo/street street
+set realism fine
+set kind streetcar
+set length 140
+set people 0.6
+add geo
+name street
+position 0 0 6
+connect /geo/street/geometry /obj/street/geometry
+add geo
+name lanterns
+position 0 0 6
+emission 3 2.6 1.8 1
+connect /geo/street/lanterns /obj/lanterns/geometry
+
+add /geo/houses buildingRow
+set realism fine
+set count 16
+set seed 12
+add geo
+name houses
+position 0 0 22
+rotate 180 0 1 0
+roughness 0.85
+connect /geo/houses/geometry /obj/houses/geometry
+add geo
+name glass
+position 0 0 22
+rotate 180 0 1 0
+roughness 0.08
+connect /geo/houses/glass /obj/glass/geometry
+
+# One palm is made; it stands in six places.
+add /geo/palm plant
+set realism fine
+set kind palm
+set height 9
+add geo
+name palm-1
+position -40 0 -6.5
+rotate 67 0 1 0
+connect /geo/palm/geometry /obj/palm-1/geometry
+add geo
+name palm-2
+position -24 0 -6.5
+rotate 134 0 1 0
+connect /geo/palm/geometry /obj/palm-2/geometry
+add geo
+name palm-3
+position -8 0 -6.5
+rotate 201 0 1 0
+connect /geo/palm/geometry /obj/palm-3/geometry
+add geo
+name palm-4
+position 8 0 -6.5
+rotate 268 0 1 0
+connect /geo/palm/geometry /obj/palm-4/geometry
+add geo
+name palm-5
+position 24 0 -6.5
+rotate 335 0 1 0
+connect /geo/palm/geometry /obj/palm-5/geometry
+add geo
+name palm-6
+position 40 0 -6.5
+rotate 402 0 1 0
+connect /geo/palm/geometry /obj/palm-6/geometry
