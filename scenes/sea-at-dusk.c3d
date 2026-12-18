@@ -1,0 +1,41 @@
+use @constructive-3d/patterns
+
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T20:02:00-07:00
+include skies/fair.c3d
+view transform agx
+view look film
+display none
+
+# The open sea at dusk: nothing but water and sky. The sky is worked out from the place, the date and the hour,
+# its clouds are lit by it, and the sea mirrors both: a long swell near at hand, and the sun's road across it.
+# Try: an earlier or later minute in `world datetime`, include skies/broken.c3d, set kind harbour on the sea.
+
+s Cam0
+position 0 5.5 0
+camera lookat -87 3.2 -47
+fovy 48
+zfar 20000
+
+# The sea near at hand, cut finely enough to build its swell.
+add /geo/sea water
+set kind sea
+set width 1400
+set depth 1400
+set cuts 256
+add geo
+name sea
+connect /geo/sea/geometry /obj/sea/geometry
+
+# The same sea to the horizon, lying under its troughs: at that distance its waves are too small to build.
+add /geo/far water
+set kind sea
+set width 16000
+set depth 16000
+set cuts 8
+set calm 0
+add geo
+name far
+position 0 -2.2 0
+connect /geo/far/geometry /obj/far/geometry
