@@ -1,5 +1,3 @@
-use @constructive-3d/patterns
-
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T13:00:00-07:00
@@ -27,7 +25,7 @@ position 5.25 -0.05 0
 diffuse 0.62 0.6 0.55 1
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/a0 surfacePattern
+add /geo/a0 c3d::surfacePattern
 set kind "grass"
 set width 2.4
 set depth 2.4
@@ -38,7 +36,7 @@ position 1.2 0.01 0
 roughness 0.85
 connect /geo/a0/geometry /obj/a0/geometry
 
-add /geo/a1 surfacePattern
+add /geo/a1 c3d::surfacePattern
 set kind "rust"
 set width 2.4
 set depth 2.4
@@ -49,7 +47,7 @@ position 3.9 0.01 0
 roughness 0.85
 connect /geo/a1/geometry /obj/a1/geometry
 
-add /geo/a2 surfacePattern
+add /geo/a2 c3d::surfacePattern
 set kind "fabric"
 set width 2.4
 set depth 2.4
@@ -60,7 +58,7 @@ position 6.6 0.01 0
 roughness 0.85
 connect /geo/a2/geometry /obj/a2/geometry
 
-add /geo/a3 surfacePattern
+add /geo/a3 c3d::surfacePattern
 set kind "checker"
 set width 2.4
 set depth 2.4

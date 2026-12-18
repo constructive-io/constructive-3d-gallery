@@ -1,10 +1,9 @@
-use @constructive-3d/patterns
-
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T16:30:00-07:00
 world sky on
 world sky lighting on
+world environment nishita
 world sun on
 view transform agx
 display none
