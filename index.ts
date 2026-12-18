@@ -25,7 +25,7 @@ They are kept here, and not with the software, so that the software stays small 
 ## Render one yourself
 
 \`\`\`sh
-npm install -g constructive-3d@0.22.0
+npm install -g constructive-3d
 constructive-3d render catalog/people/person.c3d --frames 0-0 --out out
 \`\`\`
 
@@ -84,7 +84,9 @@ page += `## How this repository is kept
 - \`scenes/\` is for larger examples: a scene, and its picture beside it under the same name.
 - \`./index.ts\` regenerates this page with Node.js 22.18 or newer.
 
-## License
+## Credits
+
+This gallery grew out of [Vim3D](https://github.com/vim3d/vim3d). Thanks to its contributors for laying the groundwork.
 
 Licensed under [BSD-3-Clause](LICENSE).
 `;
