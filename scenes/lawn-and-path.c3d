@@ -5,13 +5,25 @@ world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-05-20T16:40:00-07:00
 include skies/fair.c3d
+# Air between here and the hills.
+world haze density 0.0009
+world haze height 260
+world haze color 0.72 0.8 0.92
 view transform agx
 view look film
 display none
 
-# Ground meeting ground: two lawns with a gravel path between them and bare earth beyond. `ragged` on a flat piece
-# of surface is how far in from its outline the edge wanders, in metres: no edge here is a ruled line.
-# Try: set ragged 0 on a lawn to see the ruled edge, another seed for another edge, ragged 1 for a rougher one.
+# Ground that answers to what stands on it, and what grows and lies on it by what it is.
+# The land is not a plane: `relief` is its heights, and the trees are stood on them with `drape`. The path is not a
+# strip laid on the grass: `path` leaves a mark, and the `ground` it crosses draws it, level across and trodden a
+# little below its verges, with a side that wanders, earth beside it in lengths, and yellowed grass. Each tree leaves
+# shade, fallen leaves and bare earth at its roots. The worn corner is a `groundMark`.
+# The ground hands on what it worked out as `land`. `sward` plants the grass by it, blade by blade: none on the path,
+# thin through the worn corner. `strew` lays stones on the path and out in its verge, and leaves and twigs under the trees.
+# The land does not end where the scene does: the same relief, wide and coarse, is the country round it, rising to
+# hills a long way off, with oaks scattered over it in groups and haze between here and there.
+# Try: set response 0 on the land for the ground that takes no notice; another seed; set kind cobbles on the path;
+# set rise 1.5 on the hills; set kind meadow on the grass; set hills 0 on the country.
 
 s Cam0
 position 2.5 2.1 9
@@ -19,72 +31,121 @@ camera lookat -1 0 -3
 fovy 48
 zfar 6000
 
-add /geo/earth surfacePattern
-set realism fine
-set kind earth
-set width 240
-set depth 240
-add geo
-name earth
-connect /geo/earth/geometry /obj/earth/geometry
+add /geo/hills relief
+set width 90
+set depth 130
+set seed 3
 
-add /geo/path surfacePattern
-set realism fine
-set kind gravel
-set width 4.6
-set depth 120
-add geo
-name path
-position 0 0.01 -30
-connect /geo/path/geometry /obj/path/geometry
-
-# A patch worn bare in the left lawn, where people cut the corner.
-add /geo/worn surfacePattern
-set realism fine
-set kind earth
-set width 3.4
-set depth 2.4
-set ragged 1.1
-set seed 9
-add geo
-name worn
-position -4.6 0.03 1.5
-rotate 20 0 1 0
-connect /geo/worn/geometry /obj/worn/geometry
-
-add /geo/left surfacePattern
-set realism fine
-set kind grass
-set width 40
-set depth 120
-set ragged 0.45
-set seed 1
-add geo
-name lawn-left
-position -21.2 0.02 -30
-connect /geo/left/geometry /obj/lawn-left/geometry
-
-add /geo/right surfacePattern
-set realism fine
-set kind grass
-set width 40
-set depth 120
-set ragged 0.45
-set seed 2
-add geo
-name lawn-right
-position 21.2 0.02 -30
-connect /geo/right/geometry /obj/lawn-right/geometry
-
-add /geo/oak plant
+# The trees: a stand of oaks, each its own tree, stood on the land's heights.
+add /geo/places drape
+set points [[-8, 0, 31], [9, 0, 19], [-21, 0, 3], [15, 0, -11], [-10, 0, -29], [27, 0, -40], [-31, 0, -48], [6, 0, -57]]
+connect /geo/hills/grid /geo/places/heightfield
+add /geo/trees stand
 set realism fine
 set kind oak
+set seed 3
+connect /geo/places/points /geo/trees/points
+
+add /geo/walk path
+set points [[0, 0, 70], [0, 0, -70]]
+set width 3.4
+
+add /geo/corner groundMark
+set field wear
+set points [[-4.6, 0, 46.5]]
+set radius 2.8
+set strength 0.85
+set soft 0.9
+
+add /geo/land ground
+set realism fine
+set resolution 256
+set width 90
+set depth 130
+connect /geo/trees/geometry /geo/land/on
+connect /geo/walk/geometry /geo/land/paths
+connect /geo/corner/geometry /geo/land/marks
+connect /geo/hills/grid /geo/land/relief
+
 add geo
-name oak-1
-position -8 0 -14
-connect /geo/oak/geometry /obj/oak-1/geometry
+name land
+position 0 0 -45
+connect /geo/land/geometry /obj/land/geometry
+
+# The country round it: the same land, wide and coarse, rising to hills a long way off, with trees on it.
+add /geo/country relief
+set width 2400
+set depth 2400
+set cell 8
+set seed 3
+set hills 55
+set beyond 170
+set ridge 520
+add /geo/far ground
+set width 2400
+set depth 2400
+set cell 8
+connect /geo/country/grid /geo/far/relief
 add geo
-name oak-2
-position 9 0 -26
-rotate 150 0 1 0
-connect /geo/oak/geometry /obj/oak-2/geometry
+name far
+position 0 -0.3 -45
+connect /geo/far/geometry /obj/far/geometry
+add /geo/afield scatter
+set count 700
+set width 1700
+set depth 1700
+set seed 5
+set clear 110
+set apart 7
+set gather 0.9
+set group 240
+connect /geo/country/grid /geo/afield/relief
+add /geo/woods stand
+set realism fine
+set kind oak
+set seed 8
+set vary 0.4
+connect /geo/afield/points /geo/woods/points
+add geo
+name woods
+position 0 -0.3 -45
+connect /geo/woods/geometry /obj/woods/geometry
+add geo
+name trees
+position 0 0 -45
+connect /geo/trees/geometry /obj/trees/geometry
+
+# What grows and lies on the land, by what the land is.
+add /geo/grass sward
+set height 0.085
+set around [2.5, 54]
+set reach 48
+connect /geo/land/land /geo/grass/land
+add geo
+name grass
+position 0 0 -45
+connect /geo/grass/geometry /obj/grass/geometry
+
+add /geo/stones strew
+set kind stones
+connect /geo/land/land /geo/stones/land
+add geo
+name stones
+position 0 0 -45
+connect /geo/stones/geometry /obj/stones/geometry
+
+add /geo/leaves strew
+set kind leaves
+connect /geo/land/land /geo/leaves/land
+add geo
+name leaves
+position 0 0 -45
+connect /geo/leaves/geometry /obj/leaves/geometry
+
+add /geo/twigs strew
+set kind twigs
+connect /geo/land/land /geo/twigs/land
+add geo
+name twigs
+position 0 0 -45
+connect /geo/twigs/geometry /obj/twigs/geometry

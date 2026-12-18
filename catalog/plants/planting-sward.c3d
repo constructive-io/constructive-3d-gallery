@@ -1,0 +1,46 @@
+use @constructive-3d/plants
+
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T16:30:00-07:00
+world sky on
+world sky lighting on
+world sky intensity 0.7
+world sun on
+view transform agx
+display none
+
+# A sward: grass planted by what the ground under it is. The ground is from @constructive-3d/patterns.
+
+s Cam0
+position 1.4 1.1 15.5
+camera lookat 0.6 0 9.5
+fovy 44
+zfar 6000
+
+add /geo/hills relief
+set width 30
+set depth 40
+add /geo/walk path
+set points [[-2, 0, 20], [1, 0, -20]]
+set width 1.8
+add /geo/corner groundMark
+set points [[3.2, 0, 9.5]]
+set radius 1.5
+set soft 0.9
+add /geo/land ground
+set width 30
+set depth 40
+set seed 4
+connect /geo/walk/geometry /geo/land/paths
+connect /geo/corner/geometry /geo/land/marks
+connect /geo/hills/grid /geo/land/relief
+add /geo/grass sward
+set height 0.09
+connect /geo/land/land /geo/grass/land
+add geo
+name land
+connect /geo/land/geometry /obj/land/geometry
+add geo
+name grass
+connect /geo/grass/geometry /obj/grass/geometry

@@ -1,0 +1,34 @@
+use @constructive-3d/plants
+
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T16:30:00-07:00
+world sky on
+world sky lighting on
+world sky intensity 0.7
+world sun on
+view transform agx
+display none
+
+# A stand: one kind of tree at many places, and no two alike.
+
+s Cam0
+position 3 3.2 30
+camera lookat 3 4.4 0
+fovy 40
+zfar 6000
+
+add /geo/lawn lawn
+set width 90
+set depth 70
+set density 0
+add geo
+name lawn
+connect /geo/lawn/geometry /obj/lawn/geometry
+
+add /geo/trees stand
+set kind oak
+set points [[-13, 0, -2], [-3, 0, 3], [8, 0, -1], [19, 0, 4], [-9, 0, -19], [5, 0, -22], [17, 0, -17]]
+add geo
+name trees
+connect /geo/trees/geometry /obj/trees/geometry
