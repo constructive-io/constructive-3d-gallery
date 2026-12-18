@@ -1,3 +1,6 @@
+use @constructive-3d/patterns
+use @constructive-3d/streets
+
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T15:30:00-07:00
@@ -5,7 +8,7 @@ include skies/fair.c3d
 view transform agx
 display none
 
-# geo:cone: cone, tall, drum, post, from left to right.
+# trafficCone: cone, tall, drum, post, from left to right.
 
 s Cam0
 position 0.4 1.1 4.6
@@ -13,7 +16,7 @@ camera lookat 0 0.45 0
 fovy 28
 zfar 4000
 
-add /geo/ground geo:pattern
+add /geo/ground surfacePattern
 set kind asphalt
 set width 600
 set depth 600
@@ -22,7 +25,7 @@ name ground
 position 0 -0.03 0
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/cone-cone geo:cone
+add /geo/cone-cone trafficCone
 set kind cone
 add geo
 name cone-cone
@@ -30,7 +33,7 @@ position -1.95 0 0
 rotate 20 0 1 0
 connect /geo/cone-cone/geometry /obj/cone-cone/geometry
 
-add /geo/cone-tall geo:cone
+add /geo/cone-tall trafficCone
 set kind tall
 add geo
 name cone-tall
@@ -38,7 +41,7 @@ position -0.65 0 0
 rotate 20 0 1 0
 connect /geo/cone-tall/geometry /obj/cone-tall/geometry
 
-add /geo/cone-drum geo:cone
+add /geo/cone-drum trafficCone
 set kind drum
 add geo
 name cone-drum
@@ -46,7 +49,7 @@ position 0.65 0 0
 rotate 20 0 1 0
 connect /geo/cone-drum/geometry /obj/cone-drum/geometry
 
-add /geo/cone-post geo:cone
+add /geo/cone-post trafficCone
 set kind post
 add geo
 name cone-post

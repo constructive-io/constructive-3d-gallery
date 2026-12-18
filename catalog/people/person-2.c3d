@@ -1,3 +1,6 @@
+use @constructive-3d/patterns
+use @constructive-3d/people
+
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T15:30:00-07:00
@@ -5,7 +8,7 @@ include skies/fair.c3d
 view transform agx
 display none
 
-# geo:person: shopper, courier, jogger, child, from left to right.
+# person: shopper, courier, jogger, child, from left to right.
 
 s Cam0
 position 0 1.75 8.2
@@ -13,7 +16,7 @@ camera lookat 0 0.92 0
 fovy 22
 zfar 4000
 
-add /geo/ground geo:pattern
+add /geo/ground surfacePattern
 set kind concrete
 set width 600
 set depth 600
@@ -22,7 +25,7 @@ name ground
 position 0 -0.03 0
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/person-shopper geo:person
+add /geo/person-shopper person
 set kind shopper
 add geo
 name person-shopper
@@ -30,7 +33,7 @@ position -2.025 0 0
 rotate 18 0 1 0
 connect /geo/person-shopper/geometry /obj/person-shopper/geometry
 
-add /geo/person-courier geo:person
+add /geo/person-courier person
 set kind courier
 add geo
 name person-courier
@@ -38,7 +41,7 @@ position -0.675 0 0
 rotate 18 0 1 0
 connect /geo/person-courier/geometry /obj/person-courier/geometry
 
-add /geo/person-jogger geo:person
+add /geo/person-jogger person
 set kind jogger
 add geo
 name person-jogger
@@ -46,7 +49,7 @@ position 0.675 0 0
 rotate 18 0 1 0
 connect /geo/person-jogger/geometry /obj/person-jogger/geometry
 
-add /geo/person-child geo:person
+add /geo/person-child person
 set kind child
 add geo
 name person-child

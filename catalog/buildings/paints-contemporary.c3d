@@ -1,3 +1,5 @@
+use @constructive-3d/buildings
+
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T10:30:00-07:00
@@ -15,7 +17,7 @@ position 12.922 12.532 44.615
 camera lookat 28.292 3.491 -0.591
 fovy 30
 
-add /geo/ground geo:box
+add /geo/ground box
 set width 410
 set height 0.1
 set depth 410
@@ -25,7 +27,7 @@ position 34.106 -0.05 0
 diffuse 0.62 0.6 0.55 1
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/a0 geo:building
+add /geo/a0 building
 set kind "contemporary"
 set seed 2
 set paint "graphite"
@@ -41,7 +43,7 @@ roughness 0.08
 metalness 0.35
 connect /geo/a0/glass /obj/g0/geometry
 
-add /geo/a1 geo:building
+add /geo/a1 building
 set kind "contemporary"
 set seed 2
 set paint "sand"
@@ -57,7 +59,7 @@ roughness 0.08
 metalness 0.35
 connect /geo/a1/glass /obj/g1/geometry
 
-add /geo/a2 geo:building
+add /geo/a2 building
 set kind "contemporary"
 set seed 2
 set paint "steel"

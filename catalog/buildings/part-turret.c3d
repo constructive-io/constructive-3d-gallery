@@ -1,3 +1,5 @@
+use @constructive-3d/buildings
+
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T10:30:00-07:00
@@ -15,7 +17,7 @@ position -5.401 11.561 26.539
 camera lookat 3.374 6.399 0.73
 fovy 30
 
-add /geo/ground geo:box
+add /geo/ground box
 set width 167
 set height 0.1
 set depth 167
@@ -25,13 +27,13 @@ position 3.36 -0.05 0
 diffuse 0.62 0.6 0.55 1
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/a0 geo:grammar
+add /geo/a0 buildingGrammar
 set rules ["Mass = comp { front: Front | side: Wall | top: Wall }","Front = split(x) { 0.48: Wall | 2.2: Bay | 0.48: Wall }","Bay = split(y) { 0: Wall | 6: Wall Part | 0.72: Wall }"]
 set width 3.16
 set height 6.72
 set depth 0.3
 set colors {"Wall":"#c2ae8e"}
-set parts {"Part":{"type":"geo:turret","color":"#9db7cf","bandColor":"#f3ecd2","trimColor":"#f3ecd2"}}
+set parts {"Part":{"type":"c3d::turret","color":"#9db7cf","bandColor":"#f3ecd2","trimColor":"#f3ecd2"}}
 add geo
 name a0
 position 1.58 0 0
@@ -44,13 +46,13 @@ roughness 0.08
 metalness 0.35
 connect /geo/a0/glass /obj/g0/geometry
 
-add /geo/a1 geo:grammar
+add /geo/a1 buildingGrammar
 set rules ["Mass = comp { front: Front | side: Wall | top: Wall }","Front = split(x) { 0.48: Wall | 2.2: Bay | 0.48: Wall }","Bay = split(y) { 0: Wall | 9.5: Wall Part | 1.14: Wall }"]
 set width 3.16
 set height 10.64
 set depth 0.3
 set colors {"Wall":"#c2ae8e"}
-set parts {"Part":{"type":"geo:turret","storey":3.1,"bands":3,"color":"#b8a5c2","bandColor":"#f3ecd2","trimColor":"#f3ecd2"}}
+set parts {"Part":{"type":"c3d::turret","storey":3.1,"bands":3,"color":"#b8a5c2","bandColor":"#f3ecd2","trimColor":"#f3ecd2"}}
 add geo
 name a1
 position 5.14 0 0

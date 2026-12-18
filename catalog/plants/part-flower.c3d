@@ -1,3 +1,5 @@
+use @constructive-3d/plants
+
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T10:30:00-07:00
@@ -15,7 +17,7 @@ position 0.231 0.25 0.59
 camera lookat 0.406 0.075 0.008
 fovy 30
 
-add /geo/ground geo:box
+add /geo/ground box
 set width 7
 set height 0.1
 set depth 7
@@ -25,7 +27,7 @@ position 0.515 -0.05 0
 diffuse 0.62 0.6 0.55 1
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/a0 geo:flower
+add /geo/a0 flower
 set tipColor "#e6a8bf"
 set centerColor "#d9a441"
 add geo
@@ -35,7 +37,7 @@ rotate -90 0 1 0
 roughness 0.85
 connect /geo/a0/geometry /obj/a0/geometry
 
-add /geo/a1 geo:flower
+add /geo/a1 flower
 set petals 8
 set layers 2
 set width 0.03
@@ -49,7 +51,7 @@ rotate -90 0 1 0
 roughness 0.85
 connect /geo/a1/geometry /obj/a1/geometry
 
-add /geo/a2 geo:flower
+add /geo/a2 flower
 set petals 6
 set open 25
 set curl 5
@@ -65,7 +67,7 @@ rotate -90 0 1 0
 roughness 0.85
 connect /geo/a2/geometry /obj/a2/geometry
 
-add /geo/a3 geo:flower
+add /geo/a3 flower
 set petals 5
 set open 95
 set curl 60

@@ -1,3 +1,5 @@
+use @constructive-3d/buildings
+
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T10:30:00-07:00
@@ -15,7 +17,7 @@ position 4.282 4.429 18.523
 camera lookat 9.569 1.318 2.97
 fovy 30
 
-add /geo/ground geo:box
+add /geo/ground box
 set width 138
 set height 0.1
 set depth 138
@@ -25,13 +27,13 @@ position 11.425 -0.05 0
 diffuse 0.62 0.6 0.55 1
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/a0 geo:grammar
+add /geo/a0 buildingGrammar
 set rules ["Mass = comp { front: Front | side: Wall | top: Wall }","Front = split(x) { 0.88: Wall | 4: Bay | 0.88: Wall }","Bay = split(y) { 0: Wall | 2.6: Wall Part | 2.4: Wall }"]
 set width 5.76
 set height 5
 set depth 0.3
 set colors {"Wall":"#c2ae8e"}
-set parts {"Part":{"type":"geo:deck","railColor":"#f3ecd2","postColor":"#f3ecd2"}}
+set parts {"Part":{"type":"c3d::deck","railColor":"#f3ecd2","postColor":"#f3ecd2"}}
 add geo
 name a0
 position 2.88 0 0
@@ -44,13 +46,13 @@ roughness 0.08
 metalness 0.35
 connect /geo/a0/glass /obj/g0/geometry
 
-add /geo/a1 geo:grammar
+add /geo/a1 buildingGrammar
 set rules ["Mass = comp { front: Front | side: Wall | top: Wall }","Front = split(x) { 0.88: Wall | 4: Bay | 0.88: Wall }","Bay = split(y) { 0: Wall | 2.6: Wall Part | 2.4: Wall }"]
 set width 5.76
 set height 5
 set depth 0.3
 set colors {"Wall":"#c2ae8e"}
-set parts {"Part":{"type":"geo:deck","stairs":"front","railColor":"#f3ecd2","postColor":"#f3ecd2"}}
+set parts {"Part":{"type":"c3d::deck","stairs":"front","railColor":"#f3ecd2","postColor":"#f3ecd2"}}
 add geo
 name a1
 position 9.84 0 0
@@ -63,13 +65,13 @@ roughness 0.08
 metalness 0.35
 connect /geo/a1/glass /obj/g1/geometry
 
-add /geo/a2 geo:grammar
+add /geo/a2 buildingGrammar
 set rules ["Mass = comp { front: Front | side: Wall | top: Wall }","Front = split(x) { 1.32: Wall | 6: Bay | 1.32: Wall }","Bay = split(y) { 0: Wall | 0.9: Wall Part | 2.4: Wall }"]
 set width 8.64
 set height 3.3
 set depth 0.3
 set colors {"Wall":"#c2ae8e"}
-set parts {"Part":{"type":"geo:deck","stairs":"right","railColor":"#f3ecd2","postColor":"#f3ecd2"}}
+set parts {"Part":{"type":"c3d::deck","stairs":"right","railColor":"#f3ecd2","postColor":"#f3ecd2"}}
 add geo
 name a2
 position 18.24 0 0

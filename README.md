@@ -15,6 +15,9 @@ constructive-3d render catalog/people/person.c3d --frames 0-0 --out out
 Rendering needs Chrome or Chromium (`--browser <executable>` if it is not found). `constructive-3d check <scene>`
 says what is wrong with a scene.
 
+Scene files declare their asset libraries with `use @constructive-3d/<package>`. Operator names follow
+`[ctx:][ns::]name[::ver]`; the gallery uses short names such as `person` and `surfacePattern`.
+
 ## Example scenes
 
 Larger scenes, each a text file of about a hundred lines. Click one to read it.

@@ -1,3 +1,5 @@
+use @constructive-3d/plants
+
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T10:30:00-07:00
@@ -15,7 +17,7 @@ position 0.046 0.181 0.342
 camera lookat 0.148 0.062 0.003
 fovy 30
 
-add /geo/ground geo:box
+add /geo/ground box
 set width 3
 set height 0.1
 set depth 3
@@ -25,7 +27,7 @@ position 0.155 -0.05 0
 diffuse 0.62 0.6 0.55 1
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/a0 geo:fruit
+add /geo/a0 fruit
 set color "#e08a2a"
 add geo
 name a0
@@ -33,7 +35,7 @@ position 0.04 0.11 0
 roughness 0.85
 connect /geo/a0/geometry /obj/a0/geometry
 
-add /geo/a1 geo:fruit
+add /geo/a1 fruit
 set length 1.7
 set color "#e9d23a"
 set tipColor "#9aa83a"
@@ -43,7 +45,7 @@ position 0.145 0.166 0
 roughness 0.85
 connect /geo/a1/geometry /obj/a1/geometry
 
-add /geo/a2 geo:fruit
+add /geo/a2 fruit
 set length 0.7
 set size 0.1
 set color "#b5332a"

@@ -1,3 +1,5 @@
+use @constructive-3d/buildings
+
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T10:30:00-07:00
@@ -15,7 +17,7 @@ position 1.434 3.721 10.19
 camera lookat 4.775 1.756 0.364
 fovy 30
 
-add /geo/ground geo:box
+add /geo/ground box
 set width 66
 set height 0.1
 set depth 66
@@ -25,13 +27,13 @@ position 5.48 -0.05 0
 diffuse 0.62 0.6 0.55 1
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/a0 geo:grammar
+add /geo/a0 buildingGrammar
 set rules ["Mass = comp { front: Front | side: Wall | top: Wall }","Front = split(x) { 0.37: Wall | 1.7: Bay | 0.37: Wall }","Bay = split(y) { 0: Wall | 3: Wall Part | 0.36: Wall }"]
 set width 2.44
 set height 3.36
 set depth 0.3
 set colors {"Wall":"#c2ae8e"}
-set parts {"Part":{"type":"geo:portico","color":"#f3ecd2"}}
+set parts {"Part":{"type":"c3d::portico","color":"#f3ecd2"}}
 add geo
 name a0
 position 1.22 0 0
@@ -44,13 +46,13 @@ roughness 0.08
 metalness 0.35
 connect /geo/a0/glass /obj/g0/geometry
 
-add /geo/a1 geo:grammar
+add /geo/a1 buildingGrammar
 set rules ["Mass = comp { front: Front | side: Wall | top: Wall }","Front = split(x) { 0.37: Wall | 1.7: Bay | 0.37: Wall }","Bay = split(y) { 0: Wall | 3: Wall Part | 0.36: Wall }"]
 set width 2.44
 set height 3.36
 set depth 0.3
 set colors {"Wall":"#c2ae8e"}
-set parts {"Part":{"type":"geo:portico","round":1,"flutes":1,"capital":"corinthian","pediment":0,"dentils":1,"column":0.26,"color":"#f3ecd2","capitalColor":"#d9a441"}}
+set parts {"Part":{"type":"c3d::portico","round":1,"flutes":1,"capital":"corinthian","pediment":0,"dentils":1,"column":0.26,"color":"#f3ecd2","capitalColor":"#d9a441"}}
 add geo
 name a1
 position 4.06 0 0
@@ -63,13 +65,13 @@ roughness 0.08
 metalness 0.35
 connect /geo/a1/glass /obj/g1/geometry
 
-add /geo/a2 geo:grammar
+add /geo/a2 buildingGrammar
 set rules ["Mass = comp { front: Front | side: Wall | top: Wall }","Front = split(x) { 0.37: Wall | 1.7: Bay | 0.37: Wall }","Bay = split(y) { 0: Wall | 3: Wall Part | 0.36: Wall }"]
 set width 2.44
 set height 3.36
 set depth 0.3
 set colors {"Wall":"#c2ae8e"}
-set parts {"Part":{"type":"geo:portico","round":1,"arch":1,"pediment":0,"balcony":0.8,"capital":"ionic","color":"#f3ecd2"}}
+set parts {"Part":{"type":"c3d::portico","round":1,"arch":1,"pediment":0,"balcony":0.8,"capital":"ionic","color":"#f3ecd2"}}
 add geo
 name a2
 position 6.9 0 0
@@ -82,13 +84,13 @@ roughness 0.08
 metalness 0.35
 connect /geo/a2/glass /obj/g2/geometry
 
-add /geo/a3 geo:grammar
+add /geo/a3 buildingGrammar
 set rules ["Mass = comp { front: Front | side: Wall | top: Wall }","Front = split(x) { 0.37: Wall | 1.7: Bay | 0.37: Wall }","Bay = split(y) { 0: Wall | 3: Wall Part | 0.36: Wall }"]
 set width 2.44
 set height 3.36
 set depth 0.3
 set colors {"Wall":"#c2ae8e"}
-set parts {"Part":{"type":"geo:portico","spindles":0.4,"pediment":0,"balcony":0.8,"color":"#f3ecd2","accentColor":"#2f6b73"}}
+set parts {"Part":{"type":"c3d::portico","spindles":0.4,"pediment":0,"balcony":0.8,"color":"#f3ecd2","accentColor":"#2f6b73"}}
 add geo
 name a3
 position 9.74 0 0

@@ -1,3 +1,5 @@
+use @constructive-3d/plants
+
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T10:30:00-07:00
@@ -15,7 +17,7 @@ position 1.983 4.707 12.602
 camera lookat 6.325 2.153 -0.168
 fovy 30
 
-add /geo/ground geo:box
+add /geo/ground box
 set width 87
 set height 0.1
 set depth 87
@@ -25,7 +27,7 @@ position 7.219 -0.05 0
 diffuse 0.62 0.6 0.55 1
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/a0 geo:plant
+add /geo/a0 plant
 set kind "bamboo"
 set seed 1
 add geo
@@ -34,7 +36,7 @@ position 1.03 0 0
 roughness 0.85
 connect /geo/a0/geometry /obj/a0/geometry
 
-add /geo/a1 geo:plant
+add /geo/a1 plant
 set kind "bamboo"
 set seed 2
 add geo
@@ -43,7 +45,7 @@ position 3.513 0 0
 roughness 0.85
 connect /geo/a1/geometry /obj/a1/geometry
 
-add /geo/a2 geo:plant
+add /geo/a2 plant
 set kind "bamboo"
 set seed 3
 add geo
@@ -52,7 +54,7 @@ position 6.091 0 0
 roughness 0.85
 connect /geo/a2/geometry /obj/a2/geometry
 
-add /geo/a3 geo:plant
+add /geo/a3 plant
 set kind "bamboo"
 set seed 1
 set height 3
@@ -62,7 +64,7 @@ position 8.392 0 0
 roughness 0.85
 connect /geo/a3/geometry /obj/a3/geometry
 
-add /geo/a4 geo:plant
+add /geo/a4 plant
 set kind "bamboo"
 set seed 1
 set spread 2.7
@@ -72,7 +74,7 @@ position 11.234 0 0
 roughness 0.85
 connect /geo/a4/geometry /obj/a4/geometry
 
-add /geo/a5 geo:plant
+add /geo/a5 plant
 set kind "bamboo"
 set seed 1
 set age 3

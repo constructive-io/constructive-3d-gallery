@@ -1,3 +1,6 @@
+use @constructive-3d/patterns
+use @constructive-3d/streets
+
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T15:30:00-07:00
@@ -5,7 +8,7 @@ include skies/fair.c3d
 view transform agx
 display none
 
-# geo:patch: patch, trench, crack, pothole, stain, from left to right.
+# roadPatch: patch, trench, crack, pothole, stain, from left to right.
 
 s Cam0
 position 0 7 9
@@ -13,7 +16,7 @@ camera lookat 0 0 0.4
 fovy 28
 zfar 4000
 
-add /geo/ground geo:pattern
+add /geo/ground surfacePattern
 set kind asphalt
 set width 600
 set depth 600
@@ -22,7 +25,7 @@ name ground
 position 0 -0.03 0
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/patch-patch geo:patch
+add /geo/patch-patch roadPatch
 set kind patch
 add geo
 name patch-patch
@@ -30,7 +33,7 @@ position -5.6 0 0
 rotate 90 0 1 0
 connect /geo/patch-patch/geometry /obj/patch-patch/geometry
 
-add /geo/patch-trench geo:patch
+add /geo/patch-trench roadPatch
 set kind trench
 set length 5
 add geo
@@ -39,7 +42,7 @@ position -2.8 0 0
 rotate 90 0 1 0
 connect /geo/patch-trench/geometry /obj/patch-trench/geometry
 
-add /geo/patch-crack geo:patch
+add /geo/patch-crack roadPatch
 set kind crack
 set length 4
 add geo
@@ -48,7 +51,7 @@ position 0 0 0
 rotate 90 0 1 0
 connect /geo/patch-crack/geometry /obj/patch-crack/geometry
 
-add /geo/patch-pothole geo:patch
+add /geo/patch-pothole roadPatch
 set kind pothole
 add geo
 name patch-pothole
@@ -56,7 +59,7 @@ position 2.8 0 0
 rotate 90 0 1 0
 connect /geo/patch-pothole/geometry /obj/patch-pothole/geometry
 
-add /geo/patch-stain geo:patch
+add /geo/patch-stain roadPatch
 set kind stain
 add geo
 name patch-stain

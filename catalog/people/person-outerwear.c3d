@@ -1,3 +1,6 @@
+use @constructive-3d/patterns
+use @constructive-3d/people
+
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T15:30:00-07:00
@@ -5,7 +8,7 @@ include skies/fair.c3d
 view transform agx
 display none
 
-# geo:person, a commuter by outerwear: hoodie, jacket, puffer, coat, tee, from left to right.
+# person, a commuter by outerwear: hoodie, jacket, puffer, coat, tee, from left to right.
 
 s Cam0
 position 0 1.75 8.2
@@ -13,7 +16,7 @@ camera lookat 0 0.92 0
 fovy 22
 zfar 4000
 
-add /geo/ground geo:pattern
+add /geo/ground surfacePattern
 set kind concrete
 set width 600
 set depth 600
@@ -22,7 +25,7 @@ name ground
 position 0 -0.03 0
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/person-hoodie geo:person
+add /geo/person-hoodie person
 set kind commuter
 set bag none
 set carries none
@@ -34,7 +37,7 @@ position -2.7 0 0
 rotate 18 0 1 0
 connect /geo/person-hoodie/geometry /obj/person-hoodie/geometry
 
-add /geo/person-jacket geo:person
+add /geo/person-jacket person
 set kind commuter
 set bag none
 set carries none
@@ -46,7 +49,7 @@ position -1.35 0 0
 rotate 18 0 1 0
 connect /geo/person-jacket/geometry /obj/person-jacket/geometry
 
-add /geo/person-puffer geo:person
+add /geo/person-puffer person
 set kind commuter
 set bag none
 set carries none
@@ -58,7 +61,7 @@ position 0 0 0
 rotate 18 0 1 0
 connect /geo/person-puffer/geometry /obj/person-puffer/geometry
 
-add /geo/person-coat geo:person
+add /geo/person-coat person
 set kind commuter
 set bag none
 set carries none
@@ -70,7 +73,7 @@ position 1.35 0 0
 rotate 18 0 1 0
 connect /geo/person-coat/geometry /obj/person-coat/geometry
 
-add /geo/person-tee geo:person
+add /geo/person-tee person
 set kind commuter
 set bag none
 set carries none

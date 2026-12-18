@@ -1,3 +1,8 @@
+use @constructive-3d/buildings
+use @constructive-3d/patterns
+use @constructive-3d/plants
+use @constructive-3d/streets
+
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T19:20:00-07:00
@@ -15,7 +20,7 @@ camera lookat 2 2.5 4
 fovy 42
 zfar 6000
 
-add /geo/water geo:water
+add /geo/water water
 set kind harbour
 set width 500
 set depth 400
@@ -25,7 +30,7 @@ name water
 position 0 -0.6 -216
 connect /geo/water/geometry /obj/water/geometry
 
-add /geo/quay geo:pattern
+add /geo/quay surfacePattern
 set kind stone
 set width 500
 set depth 120
@@ -35,7 +40,7 @@ position 0 -0.03 44
 connect /geo/quay/geometry /obj/quay/geometry
 
 # The walk along the water: a path with lamps and benches, and people on it.
-add /geo/walk geo:street
+add /geo/walk street
 set kind path
 set length 140
 set people 0.9
@@ -49,7 +54,7 @@ position 0 0 -11
 emission 3 2.6 1.8 1
 connect /geo/walk/lanterns /obj/walk-lanterns/geometry
 
-add /geo/street geo:street
+add /geo/street street
 set kind streetcar
 set length 140
 set people 0.6
@@ -63,7 +68,7 @@ position 0 0 6
 emission 3 2.6 1.8 1
 connect /geo/street/lanterns /obj/lanterns/geometry
 
-add /geo/houses geo:row
+add /geo/houses buildingRow
 set count 16
 set seed 12
 add geo
@@ -80,7 +85,7 @@ roughness 0.08
 connect /geo/houses/glass /obj/glass/geometry
 
 # One palm is made; it stands in six places.
-add /geo/palm geo:plant
+add /geo/palm plant
 set kind palm
 set height 9
 add geo

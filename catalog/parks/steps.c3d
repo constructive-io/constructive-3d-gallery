@@ -1,3 +1,6 @@
+use @constructive-3d/parks
+use @constructive-3d/patterns
+
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T15:30:00-07:00
@@ -5,7 +8,7 @@ include skies/fair.c3d
 view transform agx
 display none
 
-# geo:steps: flight, terrace, ramp, from left to right.
+# parkSteps: flight, terrace, ramp, from left to right.
 
 s Cam0
 position 0 4.5 24
@@ -13,7 +16,7 @@ camera lookat 0 0.6 -1
 fovy 32
 zfar 4000
 
-add /geo/ground geo:pattern
+add /geo/ground surfacePattern
 set kind stone
 set width 600
 set depth 600
@@ -22,7 +25,7 @@ name ground
 position 0 -0.03 0
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/steps-flight geo:steps
+add /geo/steps-flight parkSteps
 set kind flight
 add geo
 name steps-flight
@@ -30,7 +33,7 @@ position -12 0 0
 rotate 20 0 1 0
 connect /geo/steps-flight/geometry /obj/steps-flight/geometry
 
-add /geo/steps-terrace geo:steps
+add /geo/steps-terrace parkSteps
 set kind terrace
 add geo
 name steps-terrace
@@ -38,7 +41,7 @@ position 0 0 0
 rotate 20 0 1 0
 connect /geo/steps-terrace/geometry /obj/steps-terrace/geometry
 
-add /geo/steps-ramp geo:steps
+add /geo/steps-ramp parkSteps
 set kind ramp
 add geo
 name steps-ramp

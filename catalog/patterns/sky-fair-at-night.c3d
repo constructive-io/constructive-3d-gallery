@@ -1,3 +1,5 @@
+use @constructive-3d/patterns
+
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T23:00:00-07:00
@@ -13,7 +15,7 @@ camera lookat -4 10 0
 fovy 40
 zfar 6000
 
-add /geo/lawn geo:pattern
+add /geo/lawn surfacePattern
 set kind grass
 set width 1600
 set depth 1600
@@ -21,11 +23,11 @@ add geo
 name lawn
 connect /geo/lawn/geometry /obj/lawn/geometry
 
-add /geo/hall geo:box
+add /geo/hall box
 set width 9
 set height 12
 set depth 9
-add /geo/hall-wall geo:pattern
+add /geo/hall-wall surfacePattern
 set kind plaster
 connect /geo/hall/geometry /geo/hall-wall/geometry
 add geo
@@ -33,11 +35,11 @@ name hall
 position -16 6 6
 connect /geo/hall-wall/geometry /obj/hall/geometry
 
-add /geo/shed geo:box
+add /geo/shed box
 set width 7
 set height 7
 set depth 12
-add /geo/shed-wall geo:pattern
+add /geo/shed-wall surfacePattern
 set kind brick
 connect /geo/shed/geometry /geo/shed-wall/geometry
 add geo
@@ -45,11 +47,11 @@ name shed
 position 6 3.5 12
 connect /geo/shed-wall/geometry /obj/shed/geometry
 
-add /geo/tower geo:box
+add /geo/tower box
 set width 10
 set height 22
 set depth 10
-add /geo/tower-wall geo:pattern
+add /geo/tower-wall surfacePattern
 set kind concrete
 connect /geo/tower/geometry /geo/tower-wall/geometry
 add geo
@@ -57,11 +59,11 @@ name tower
 position -2 11 -34
 connect /geo/tower-wall/geometry /obj/tower/geometry
 
-add /geo/store geo:box
+add /geo/store box
 set width 14
 set height 8
 set depth 10
-add /geo/store-wall geo:pattern
+add /geo/store-wall surfacePattern
 set kind plaster
 connect /geo/store/geometry /geo/store-wall/geometry
 add geo
@@ -69,11 +71,11 @@ name store
 position 26 4 -12
 connect /geo/store-wall/geometry /obj/store/geometry
 
-add /geo/barn geo:box
+add /geo/barn box
 set width 12
 set height 6
 set depth 8
-add /geo/barn-wall geo:pattern
+add /geo/barn-wall surfacePattern
 set kind wood
 connect /geo/barn/geometry /geo/barn-wall/geometry
 add geo

@@ -1,3 +1,5 @@
+use @constructive-3d/buildings
+
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T10:30:00-07:00
@@ -15,7 +17,7 @@ position 4.61 3.303 10.654
 camera lookat 8.525 1 -0.861
 fovy 30
 
-add /geo/ground geo:box
+add /geo/ground box
 set width 144
 set height 0.1
 set depth 144
@@ -25,7 +27,7 @@ position 11.922 -0.05 0
 diffuse 0.62 0.6 0.55 1
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/a0 geo:pediment
+add /geo/a0 pediment
 set color "#2f6b73"
 set altColor "#2e5fa3"
 set trimColor "#f3ecd2"
@@ -43,7 +45,7 @@ roughness 0.08
 metalness 0.35
 connect /geo/a0/glass /obj/g0/geometry
 
-add /geo/a1 geo:pediment
+add /geo/a1 pediment
 set field "boards"
 set truss 1
 set sunburst 0
@@ -61,7 +63,7 @@ roughness 0.08
 metalness 0.35
 connect /geo/a1/glass /obj/g1/geometry
 
-add /geo/a2 geo:pediment
+add /geo/a2 pediment
 set field "plain"
 set sunburst 0.75
 set window 0

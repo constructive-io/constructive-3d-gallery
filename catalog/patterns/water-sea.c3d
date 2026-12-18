@@ -1,3 +1,5 @@
+use @constructive-3d/patterns
+
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T16:30:00-07:00
@@ -15,7 +17,7 @@ camera lookat 0 0 -32
 fovy 50
 zfar 6000
 
-add /geo/water geo:water
+add /geo/water water
 set kind "sea"
 set width 400
 set depth 400
@@ -24,7 +26,7 @@ add geo
 name water
 connect /geo/water/geometry /obj/water/geometry
 
-add /geo/sky geo:clouds
+add /geo/sky clouds
 set kind cumulus
 add geo
 name clouds

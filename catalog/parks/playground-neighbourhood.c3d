@@ -1,3 +1,6 @@
+use @constructive-3d/parks
+use @constructive-3d/patterns
+
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T15:30:00-07:00
@@ -5,7 +8,7 @@ include skies/fair.c3d
 view transform agx
 display none
 
-# geo:playground, the kind neighbourhood: neighbourhood, from left to right.
+# playground, the kind neighbourhood: neighbourhood, from left to right.
 
 s Cam0
 position -9 12 27
@@ -13,7 +16,7 @@ camera lookat 0 0.4 0
 fovy 34
 zfar 4000
 
-add /geo/ground geo:pattern
+add /geo/ground surfacePattern
 set kind grass
 set width 600
 set depth 600
@@ -22,7 +25,7 @@ name ground
 position 0 -0.03 0
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/playground-neighbourhood geo:playground
+add /geo/playground-neighbourhood playground
 set kind neighbourhood
 add geo
 name playground-neighbourhood

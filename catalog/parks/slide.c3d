@@ -1,3 +1,6 @@
+use @constructive-3d/parks
+use @constructive-3d/patterns
+
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T15:30:00-07:00
@@ -5,7 +8,7 @@ include skies/fair.c3d
 view transform agx
 display none
 
-# geo:slide: straight, wave, tot, from left to right.
+# slide: straight, wave, tot, from left to right.
 
 s Cam0
 position 0 3.4 18
@@ -13,7 +16,7 @@ camera lookat 1.2 1 0
 fovy 30
 zfar 4000
 
-add /geo/ground geo:pattern
+add /geo/ground surfacePattern
 set kind grass
 set width 600
 set depth 600
@@ -22,7 +25,7 @@ name ground
 position 0 -0.03 0
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/slide-straight geo:slide
+add /geo/slide-straight slide
 set kind straight
 add geo
 name slide-straight
@@ -30,7 +33,7 @@ position -7.5 0 0
 rotate -24 0 1 0
 connect /geo/slide-straight/geometry /obj/slide-straight/geometry
 
-add /geo/slide-wave geo:slide
+add /geo/slide-wave slide
 set kind wave
 add geo
 name slide-wave
@@ -38,7 +41,7 @@ position 0 0 0
 rotate -24 0 1 0
 connect /geo/slide-wave/geometry /obj/slide-wave/geometry
 
-add /geo/slide-tot geo:slide
+add /geo/slide-tot slide
 set kind tot
 add geo
 name slide-tot
