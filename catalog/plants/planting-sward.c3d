@@ -38,9 +38,15 @@ connect /geo/hills/grid /geo/land/relief
 add /geo/grass sward
 set height 0.09
 connect /geo/land/land /geo/grass/land
+add /geo/herbs herbs
+set height 0.09
+connect /geo/land/land /geo/herbs/land
 add geo
 name land
 connect /geo/land/geometry /obj/land/geometry
 add geo
 name grass
 connect /geo/grass/geometry /obj/grass/geometry
+add geo
+name herbs
+connect /geo/herbs/geometry /obj/herbs/geometry

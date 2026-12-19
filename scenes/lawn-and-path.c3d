@@ -19,7 +19,8 @@ display none
 # little below its verges, with a side that wanders, earth beside it in lengths, and yellowed grass. Each tree leaves
 # shade, fallen leaves and bare earth at its roots. The worn corner is a `groundMark`.
 # The ground hands on what it worked out as `land`. `sward` plants the grass by it, blade by blade: none on the path,
-# thin through the worn corner. `strew` lays stones on the path and out in its verge, and leaves and twigs under the trees.
+# thin through the worn corner. `herbs` puts clover in patches, weeds where the grass is trodden and seed heads where it
+# is long. `strew` lays stones on the path and out in its verge, and leaves and twigs under the trees.
 # The land does not end where the scene does: the same relief, wide and coarse, is the country round it, rising to
 # hills a long way off, with oaks scattered over it in groups and haze between here and there.
 # Try: set response 0 on the land for the ground that takes no notice; another seed; set kind cobbles on the path;
@@ -125,6 +126,15 @@ add geo
 name grass
 position 0 0 -45
 connect /geo/grass/geometry /obj/grass/geometry
+
+add /geo/herbs herbs
+set around [2.5, 54]
+set reach 40
+connect /geo/land/land /geo/herbs/land
+add geo
+name herbs
+position 0 0 -45
+connect /geo/herbs/geometry /obj/herbs/geometry
 
 add /geo/stones strew
 set kind stones
