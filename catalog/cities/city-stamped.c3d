@@ -1,0 +1,96 @@
+use @constructive-3d/buildings
+use @constructive-3d/cities
+use @constructive-3d/patterns
+use @constructive-3d/plants
+use @constructive-3d/streets
+use @constructive-3d/vehicles
+
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T16:30:00-07:00
+include skies/fair.c3d
+view transform agx
+display none
+
+# c3d::city with what stands in it made by stamp from data on its points
+
+s Cam0
+position 24 30 78
+camera lookat 66 9 30
+fovy 48
+zfar 20000
+
+add /geo/ground surfacePattern
+set kind grass
+set width 6000
+set depth 6000
+add geo
+name ground
+position 0 -14 0
+connect /geo/ground/geometry /obj/ground/geometry
+
+add /geo/city city
+set realism fine
+set kind switchback
+add geo
+name land
+roughness 0.9
+connect /geo/city/land /obj/land/geometry
+add geo
+name streets
+roughness 0.9
+connect /geo/city/streets /obj/streets/geometry
+
+# The lots: what kind of house each is to be, and which of six of that kind, from the lot's own seed.
+add /geo/lots attributeRandom
+set seed 3
+set attributes [{"name": "kind", "type": "choice", "choices": ["italianate", "victorian", "queenanne", "edwardian"], "weights": [2, 3, 3, 2]}]
+connect /geo/city/sites /geo/lots/points
+add /geo/sorted attributeSet
+set attributes [{"name": "sort", "expression": "@seed % 6 + 1"}]
+connect /geo/lots/points /geo/sorted/points
+add /geo/houses stamp
+set realism fine
+set type building
+set bind {"seed": "sort", "kind": "kind", "width": "width", "depth": "depth"}
+connect /geo/sorted/points /geo/houses/points
+add geo
+name houses
+roughness 0.85
+connect /geo/houses/geometry /obj/houses/geometry
+add geo
+name glass
+roughness 0.08
+metalness 0.35
+connect /geo/houses/glass /obj/glass/geometry
+
+# The cars: a make and a colour for each space.
+add /geo/spaces attributeRandom
+set seed 5
+set attributes [{"name": "kind", "type": "choice", "choices": ["sedan", "hatchback", "suv", "pickup", "van", "taxi"], "weights": [5, 4, 2, 2, 1, 1]}, {"name": "color", "type": "choice", "choices": ["#8e2f2a", "#2f4a6e", "#d9d6cf", "#2c2d30", "#8d9296", "#3f5f4a", "#b9a57a"]}]
+connect /geo/city/parking /geo/spaces/points
+add /geo/cars stamp
+set realism fine
+set type car
+set props {"realism": "fine"}
+set bind {"kind": "kind", "color": "color"}
+connect /geo/spaces/points /geo/cars/points
+add geo
+name cars
+connect /geo/cars/geometry /obj/cars/geometry
+
+# The trees: three heights, and four trees of each.
+add /geo/pits attributeRandom
+set seed 9
+set attributes [{"name": "height", "type": "choice", "choices": [4.6, 5.6, 6.6]}, {"name": "sort", "type": "integer", "min": 1, "max": 4}]
+connect /geo/city/trees /geo/pits/points
+add /geo/trees stamp
+set realism fine
+set type plant
+set orient none
+set props {"kind": "tree", "spread": 3.6}
+set bind {"seed": "sort", "height": "height"}
+connect /geo/pits/points /geo/trees/points
+add geo
+name trees
+connect /geo/trees/geometry /obj/trees/geometry

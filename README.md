@@ -383,6 +383,27 @@ Every kind of every asset. Each package's page says what each setting does.
   </tr>
 </table>
 
+### Cities
+
+[The page](https://github.com/constructive-io/constructive-3d/blob/main/docs/cities/README.md) · 8 pictures
+
+<table>
+  <tr>
+    <td align="center" width="33%"><a href="catalog/cities/city-bend.c3d"><img src="catalog/cities/city-bend.jpg" alt="city-bend" width="280" /></a><br /><sub><code>city-bend</code></sub></td>
+    <td align="center" width="33%"><a href="catalog/cities/city-climb.c3d"><img src="catalog/cities/city-climb.jpg" alt="city-climb" width="280" /></a><br /><sub><code>city-climb</code></sub></td>
+    <td align="center" width="33%"><a href="catalog/cities/city-crescent.c3d"><img src="catalog/cities/city-crescent.jpg" alt="city-crescent" width="280" /></a><br /><sub><code>city-crescent</code></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="33%"><a href="catalog/cities/city-modern.c3d"><img src="catalog/cities/city-modern.jpg" alt="city-modern" width="280" /></a><br /><sub><code>city-modern</code></sub></td>
+    <td align="center" width="33%"><a href="catalog/cities/city-shops.c3d"><img src="catalog/cities/city-shops.jpg" alt="city-shops" width="280" /></a><br /><sub><code>city-shops</code></sub></td>
+    <td align="center" width="33%"><a href="catalog/cities/city-stamped.c3d"><img src="catalog/cities/city-stamped.jpg" alt="city-stamped" width="280" /></a><br /><sub><code>city-stamped</code></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="33%"><a href="catalog/cities/city-street.c3d"><img src="catalog/cities/city-street.jpg" alt="city-street" width="280" /></a><br /><sub><code>city-street</code></sub></td>
+    <td align="center" width="33%"><a href="catalog/cities/city-switchback.c3d"><img src="catalog/cities/city-switchback.jpg" alt="city-switchback" width="280" /></a><br /><sub><code>city-switchback</code></sub></td>
+  </tr>
+</table>
+
 ### Plants
 
 [The page](https://github.com/constructive-io/constructive-3d/blob/main/docs/plants/README.md) · 30 pictures
