@@ -6,7 +6,7 @@ world timezone America/Los_Angeles
 world datetime 2026-05-20T16:40:00-07:00
 include skies/fair.c3d
 # Air between here and the hills.
-world haze density 0.0009
+world haze density 0.0004
 world haze height 260
 world haze color 0.72 0.8 0.92
 view transform agx

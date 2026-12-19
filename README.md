@@ -385,7 +385,7 @@ Every kind of every asset. Each package's page says what each setting does.
 
 ### Plants
 
-[The page](https://github.com/constructive-io/constructive-3d/blob/main/docs/plants/README.md) · 29 pictures
+[The page](https://github.com/constructive-io/constructive-3d/blob/main/docs/plants/README.md) · 30 pictures
 
 <table>
   <tr>
@@ -434,6 +434,7 @@ Every kind of every asset. Each package's page says what each setting does.
     <td align="center" width="33%"><a href="catalog/plants/planting-lawn.c3d"><img src="catalog/plants/planting-lawn.jpg" alt="planting-lawn" width="280" /></a><br /><sub><code>planting-lawn</code></sub></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="catalog/plants/planting-plantBed.c3d"><img src="catalog/plants/planting-plantBed.jpg" alt="planting-plantBed" width="280" /></a><br /><sub><code>planting-plantBed</code></sub></td>
     <td align="center" width="33%"><a href="catalog/plants/planting-stand.c3d"><img src="catalog/plants/planting-stand.jpg" alt="planting-stand" width="280" /></a><br /><sub><code>planting-stand</code></sub></td>
     <td align="center" width="33%"><a href="catalog/plants/planting-sward.c3d"><img src="catalog/plants/planting-sward.jpg" alt="planting-sward" width="280" /></a><br /><sub><code>planting-sward</code></sub></td>
   </tr>
