@@ -5,7 +5,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const here = dirname(fileURLToPath(import.meta.url));
-const pages = { streets: 'Streets', vehicles: 'Vehicles', people: 'People', structures: 'Bridges and viaducts', parks: 'Parks, playgrounds and squares', buildings: 'Buildings', plants: 'Plants', patterns: 'Skies, clouds, water and surfaces' };
+const pages = { streets: 'Streets', vehicles: 'Vehicles', people: 'People', structures: 'Bridges and viaducts', parks: 'Parks, playgrounds and squares', buildings: 'Buildings', cities: 'Cities', plants: 'Plants', patterns: 'Skies, clouds, water and surfaces' };
 const project = 'https://github.com/constructive-io/constructive-3d';
 const starter = `${project}/blob/main/starter/scenes`;
 const grid = (cells: string[]) => {

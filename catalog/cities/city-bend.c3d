@@ -1,0 +1,79 @@
+use @constructive-3d/cities
+use @constructive-3d/patterns
+use @constructive-3d/plants
+use @constructive-3d/streets
+use @constructive-3d/vehicles
+
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T16:30:00-07:00
+include skies/fair.c3d
+view transform agx
+display none
+
+# c3d::city, the kind switchback, over a bend
+
+s Cam0
+position 24 30 78
+camera lookat 66 9 30
+fovy 48
+zfar 20000
+
+add /geo/ground surfacePattern
+set kind grass
+set width 6000
+set depth 6000
+add geo
+name ground
+position 0 -14 0
+connect /geo/ground/geometry /obj/ground/geometry
+
+add /geo/city city
+set realism fine
+set kind switchback
+add geo
+name city
+roughness 0.9
+connect /geo/city/geometry /obj/city/geometry
+add geo
+name glass
+roughness 0.08
+metalness 0.35
+connect /geo/city/glass /obj/glass/geometry
+
+add /geo/tree plant
+set realism fine
+set kind tree
+set height 6
+set spread 3.6
+add /geo/trees copy
+set orient none
+set instances on
+connect /geo/city/trees /geo/trees/points
+connect /geo/tree/geometry /geo/trees/geometry
+add geo
+name trees
+connect /geo/trees/geometry /obj/trees/geometry
+
+add /geo/lamp streetLamp
+set realism fine
+set kind crook
+add /geo/lamps copy
+set orient horizontal
+set instances on
+connect /geo/city/lamps /geo/lamps/points
+connect /geo/lamp/geometry /geo/lamps/geometry
+add geo
+name lamps
+connect /geo/lamps/geometry /obj/lamps/geometry
+
+add /geo/car car
+set realism fine
+set kind sedan
+add /geo/cars copy
+set instances on
+connect /geo/city/parking /geo/cars/points
+connect /geo/car/geometry /geo/cars/geometry
+add geo
+name cars
+connect /geo/cars/geometry /obj/cars/geometry
