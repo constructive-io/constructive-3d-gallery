@@ -83,6 +83,7 @@ set hills 55
 set beyond 170
 set ridge 520
 add /geo/far ground
+set realism fine
 set width 2400
 set depth 2400
 set cell 8
@@ -119,8 +120,8 @@ connect /geo/trees/geometry /obj/trees/geometry
 # What grows and lies on the land, by what the land is.
 add /geo/grass sward
 set height 0.085
-set around [2.5, 54]
-set reach 48
+set far 60
+set edge 16
 connect /geo/land/land /geo/grass/land
 add geo
 name grass
