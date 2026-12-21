@@ -5,13 +5,13 @@ use @constructive-3d/streets
 
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
-world datetime 2026-06-18T18:30:00-07:00
+world datetime 2026-06-18T06:50:00-07:00
 include skies/clear.c3d
 view transform standard
 view look film
 display none
 
-# Up the hill in the last sun: both sides of the street, its oaks and its lamps.
+# Up the hill in the early sun: both sides of the street, its oaks and its lamps.
 # Try: `include skies/marine.c3d`, another `seed` on the city.
 
 s Cam0

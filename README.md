@@ -54,7 +54,7 @@ In `street-in-motion` one line, `expr /geo/street/time "$T"`, sets the street's 
   </tr>
   <tr>
     <td align="center" width="33%"><a href="scenes/sf-street-oak.c3d"><img src="scenes/sf-street-oak.jpg" alt="A street oak in its well, a slab lifted by its root" width="280" /></a><br /><sub>A street oak in its well, a slab lifted by its root · <code>sf-street-oak</code></sub></td>
-    <td align="center" width="33%"><a href="scenes/sf-uphill.c3d"><img src="scenes/sf-uphill.jpg" alt="Up a San Francisco hill late in the day" width="280" /></a><br /><sub>Up a San Francisco hill late in the day · <code>sf-uphill</code></sub></td>
+    <td align="center" width="33%"><a href="scenes/sf-uphill.c3d"><img src="scenes/sf-uphill.jpg" alt="Up a San Francisco hill in the early sun" width="280" /></a><br /><sub>Up a San Francisco hill in the early sun · <code>sf-uphill</code></sub></td>
     <td align="center" width="33%"><a href="scenes/square.c3d"><img src="scenes/square.jpg" alt="A garden square" width="280" /></a><br /><sub>A garden square · <code>square</code></sub></td>
   </tr>
   <tr>
