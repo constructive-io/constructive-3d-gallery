@@ -15,7 +15,7 @@ add /geo/city city
 set realism fine
 set kind climb
 set treePlaces [[72, 1, 1], [24, 1], [120, 1], [136, 1], [48, -1], [80, -1], [128, -1]]
-set cars 0
+set cars 1
 set near 400
 set far 900
 set walk 3.7
@@ -55,3 +55,18 @@ connect /geo/lamp/geometry /geo/lamps/geometry
 add geo
 name lamps
 connect /geo/lamps/geometry /obj/lamps/geometry
+
+# Cars at the curb, in some of the spaces between driveways: a make and a colour for each space.
+add /geo/spaces attributeRandom
+set seed 5
+set attributes [{"name": "kind", "type": "choice", "choices": ["sedan", "hatchback", "suv", "pickup", "van", "taxi"], "weights": [5, 4, 2, 2, 1, 1]}, {"name": "color", "type": "choice", "choices": ["#8e2f2a", "#2f4a6e", "#d9d6cf", "#2c2d30", "#8d9296", "#3f5f4a", "#b9a57a"]}]
+connect /geo/city/parking /geo/spaces/points
+add /geo/cars copy
+set instances on
+set type car
+set props {"realism": "fine"}
+set bind {"kind": "kind", "color": "color"}
+connect /geo/spaces/points /geo/cars/points
+add geo
+name cars
+connect /geo/cars/geometry /obj/cars/geometry

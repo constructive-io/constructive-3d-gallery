@@ -1,0 +1,233 @@
+use @constructive-3d/buildings
+use @constructive-3d/cities
+use @constructive-3d/patterns
+use @constructive-3d/plants
+use @constructive-3d/streets
+use @constructive-3d/vehicles
+
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T07:20:00-07:00
+include skies/clear.c3d
+world haze density 0.0004
+world haze height 500
+view transform standard
+view look film
+display none
+
+# A San Francisco neighbourhood: six streets of houses side by side on one hill, each a city of its own with its
+# own seed, so that the back yards of one street meet the back yards of the next.
+# (Six fine streets are a large scene: it wants a constructive-3d that sends a large scene in pieces.)
+# Try: another `seed` on any street, `set houses ["edwardian"]` on one of them.
+
+s Cam0
+position 70 58 150
+camera lookat -28 22 10
+fovy 44
+znear 1
+zfar 120000
+
+# The hill: one slope under every street (each city is asked for no land of its own), and country far below.
+add /geo/hill surfacePattern
+set kind grass
+set width 2400
+set depth 2400
+add geo
+name hill
+position 0 30.6 -110
+rotate 8.07 1 0 0
+connect /geo/hill/geometry /obj/hill/geometry
+add /geo/ground surfacePattern
+set kind grass
+set width 6000
+set depth 6000
+add geo
+name ground
+position 0 -14 0
+connect /geo/ground/geometry /obj/ground/geometry
+
+add /geo/street1 city
+set realism fine
+set kind climb
+set width 100
+set land none
+set seed 6
+set cars 1
+set near 260
+set far 520
+add geo
+name street1
+position -70 0.0 0
+roughness 0.9
+connect /geo/street1/geometry /obj/street1/geometry
+add geo
+name street1Glass
+position -70 0.0 0
+roughness 0.08
+metalness 0.35
+connect /geo/street1/glass /obj/street1Glass/geometry
+add /geo/street1Trees stand
+set kind oak
+set sorts 2
+set seed 1
+set props {"height": 7.5, "spread": 5.5, "thickness": 0.14, "rootReach": 0}
+connect /geo/street1/trees /geo/street1Trees/points
+add geo
+name street1Trees
+position -70 0.0 0
+connect /geo/street1Trees/geometry /obj/street1Trees/geometry
+
+add /geo/street2 city
+set realism fine
+set kind climb
+set width 100
+set land none
+set seed 11
+set cars 1
+set near 260
+set far 520
+add geo
+name street2
+position 0 0.0 0
+roughness 0.9
+connect /geo/street2/geometry /obj/street2/geometry
+add geo
+name street2Glass
+position 0 0.0 0
+roughness 0.08
+metalness 0.35
+connect /geo/street2/glass /obj/street2Glass/geometry
+add /geo/street2Trees stand
+set kind oak
+set sorts 2
+set seed 2
+set props {"height": 7.5, "spread": 5.5, "thickness": 0.14, "rootReach": 0}
+connect /geo/street2/trees /geo/street2Trees/points
+add geo
+name street2Trees
+position 0 0.0 0
+connect /geo/street2Trees/geometry /obj/street2Trees/geometry
+
+add /geo/street3 city
+set realism fine
+set kind climb
+set width 100
+set land none
+set seed 16
+set cars 1
+set near 260
+set far 520
+add geo
+name street3
+position 70 0.0 0
+roughness 0.9
+connect /geo/street3/geometry /obj/street3/geometry
+add geo
+name street3Glass
+position 70 0.0 0
+roughness 0.08
+metalness 0.35
+connect /geo/street3/glass /obj/street3Glass/geometry
+add /geo/street3Trees stand
+set kind oak
+set sorts 2
+set seed 3
+set props {"height": 7.5, "spread": 5.5, "thickness": 0.14, "rootReach": 0}
+connect /geo/street3/trees /geo/street3Trees/points
+add geo
+name street3Trees
+position 70 0.0 0
+connect /geo/street3Trees/geometry /obj/street3Trees/geometry
+
+add /geo/street4 city
+set realism fine
+set kind climb
+set width 100
+set land none
+set seed 21
+set cars 1
+set near 260
+set far 520
+add geo
+name street4
+position -70 31.2 -220
+roughness 0.9
+connect /geo/street4/geometry /obj/street4/geometry
+add geo
+name street4Glass
+position -70 31.2 -220
+roughness 0.08
+metalness 0.35
+connect /geo/street4/glass /obj/street4Glass/geometry
+add /geo/street4Trees stand
+set kind oak
+set sorts 2
+set seed 4
+set props {"height": 7.5, "spread": 5.5, "thickness": 0.14, "rootReach": 0}
+connect /geo/street4/trees /geo/street4Trees/points
+add geo
+name street4Trees
+position -70 31.2 -220
+connect /geo/street4Trees/geometry /obj/street4Trees/geometry
+
+add /geo/street5 city
+set realism fine
+set kind climb
+set width 100
+set land none
+set seed 26
+set cars 1
+set near 260
+set far 520
+add geo
+name street5
+position 0 31.2 -220
+roughness 0.9
+connect /geo/street5/geometry /obj/street5/geometry
+add geo
+name street5Glass
+position 0 31.2 -220
+roughness 0.08
+metalness 0.35
+connect /geo/street5/glass /obj/street5Glass/geometry
+add /geo/street5Trees stand
+set kind oak
+set sorts 2
+set seed 5
+set props {"height": 7.5, "spread": 5.5, "thickness": 0.14, "rootReach": 0}
+connect /geo/street5/trees /geo/street5Trees/points
+add geo
+name street5Trees
+position 0 31.2 -220
+connect /geo/street5Trees/geometry /obj/street5Trees/geometry
+
+add /geo/street6 city
+set realism fine
+set kind climb
+set width 100
+set land none
+set seed 31
+set cars 1
+set near 260
+set far 520
+add geo
+name street6
+position 70 31.2 -220
+roughness 0.9
+connect /geo/street6/geometry /obj/street6/geometry
+add geo
+name street6Glass
+position 70 31.2 -220
+roughness 0.08
+metalness 0.35
+connect /geo/street6/glass /obj/street6Glass/geometry
+add /geo/street6Trees stand
+set kind oak
+set sorts 2
+set seed 6
+set props {"height": 7.5, "spread": 5.5, "thickness": 0.14, "rootReach": 0}
+connect /geo/street6/trees /geo/street6Trees/points
+add geo
+name street6Trees
+position 70 31.2 -220
+connect /geo/street6Trees/geometry /obj/street6Trees/geometry

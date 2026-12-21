@@ -2,6 +2,7 @@ use @constructive-3d/cities
 use @constructive-3d/patterns
 use @constructive-3d/plants
 use @constructive-3d/streets
+use @constructive-3d/vehicles
 
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
