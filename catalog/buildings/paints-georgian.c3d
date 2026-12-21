@@ -1,5 +1,3 @@
-use @constructive-3d/buildings
-
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T10:30:00-07:00
@@ -13,8 +11,8 @@ display none
 # paints-georgian, from left to right: bottle; navy; oxblood; buff.
 
 s Cam0
-position 11.074 11.026 35.883
-camera lookat 23.494 3.72 -0.646
+position 11.064 11.079 35.997
+camera lookat 23.519 3.752 -0.638
 fovy 30
 
 add /geo/ground box
@@ -27,7 +25,7 @@ position 29.305 -0.05 0
 diffuse 0.62 0.6 0.55 1
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/a0 building
+add /geo/a0 c3d::building
 set kind "georgian"
 set seed 2
 set paint "bottle"
@@ -43,7 +41,7 @@ roughness 0.08
 metalness 0.35
 connect /geo/a0/glass /obj/g0/geometry
 
-add /geo/a1 building
+add /geo/a1 c3d::building
 set kind "georgian"
 set seed 2
 set paint "navy"
@@ -59,7 +57,7 @@ roughness 0.08
 metalness 0.35
 connect /geo/a1/glass /obj/g1/geometry
 
-add /geo/a2 building
+add /geo/a2 c3d::building
 set kind "georgian"
 set seed 2
 set paint "oxblood"
@@ -75,7 +73,7 @@ roughness 0.08
 metalness 0.35
 connect /geo/a2/glass /obj/g2/geometry
 
-add /geo/a3 building
+add /geo/a3 c3d::building
 set kind "georgian"
 set seed 2
 set paint "buff"

@@ -1,5 +1,3 @@
-use @constructive-3d/buildings
-
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T10:30:00-07:00
@@ -13,93 +11,93 @@ display none
 # kind-queenanne, from left to right: seed 1; seed 2; seed 3; a turret; a truss in the gable and a dormer.
 
 s Cam0
-position 7.976 13.819 48.248
-camera lookat 23.462 4.71 2.701
+position 7.871 13.867 48.32
+camera lookat 23.542 4.649 2.229
 fovy 30
 
 add /geo/ground box
-set width 300
+set width 298
 set height 0.1
-set depth 300
+set depth 298
 add geo
 name ground
-position 24.951 -0.05 0
+position 24.797 -0.05 0
 diffuse 0.62 0.6 0.55 1
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/a0 building
+add /geo/a0 c3d::building
 set kind "queenanne"
 set seed 1
 add geo
 name a0
-position 4.454 0 0
+position 4.424 0 0
 roughness 0.85
 connect /geo/a0/geometry /obj/a0/geometry
 add geo
 name g0
-position 4.454 0 0
+position 4.424 0 0
 roughness 0.08
 metalness 0.35
 connect /geo/a0/glass /obj/g0/geometry
 
-add /geo/a1 building
+add /geo/a1 c3d::building
 set kind "queenanne"
 set seed 2
 add geo
 name a1
-position 14.617 0 0
+position 14.524 0 0
 roughness 0.85
 connect /geo/a1/geometry /obj/a1/geometry
 add geo
 name g1
-position 14.617 0 0
+position 14.524 0 0
 roughness 0.08
 metalness 0.35
 connect /geo/a1/glass /obj/g1/geometry
 
-add /geo/a2 building
+add /geo/a2 c3d::building
 set kind "queenanne"
 set seed 3
 add geo
 name a2
-position 24.825 0 0
+position 24.671 0 0
 roughness 0.85
 connect /geo/a2/geometry /obj/a2/geometry
 add geo
 name g2
-position 24.825 0 0
+position 24.671 0 0
 roughness 0.08
 metalness 0.35
 connect /geo/a2/glass /obj/g2/geometry
 
-add /geo/a3 building
+add /geo/a3 c3d::building
 set kind "queenanne"
 set seed 4
 set params {"turret":1}
 add geo
 name a3
-position 35.129 0 0
+position 34.913 0 0
 roughness 0.85
 connect /geo/a3/geometry /obj/a3/geometry
 add geo
 name g3
-position 35.129 0 0
+position 34.913 0 0
 roughness 0.08
 metalness 0.35
 connect /geo/a3/glass /obj/g3/geometry
 
-add /geo/a4 building
+add /geo/a4 c3d::building
 set kind "queenanne"
 set seed 5
 set params {"turret":0,"truss":1,"dormers":1}
 add geo
 name a4
-position 45.417 0 0
+position 45.14 0 0
 roughness 0.85
 connect /geo/a4/geometry /obj/a4/geometry
 add geo
 name g4
-position 45.417 0 0
+position 45.14 0 0
 roughness 0.08
 metalness 0.35
 connect /geo/a4/glass /obj/g4/geometry

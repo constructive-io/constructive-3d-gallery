@@ -300,7 +300,7 @@ Every kind of every asset. Each package's page says what each setting does.
 
 ### Buildings
 
-[The page](https://github.com/constructive-io/constructive-3d/blob/main/docs/buildings/README.md) · 55 pictures
+[The page](https://github.com/constructive-io/constructive-3d/blob/main/docs/buildings/README.md) · 59 pictures
 
 <table>
   <tr>
@@ -381,20 +381,26 @@ Every kind of every asset. Each package's page says what each setting does.
   <tr>
     <td align="center" width="33%"><a href="catalog/buildings/part-storefront.c3d"><img src="catalog/buildings/part-storefront.jpg" alt="part-storefront" width="280" /></a><br /><sub><code>part-storefront</code></sub></td>
     <td align="center" width="33%"><a href="catalog/buildings/part-turret.c3d"><img src="catalog/buildings/part-turret.jpg" alt="part-turret" width="280" /></a><br /><sub><code>part-turret</code></sub></td>
-    <td align="center" width="33%"><a href="catalog/buildings/part-window.c3d"><img src="catalog/buildings/part-window.jpg" alt="part-window" width="280" /></a><br /><sub><code>part-window</code></sub></td>
+    <td align="center" width="33%"><a href="catalog/buildings/part-wallPanel.c3d"><img src="catalog/buildings/part-wallPanel.jpg" alt="part-wallPanel" width="280" /></a><br /><sub><code>part-wallPanel</code></sub></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="catalog/buildings/part-window.c3d"><img src="catalog/buildings/part-window.jpg" alt="part-window" width="280" /></a><br /><sub><code>part-window</code></sub></td>
     <td align="center" width="33%"><a href="catalog/buildings/row-edwardian.c3d"><img src="catalog/buildings/row-edwardian.jpg" alt="row-edwardian" width="280" /></a><br /><sub><code>row-edwardian</code></sub></td>
     <td align="center" width="33%"><a href="catalog/buildings/row-georgian.c3d"><img src="catalog/buildings/row-georgian.jpg" alt="row-georgian" width="280" /></a><br /><sub><code>row-georgian</code></sub></td>
-    <td align="center" width="33%"><a href="catalog/buildings/row-modern.c3d"><img src="catalog/buildings/row-modern.jpg" alt="row-modern" width="280" /></a><br /><sub><code>row-modern</code></sub></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="catalog/buildings/row-lots.c3d"><img src="catalog/buildings/row-lots.jpg" alt="row-lots" width="280" /></a><br /><sub><code>row-lots</code></sub></td>
+    <td align="center" width="33%"><a href="catalog/buildings/row-modern.c3d"><img src="catalog/buildings/row-modern.jpg" alt="row-modern" width="280" /></a><br /><sub><code>row-modern</code></sub></td>
     <td align="center" width="33%"><a href="catalog/buildings/row-shops.c3d"><img src="catalog/buildings/row-shops.jpg" alt="row-shops" width="280" /></a><br /><sub><code>row-shops</code></sub></td>
+  </tr>
+  <tr>
     <td align="center" width="33%"><a href="catalog/buildings/row-warehouse.c3d"><img src="catalog/buildings/row-warehouse.jpg" alt="row-warehouse" width="280" /></a><br /><sub><code>row-warehouse</code></sub></td>
     <td align="center" width="33%"><a href="catalog/buildings/row.c3d"><img src="catalog/buildings/row.jpg" alt="row" width="280" /></a><br /><sub><code>row</code></sub></td>
+    <td align="center" width="33%"><a href="catalog/buildings/windows-day.jpg"><img src="catalog/buildings/windows-day.jpg" alt="windows-day" width="280" /></a><br /><sub><code>windows-day</code></sub></td>
   </tr>
   <tr>
     <td align="center" width="33%"><a href="catalog/buildings/windows-far.jpg"><img src="catalog/buildings/windows-far.jpg" alt="windows-far" width="280" /></a><br /><sub><code>windows-far</code></sub></td>
+    <td align="center" width="33%"><a href="catalog/buildings/windows-night.jpg"><img src="catalog/buildings/windows-night.jpg" alt="windows-night" width="280" /></a><br /><sub><code>windows-night</code></sub></td>
   </tr>
 </table>
 

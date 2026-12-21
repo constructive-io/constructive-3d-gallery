@@ -1,5 +1,3 @@
-use @constructive-3d/buildings
-
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T10:30:00-07:00
@@ -13,128 +11,128 @@ display none
 # paints-edwardian, from left to right: ivory; fog; sand; slate; mint; brick; white.
 
 s Cam0
-position 12.871 10.359 37.101
-camera lookat 25.932 2.676 -1.314
+position 13.727 10.984 38.863
+camera lookat 27.664 2.786 -2.128
 fovy 30
 
 add /geo/ground box
-set width 400
+set width 426
 set height 0.1
-set depth 400
+set depth 426
 add geo
 name ground
-position 33.284 -0.05 0
+position 35.489 -0.05 0
 diffuse 0.62 0.6 0.55 1
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/a0 building
+add /geo/a0 c3d::building
 set kind "edwardian"
 set seed 2
 set paint "ivory"
 add geo
 name a0
-position 4.241 0 0
+position 4.491 0 0
 roughness 0.85
 connect /geo/a0/geometry /obj/a0/geometry
 add geo
 name g0
-position 4.241 0 0
+position 4.491 0 0
 roughness 0.08
 metalness 0.35
 connect /geo/a0/glass /obj/g0/geometry
 
-add /geo/a1 building
+add /geo/a1 c3d::building
 set kind "edwardian"
 set seed 2
 set paint "fog"
 add geo
 name a1
-position 13.922 0 0
+position 14.802 0 0
 roughness 0.85
 connect /geo/a1/geometry /obj/a1/geometry
 add geo
 name g1
-position 13.922 0 0
+position 14.802 0 0
 roughness 0.08
 metalness 0.35
 connect /geo/a1/glass /obj/g1/geometry
 
-add /geo/a2 building
+add /geo/a2 c3d::building
 set kind "edwardian"
 set seed 2
 set paint "sand"
 add geo
 name a2
-position 23.603 0 0
+position 25.113 0 0
 roughness 0.85
 connect /geo/a2/geometry /obj/a2/geometry
 add geo
 name g2
-position 23.603 0 0
+position 25.113 0 0
 roughness 0.08
 metalness 0.35
 connect /geo/a2/glass /obj/g2/geometry
 
-add /geo/a3 building
+add /geo/a3 c3d::building
 set kind "edwardian"
 set seed 2
 set paint "slate"
 add geo
 name a3
-position 33.284 0 0
+position 35.424 0 0
 roughness 0.85
 connect /geo/a3/geometry /obj/a3/geometry
 add geo
 name g3
-position 33.284 0 0
+position 35.424 0 0
 roughness 0.08
 metalness 0.35
 connect /geo/a3/glass /obj/g3/geometry
 
-add /geo/a4 building
+add /geo/a4 c3d::building
 set kind "edwardian"
 set seed 2
 set paint "mint"
 add geo
 name a4
-position 42.965 0 0
+position 45.735 0 0
 roughness 0.85
 connect /geo/a4/geometry /obj/a4/geometry
 add geo
 name g4
-position 42.965 0 0
+position 45.735 0 0
 roughness 0.08
 metalness 0.35
 connect /geo/a4/glass /obj/g4/geometry
 
-add /geo/a5 building
+add /geo/a5 c3d::building
 set kind "edwardian"
 set seed 2
 set paint "brick"
 add geo
 name a5
-position 52.646 0 0
+position 56.046 0 0
 roughness 0.85
 connect /geo/a5/geometry /obj/a5/geometry
 add geo
 name g5
-position 52.646 0 0
+position 56.046 0 0
 roughness 0.08
 metalness 0.35
 connect /geo/a5/glass /obj/g5/geometry
 
-add /geo/a6 building
+add /geo/a6 c3d::building
 set kind "edwardian"
 set seed 2
 set paint "white"
 add geo
 name a6
-position 62.327 0 0
+position 66.357 0 0
 roughness 0.85
 connect /geo/a6/geometry /obj/a6/geometry
 add geo
 name g6
-position 62.327 0 0
+position 66.357 0 0
 roughness 0.08
 metalness 0.35
 connect /geo/a6/glass /obj/g6/geometry

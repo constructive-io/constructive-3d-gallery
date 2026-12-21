@@ -1,5 +1,3 @@
-use @constructive-3d/buildings
-
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T10:30:00-07:00
@@ -13,32 +11,32 @@ display none
 # row-edwardian, from left to right: one kind, eight different houses of it.
 
 s Cam0
-position 9.863 12.899 32.792
-camera lookat 23.862 4.664 -8.383
+position 9.035 15.722 38.914
+camera lookat 25.32 6.143 -8.983
 fovy 30
 
 add /geo/ground box
-set width 335
+set width 340
 set height 0.1
-set depth 335
+set depth 340
 add geo
 name ground
-position 27.85 -0.05 0
+position 28.315 -0.05 0
 diffuse 0.62 0.6 0.55 1
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/a0 buildingRow
+add /geo/a0 c3d::buildingRow
 set kinds ["edwardian"]
 set count 7
 set seed 2
 add geo
 name a0
-position 27.85 0 0
+position 28.38 0 0
 roughness 0.85
 connect /geo/a0/geometry /obj/a0/geometry
 add geo
 name g0
-position 27.85 0 0
+position 28.38 0 0
 roughness 0.08
 metalness 0.35
 connect /geo/a0/glass /obj/g0/geometry

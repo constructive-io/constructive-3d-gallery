@@ -1,5 +1,3 @@
-use @constructive-3d/buildings
-
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T10:30:00-07:00
@@ -13,31 +11,31 @@ display none
 # row, from left to right: as it comes: the painted houses of San Francisco.
 
 s Cam0
-position 9.948 13.128 33.366
-camera lookat 24.835 4.371 -10.419
+position 10.133 12.754 32.621
+camera lookat 25.053 3.977 -11.263
 fovy 30
 
 add /geo/ground box
-set width 339
+set width 340
 set height 0.1
-set depth 339
+set depth 340
 add geo
 name ground
-position 28.178 -0.05 0
+position 28.313 -0.05 0
 diffuse 0.62 0.6 0.55 1
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/a0 buildingRow
+add /geo/a0 c3d::buildingRow
 set count 7
 set seed 4
 add geo
 name a0
-position 28.165 0 0
+position 28.315 0 0
 roughness 0.85
 connect /geo/a0/geometry /obj/a0/geometry
 add geo
 name g0
-position 28.165 0 0
+position 28.315 0 0
 roughness 0.08
 metalness 0.35
 connect /geo/a0/glass /obj/g0/geometry

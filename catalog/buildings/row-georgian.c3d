@@ -1,5 +1,3 @@
-use @constructive-3d/buildings
-
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T10:30:00-07:00
@@ -13,21 +11,21 @@ display none
 # row-georgian, from left to right: a terrace: wider lots, shallow houses.
 
 s Cam0
-position 11.316 14.094 36.001
-camera lookat 26.118 5.386 -7.535
+position 11.374 14.147 36.142
+camera lookat 26.228 5.409 -7.547
 fovy 30
 
 add /geo/ground box
-set width 378
+set width 380
 set height 0.1
-set depth 378
+set depth 380
 add geo
 name ground
-position 31.492 -0.05 0
+position 31.642 -0.05 0
 diffuse 0.62 0.6 0.55 1
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/a0 buildingRow
+add /geo/a0 c3d::buildingRow
 set kinds ["georgian"]
 set count 5
 set lot 12.5
@@ -35,12 +33,12 @@ set depth 10
 set variety 5
 add geo
 name a0
-position 31.492 0 0
+position 31.642 0 0
 roughness 0.85
 connect /geo/a0/geometry /obj/a0/geometry
 add geo
 name g0
-position 31.492 0 0
+position 31.642 0 0
 roughness 0.08
 metalness 0.35
 connect /geo/a0/glass /obj/g0/geometry

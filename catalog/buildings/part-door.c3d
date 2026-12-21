@@ -1,5 +1,3 @@
-use @constructive-3d/buildings
-
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T10:30:00-07:00
@@ -27,7 +25,7 @@ position 4.95 -0.05 0
 diffuse 0.62 0.6 0.55 1
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/a0 buildingGrammar
+add /geo/a0 c3d::buildingGrammar
 set rules ["Mass = comp { front: Front | side: Wall | top: Wall }","Front = split(x) { 0.3: Wall | 1.1: Bay | 0.3: Wall }","Bay = split(y) { 0: Wall | 2.3: Part | 0.3: Wall }"]
 set width 1.7
 set height 2.6
@@ -46,7 +44,7 @@ roughness 0.08
 metalness 0.35
 connect /geo/a0/glass /obj/g0/geometry
 
-add /geo/a1 buildingGrammar
+add /geo/a1 c3d::buildingGrammar
 set rules ["Mass = comp { front: Front | side: Wall | top: Wall }","Front = split(x) { 0.3: Wall | 1.1: Bay | 0.3: Wall }","Bay = split(y) { 0: Wall | 2.6: Part | 0.31: Wall }"]
 set width 1.7
 set height 2.91
@@ -65,7 +63,7 @@ roughness 0.08
 metalness 0.35
 connect /geo/a1/glass /obj/g1/geometry
 
-add /geo/a2 buildingGrammar
+add /geo/a2 c3d::buildingGrammar
 set rules ["Mass = comp { front: Front | side: Wall | top: Wall }","Front = split(x) { 0.3: Wall | 1.1: Bay | 0.3: Wall }","Bay = split(y) { 0: Wall | 2.7: Part | 0.32: Wall }"]
 set width 1.7
 set height 3.02
@@ -84,7 +82,7 @@ roughness 0.08
 metalness 0.35
 connect /geo/a2/glass /obj/g2/geometry
 
-add /geo/a3 buildingGrammar
+add /geo/a3 c3d::buildingGrammar
 set rules ["Mass = comp { front: Front | side: Wall | top: Wall }","Front = split(x) { 0.55: Wall | 2.5: Bay | 0.55: Wall }","Bay = split(y) { 0: Wall | 2.1: Part | 0.3: Wall }"]
 set width 3.6
 set height 2.4

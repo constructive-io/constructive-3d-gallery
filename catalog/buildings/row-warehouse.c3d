@@ -1,5 +1,3 @@
-use @constructive-3d/buildings
-
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T10:30:00-07:00
@@ -13,21 +11,21 @@ display none
 # row-warehouse, from left to right: a street of warehouses.
 
 s Cam0
-position 12.443 17.54 44.246
-camera lookat 31.464 6.351 -11.699
+position 12.521 17.54 44.274
+camera lookat 31.558 6.342 -11.717
 fovy 30
 
 add /geo/ground box
-set width 432
+set width 434
 set height 0.1
-set depth 432
+set depth 434
 add geo
 name ground
-position 35.99 -0.05 0
+position 36.14 -0.05 0
 diffuse 0.62 0.6 0.55 1
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/a0 buildingRow
+add /geo/a0 c3d::buildingRow
 set kinds ["warehouse"]
 set count 4
 set lot 18
@@ -35,12 +33,12 @@ set depth 20
 set variety 4
 add geo
 name a0
-position 35.99 0 0
+position 36.14 0 0
 roughness 0.85
 connect /geo/a0/geometry /obj/a0/geometry
 add geo
 name g0
-position 35.99 0 0
+position 36.14 0 0
 roughness 0.08
 metalness 0.35
 connect /geo/a0/glass /obj/g0/geometry

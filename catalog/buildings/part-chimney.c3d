@@ -1,5 +1,3 @@
-use @constructive-3d/buildings
-
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T10:30:00-07:00
@@ -10,53 +8,87 @@ world sun on
 view transform agx
 display none
 
-# part-chimney, from left to right: as it comes; wide.
+# part-chimney, from left to right: as it comes; wide; cut down; a flue.
 
 s Cam0
-position -0.953 2.923 6.74
-camera lookat 1.335 1.577 0.009
+position -0.197 2.977 7.159
+camera lookat 2.24 1.543 -0.01
 fovy 30
 
 add /geo/ground box
-set width 44
+set width 47
 set height 0.1
-set depth 44
+set depth 47
 add geo
 name ground
-position 1.35 -0.05 0
+position 2.35 -0.05 0
 diffuse 0.62 0.6 0.55 1
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/a0 buildingGrammar
+add /geo/a0 c3d::buildingGrammar
 set rules ["Lot = Part"]
 set width 0.7
 set depth 0.7
 set parts {"Part":{"type":"c3d::chimney","height":2.4,"color":"#8a4f3d"}}
 add geo
 name a0
-position 0.4 0 0
+position 0.44 0 0
 roughness 0.85
 connect /geo/a0/geometry /obj/a0/geometry
 add geo
 name g0
-position 0.4 0 0
+position 0.44 0 0
 roughness 0.08
 metalness 0.35
 connect /geo/a0/glass /obj/g0/geometry
 
-add /geo/a1 buildingGrammar
+add /geo/a1 c3d::buildingGrammar
 set rules ["Lot = Part"]
 set width 1.4
 set depth 0.7
 set parts {"Part":{"type":"c3d::chimney","height":3,"color":"#8a4f3d"}}
 add geo
 name a1
-position 1.95 0 0
+position 2.07 0 0
 roughness 0.85
 connect /geo/a1/geometry /obj/a1/geometry
 add geo
 name g1
-position 1.95 0 0
+position 2.07 0 0
 roughness 0.08
 metalness 0.35
 connect /geo/a1/glass /obj/g1/geometry
+
+add /geo/a2 c3d::buildingGrammar
+set rules ["Lot = Part"]
+set width 0.7
+set depth 0.7
+set parts {"Part":{"type":"c3d::chimney","height":2.4,"kind":"stub","color":"#8a4f3d","potColor":"#6e6f70"}}
+add geo
+name a2
+position 3.68 0 0
+roughness 0.85
+connect /geo/a2/geometry /obj/a2/geometry
+add geo
+name g2
+position 3.68 0 0
+roughness 0.08
+metalness 0.35
+connect /geo/a2/glass /obj/g2/geometry
+
+add /geo/a3 c3d::buildingGrammar
+set rules ["Lot = Part"]
+set width 0.2
+set depth 0.2
+set parts {"Part":{"type":"c3d::chimney","height":1.1,"kind":"flue","color":"#8c8d8a"}}
+add geo
+name a3
+position 4.6 0 0
+roughness 0.85
+connect /geo/a3/geometry /obj/a3/geometry
+add geo
+name g3
+position 4.6 0 0
+roughness 0.08
+metalness 0.35
+connect /geo/a3/glass /obj/g3/geometry

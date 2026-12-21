@@ -1,5 +1,3 @@
-use @constructive-3d/buildings
-
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T10:30:00-07:00
@@ -10,24 +8,24 @@ world sun on
 view transform agx
 display none
 
-# part-stairs, from left to right: walls each side; turned balusters; square balusters.
+# part-stairs, from left to right: walls each side; timber, turning at a landing; turned balusters; square balusters.
 
 s Cam0
-position 0.742 3.12 12.715
-camera lookat 4.109 1.139 2.812
+position 1.637 3.12 13.02
+camera lookat 5.153 1.052 2.678
 fovy 30
 
 add /geo/ground box
-set width 64
+set width 67
 set height 0.1
-set depth 64
+set depth 67
 add geo
 name ground
-position 3.85 -0.05 0
+position 5.34 -0.05 0
 diffuse 0.62 0.6 0.55 1
 connect /geo/ground/geometry /obj/ground/geometry
 
-add /geo/a0 buildingGrammar
+add /geo/a0 c3d::buildingGrammar
 set rules ["Mass = comp { front: Front | side: Wall | top: Wall }","Front = split(x) { 0.35: Wall | 1.6: Bay | 0.35: Wall }","Bay = split(y) { 0: Wall | 2.6: Wall Part | 0.31: Wall }"]
 set width 2.3
 set height 2.91
@@ -46,7 +44,26 @@ roughness 0.08
 metalness 0.35
 connect /geo/a0/glass /obj/g0/geometry
 
-add /geo/a1 buildingGrammar
+add /geo/a1 c3d::buildingGrammar
+set rules ["Mass = comp { front: Front | side: Wall | top: Wall }","Front = split(x) { 0.3: Wall | 1.1: Bay | 0.3: Wall }","Bay = split(y) { 0: Wall | 2.6: Wall Part | 0.31: Wall }"]
+set width 1.7
+set height 2.91
+set depth 0.3
+set colors {"Wall":"#c2ae8e"}
+set parts {"Part":{"type":"c3d::stairs","wallColor":"#f3ecd2","timber":1,"turn":"right","balusters":1,"kind":"square","wall":0.09,"landing":0,"color":"#8d7a63","balusterColor":"#f3ecd2","postColor":"#f3ecd2"}}
+add geo
+name a1
+position 3.55 0 0
+roughness 0.85
+connect /geo/a1/geometry /obj/a1/geometry
+add geo
+name g1
+position 3.55 0 0
+roughness 0.08
+metalness 0.35
+connect /geo/a1/glass /obj/g1/geometry
+
+add /geo/a2 c3d::buildingGrammar
 set rules ["Mass = comp { front: Front | side: Wall | top: Wall }","Front = split(x) { 0.35: Wall | 1.6: Bay | 0.35: Wall }","Bay = split(y) { 0: Wall | 2.6: Wall Part | 0.31: Wall }"]
 set width 2.3
 set height 2.91
@@ -54,18 +71,18 @@ set depth 0.3
 set colors {"Wall":"#c2ae8e"}
 set parts {"Part":{"type":"c3d::stairs","wallColor":"#c2ae8e","balusters":1,"balusterColor":"#f3ecd2","postColor":"#f3ecd2"}}
 add geo
-name a1
-position 3.85 0 0
+name a2
+position 6.83 0 0
 roughness 0.85
-connect /geo/a1/geometry /obj/a1/geometry
+connect /geo/a2/geometry /obj/a2/geometry
 add geo
-name g1
-position 3.85 0 0
+name g2
+position 6.83 0 0
 roughness 0.08
 metalness 0.35
-connect /geo/a1/glass /obj/g1/geometry
+connect /geo/a2/glass /obj/g2/geometry
 
-add /geo/a2 buildingGrammar
+add /geo/a3 c3d::buildingGrammar
 set rules ["Mass = comp { front: Front | side: Wall | top: Wall }","Front = split(x) { 0.35: Wall | 1.6: Bay | 0.35: Wall }","Bay = split(y) { 0: Wall | 2.6: Wall Part | 0.31: Wall }"]
 set width 2.3
 set height 2.91
@@ -73,13 +90,13 @@ set depth 0.3
 set colors {"Wall":"#c2ae8e"}
 set parts {"Part":{"type":"c3d::stairs","wallColor":"#c2ae8e","balusters":1,"kind":"square","balusterColor":"#f3ecd2","postColor":"#f3ecd2"}}
 add geo
-name a2
-position 6.55 0 0
+name a3
+position 9.53 0 0
 roughness 0.85
-connect /geo/a2/geometry /obj/a2/geometry
+connect /geo/a3/geometry /obj/a3/geometry
 add geo
-name g2
-position 6.55 0 0
+name g3
+position 9.53 0 0
 roughness 0.08
 metalness 0.35
-connect /geo/a2/glass /obj/g2/geometry
+connect /geo/a3/glass /obj/g3/geometry

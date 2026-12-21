@@ -1,0 +1,49 @@
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T10:30:00-07:00
+world sky on
+world sky lighting on
+world sky intensity 0.7
+world sun on
+view transform agx
+display none
+
+# row-lots, from left to right: the lots laid out: paving, driveways, gardens, yards and fences.
+
+s Cam0
+position 8.211 12.382 31.132
+camera lookat 23.366 3.467 -13.442
+fovy 30
+
+add /geo/ground box
+set width 293
+set height 0.1
+set depth 293
+add geo
+name ground
+position 24.348 -0.05 0
+diffuse 0.62 0.6 0.55 1
+connect /geo/ground/geometry /obj/ground/geometry
+
+add /geo/a0 c3d::buildingRow
+set count 6
+set seed 4
+set ground "lots"
+set yard 8
+set detail "full"
+add geo
+name a0
+position 24.315 0 0
+roughness 0.85
+connect /geo/a0/geometry /obj/a0/geometry
+add geo
+name g0
+position 24.315 0 0
+roughness 0.08
+metalness 0.35
+connect /geo/a0/glass /obj/g0/geometry
+add geo
+name ground0
+position 24.315 0 0
+roughness 0.9
+connect /geo/a0/ground /obj/ground0/geometry
