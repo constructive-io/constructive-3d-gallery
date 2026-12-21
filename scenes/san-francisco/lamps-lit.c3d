@@ -7,10 +7,14 @@ add geo
 name lanterns
 emission 0.9 0.76 0.47 1
 connect /geo/lanterns/geometry /obj/lanterns/geometry
-# (The light stands at each lamp's foot, raised to the lantern's height.)
+# (The light stands at each lamp's foot, raised to the lantern's height, and shines down as a lantern under its
+# hood does: none of it goes up into the tree over it.)
 add light
 name lights
-light point
+light spot
+light cone 72
+light penumbra 0.9
 position 0 4.2 0
-light intensity 20
+rotate -90 1 0 0
+light intensity 30
 connect /geo/city/lamps /obj/lights/points

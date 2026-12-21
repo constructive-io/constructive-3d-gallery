@@ -6,13 +6,13 @@ use @constructive-3d/streets
 world origin 37.7749 -122.4194 10
 world timezone America/Los_Angeles
 world datetime 2026-06-18T21:45:00-07:00
-include skies/fog.c3d
+include skies/clear.c3d
 view transform standard
 view look film
 display none
 
-# The same street on a foggy night: rooms lit behind the windows, the lanterns lit and a light at every lamp.
-# Try: a later hour, when more rooms are dark; `include skies/clear.c3d` for stars.
+# The same street after dark: rooms lit behind the windows, the lanterns lit and a light at every lamp.
+# Try: a later hour, when more rooms are dark; `light intensity` and `light cone` in san-francisco/lamps-lit.c3d.
 
 s Cam0
 position -5.3 10.9 60

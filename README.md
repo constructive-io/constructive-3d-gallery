@@ -48,7 +48,7 @@ In `street-in-motion` one line, `expr /geo/street/time "$T"`, sets the street's 
     <td align="center" width="33%"><a href="scenes/sea-at-dusk.c3d"><img src="scenes/sea-at-dusk.jpg" alt="The open sea at dusk" width="280" /></a><br /><sub>The open sea at dusk · <code>sea-at-dusk</code></sub></td>
   </tr>
   <tr>
-    <td align="center" width="33%"><a href="scenes/sf-foggy-night.c3d"><img src="scenes/sf-foggy-night.jpg" alt="A San Francisco street after dark, its rooms and lamps lit" width="280" /></a><br /><sub>A San Francisco street after dark, its rooms and lamps lit · <code>sf-foggy-night</code></sub></td>
+    <td align="center" width="33%"><a href="scenes/sf-after-dark.c3d"><img src="scenes/sf-after-dark.jpg" alt="A San Francisco street after dark, its rooms and lamps lit" width="280" /></a><br /><sub>A San Francisco street after dark, its rooms and lamps lit · <code>sf-after-dark</code></sub></td>
     <td align="center" width="33%"><a href="scenes/sf-hill-street.c3d"><img src="scenes/sf-hill-street.jpg" alt="Down a San Francisco street and up the far hill" width="280" /></a><br /><sub>Down a San Francisco street and up the far hill · <code>sf-hill-street</code></sub></td>
     <td align="center" width="33%"><a href="scenes/sf-painted-houses.c3d"><img src="scenes/sf-painted-houses.jpg" alt="Painted houses on a San Francisco hill" width="280" /></a><br /><sub>Painted houses on a San Francisco hill · <code>sf-painted-houses</code></sub></td>
   </tr>
