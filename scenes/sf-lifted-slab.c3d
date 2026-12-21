@@ -1,0 +1,26 @@
+use @constructive-3d/cities
+use @constructive-3d/patterns
+use @constructive-3d/plants
+use @constructive-3d/streets
+
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T09:30:00-07:00
+include skies/clear.c3d
+view transform standard
+view look film
+display none
+
+# A sidewalk slab lifted by the root of the oak beside it: one corner up about 40 mm, hinged on its far joint,
+# with a crack running on from the hinge.
+# Try: the third number of the first place in `treePlaces` in san-francisco/street.c3d (0 whole, 1 lifted, 2 the
+# lip ground down, 3 the slab laid again).
+
+s Cam0
+position -6.25 12.85 36.2
+camera lookat -5.0 12.08 37.6
+fovy 40
+znear 0.5
+zfar 120000
+
+include san-francisco/street.c3d

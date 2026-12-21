@@ -1,0 +1,24 @@
+use @constructive-3d/cities
+use @constructive-3d/patterns
+use @constructive-3d/plants
+use @constructive-3d/streets
+
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T14:30:00-07:00
+include skies/clear.c3d
+view transform standard
+view look film
+display none
+
+# A wider sidewalk whose trees stand in one strip of soil along the curb, broken where a driveway crosses.
+# Try: `set planting wells`, another `walk`.
+
+s Cam0
+position -2.2 15.6 47
+camera lookat -5.6 12.0 36
+fovy 55
+znear 0.5
+zfar 120000
+
+include san-francisco/street-planting-strip.c3d

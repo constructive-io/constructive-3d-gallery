@@ -1,0 +1,57 @@
+# A San Francisco street climbing a hill: painted houses on their lots down both sides, an oak in a well of soil
+# at each place the city gives for a tree, and a lamp at each place for a lamp. Here the sidewalk is wider and
+# its trees stand in one strip of soil along the curb, broken where a driveway crosses. Included by the san-francisco scenes,
+# each of which sets its own clock, sky and camera first.
+add /geo/ground surfacePattern
+set kind grass
+set width 6000
+set depth 6000
+add geo
+name ground
+position 0 -14 0
+connect /geo/ground/geometry /obj/ground/geometry
+
+add /geo/city city
+set realism fine
+set kind climb
+set treePlaces [[72, 1, 1], [24, 1], [120, 1], [136, 1], [48, -1], [80, -1], [128, -1]]
+set cars 0
+set near 400
+set far 900
+set walk 3.7
+set planting strip
+add geo
+name city
+roughness 0.9
+connect /geo/city/geometry /obj/city/geometry
+add geo
+name glass
+roughness 0.08
+metalness 0.35
+connect /geo/city/glass /obj/glass/geometry
+
+# Street trees: a stand of oaks, a few different trees each from its own seed, one at every place the city
+# gives. The city has already opened a well of soil in its sidewalk at each place.
+add /geo/trees stand
+set realism fine
+set kind oak
+set sorts 5
+set seed 3
+set props {"height": 7.5, "spread": 5.5, "thickness": 0.14, "bend": 0.02, "rootReach": 3}
+connect /geo/city/trees /geo/trees/points
+add geo
+name trees
+connect /geo/trees/geometry /obj/trees/geometry
+
+# Street lamps: the posts, the lanterns (which glow), and one light of the scene shining at every lantern.
+add /geo/lamp streetLamp
+set realism fine
+set kind crook
+add /geo/lamps copy
+set orient horizontal
+set instances on
+connect /geo/city/lamps /geo/lamps/points
+connect /geo/lamp/geometry /geo/lamps/geometry
+add geo
+name lamps
+connect /geo/lamps/geometry /obj/lamps/geometry

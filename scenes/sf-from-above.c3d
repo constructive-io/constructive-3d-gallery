@@ -1,0 +1,26 @@
+use @constructive-3d/buildings
+use @constructive-3d/cities
+use @constructive-3d/patterns
+use @constructive-3d/plants
+use @constructive-3d/streets
+
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T07:20:00-07:00
+include skies/clear.c3d
+view transform standard
+view look film
+display none
+
+# The whole street from above. The city lays the land, the street and the lots (`set build lots`) and a row of
+# houses is built from those lots, each lot keeping its own house.
+# Try: `set seed` on the city for another street; `set variety` there for more or fewer plans of house.
+
+s Cam0
+position 62 62 96
+camera lookat -2 14 20
+fovy 46
+znear 0.5
+zfar 120000
+
+include san-francisco/street-on-lots.c3d

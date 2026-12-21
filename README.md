@@ -49,8 +49,13 @@ In `street-in-motion` one line, `expr /geo/street/time "$T"`, sets the street's 
   </tr>
   <tr>
     <td align="center" width="33%"><a href="scenes/sf-after-dark.c3d"><img src="scenes/sf-after-dark.jpg" alt="A San Francisco street after dark, its rooms and lamps lit" width="280" /></a><br /><sub>A San Francisco street after dark, its rooms and lamps lit · <code>sf-after-dark</code></sub></td>
+    <td align="center" width="33%"><a href="scenes/sf-from-above.c3d"><img src="scenes/sf-from-above.jpg" alt="A San Francisco street from above, its houses built from the city's lots" width="280" /></a><br /><sub>A San Francisco street from above, its houses built from the city's lots · <code>sf-from-above</code></sub></td>
     <td align="center" width="33%"><a href="scenes/sf-hill-street.c3d"><img src="scenes/sf-hill-street.jpg" alt="Down a San Francisco street and up the far hill" width="280" /></a><br /><sub>Down a San Francisco street and up the far hill · <code>sf-hill-street</code></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="33%"><a href="scenes/sf-lifted-slab.c3d"><img src="scenes/sf-lifted-slab.jpg" alt="A sidewalk slab lifted by the root of a street oak" width="280" /></a><br /><sub>A sidewalk slab lifted by the root of a street oak · <code>sf-lifted-slab</code></sub></td>
     <td align="center" width="33%"><a href="scenes/sf-painted-houses.c3d"><img src="scenes/sf-painted-houses.jpg" alt="Painted houses on a San Francisco hill" width="280" /></a><br /><sub>Painted houses on a San Francisco hill · <code>sf-painted-houses</code></sub></td>
+    <td align="center" width="33%"><a href="scenes/sf-planting-strip.c3d"><img src="scenes/sf-planting-strip.jpg" alt="A planting strip along a San Francisco curb" width="280" /></a><br /><sub>A planting strip along a San Francisco curb · <code>sf-planting-strip</code></sub></td>
   </tr>
   <tr>
     <td align="center" width="33%"><a href="scenes/sf-street-oak.c3d"><img src="scenes/sf-street-oak.jpg" alt="A street oak in its well, a slab lifted by its root" width="280" /></a><br /><sub>A street oak in its well, a slab lifted by its root · <code>sf-street-oak</code></sub></td>
