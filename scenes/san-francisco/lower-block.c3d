@@ -1,0 +1,31 @@
+# The street goes on downhill: a second block below the first, its top joined to the first block's foot, so that
+# looking back down the hill the road runs on between houses and not out onto a plain.
+add /geo/below city
+set kind climb
+set seed 7
+set cars 0
+set lamps 0
+set near 60
+set far 200
+set detail panels
+add geo
+name below
+position 0 -31.2 220
+roughness 0.9
+connect /geo/below/geometry /obj/below/geometry
+add geo
+name belowGlass
+position 0 -31.2 220
+roughness 0.08
+metalness 0.35
+connect /geo/below/glass /obj/belowGlass/geometry
+add /geo/belowTrees stand
+set kind oak
+set sorts 3
+set seed 5
+set props {"height": 7.5, "spread": 5.5, "thickness": 0.14, "bend": 0.02, "rootReach": 0}
+connect /geo/below/trees /geo/belowTrees/points
+add geo
+name belowTrees
+position 0 -31.2 220
+connect /geo/belowTrees/geometry /obj/belowTrees/geometry

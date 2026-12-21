@@ -1,0 +1,25 @@
+use @constructive-3d/cities
+use @constructive-3d/patterns
+use @constructive-3d/plants
+use @constructive-3d/streets
+
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T21:45:00-07:00
+include skies/fog.c3d
+view transform standard
+view look film
+display none
+
+# The same street on a foggy night: rooms lit behind the windows, the lanterns lit and a light at every lamp.
+# Try: a later hour, when more rooms are dark; `include skies/clear.c3d` for stars.
+
+s Cam0
+position -5.3 10.9 60
+camera lookat 0.5 15.2 30
+fovy 58
+znear 0.5
+zfar 120000
+
+include san-francisco/street.c3d
+include san-francisco/lamps-lit.c3d

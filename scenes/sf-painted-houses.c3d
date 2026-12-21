@@ -1,0 +1,24 @@
+use @constructive-3d/cities
+use @constructive-3d/patterns
+use @constructive-3d/plants
+use @constructive-3d/streets
+
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T18:30:00-07:00
+include skies/clear.c3d
+view transform standard
+view look film
+display none
+
+# Painted houses on a San Francisco hill at the end of the day.
+# Try: another hour in `world datetime`, another `seed` on the city, `set planting strip` with `set walk 3.7`.
+
+s Cam0
+position 4 14.4 43
+camera lookat 14 16.5 34
+fovy 62
+znear 0.5
+zfar 120000
+
+include san-francisco/street.c3d

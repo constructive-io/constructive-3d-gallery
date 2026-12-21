@@ -1,0 +1,16 @@
+# The street's lamps lit: their lanterns glow and one light shines at each. Included only after dark.
+add /geo/lanterns copy
+set orient horizontal
+connect /geo/city/lamps /geo/lanterns/points
+connect /geo/lamp/lantern /geo/lanterns/geometry
+add geo
+name lanterns
+emission 0.9 0.76 0.47 1
+connect /geo/lanterns/geometry /obj/lanterns/geometry
+# (The light stands at each lamp's foot, raised to the lantern's height.)
+add light
+name lights
+light point
+position 0 4.2 0
+light intensity 20
+connect /geo/city/lamps /obj/lights/points

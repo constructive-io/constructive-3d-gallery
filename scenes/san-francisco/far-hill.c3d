@@ -1,0 +1,567 @@
+# Beyond the second block the ground rises again: a far hillside of streets and houses facing this one. Its
+# middle street carries on the line of this one, so the road is seen dipping and climbing away up the far hill,
+# with parallel streets either side of it. The crest is uneven: some streets climb a tier higher than their
+# neighbours, the outer ones sit a little higher or lower, and a level cross street runs between one tier and
+# the next.
+add /geo/hill1 city
+set kind climb
+set width 100
+set seed 17
+set lot 10
+set house 15
+set floors 0
+set cars 0
+set lamps 0
+set trees 40
+set detail mass
+set cell 6
+set near 1
+set far 2
+add geo
+name hill1
+position -300 -30.2 440
+rotate 180 0 1 0
+roughness 0.95
+connect /geo/hill1/geometry /obj/hill1/geometry
+add /geo/hill2 city
+set kind climb
+set width 100
+set seed 24
+set lot 9
+set house 14
+set floors 0
+set cars 0
+set lamps 0
+set trees 18
+set detail mass
+set cell 6
+set near 1
+set far 2
+add geo
+name hill2
+position -200 -31.8 440
+rotate 180 0 1 0
+roughness 0.95
+connect /geo/hill2/geometry /obj/hill2/geometry
+add /geo/hill3 city
+set kind climb
+set width 100
+set seed 31
+set lot 8.5
+set house 13
+set floors 2
+set cars 0
+set lamps 0
+set trees 34
+set detail mass
+set cell 6
+set near 1
+set far 2
+add geo
+name hill3
+position -100 -30.8 440
+rotate 180 0 1 0
+roughness 0.95
+connect /geo/hill3/geometry /obj/hill3/geometry
+add /geo/hill4 city
+set kind climb
+set width 100
+set seed 38
+set lot 8
+set house 12
+set floors 3
+set cars 0
+set lamps 0
+set trees 22
+set detail mass
+set cell 6
+set near 1
+set far 2
+add geo
+name hill4
+position 0 -31.2 440
+rotate 180 0 1 0
+roughness 0.95
+connect /geo/hill4/geometry /obj/hill4/geometry
+add /geo/hill4Trees stand
+set kind oak
+set sorts 1
+set seed 4
+set props {"height": 12, "spread": 10, "thickness": 0.22, "rootReach": 0}
+connect /geo/hill4/trees /geo/hill4Trees/points
+add geo
+name hill4Trees
+position 0 -31.2 440
+rotate 180 0 1 0
+connect /geo/hill4Trees/geometry /obj/hill4Trees/geometry
+add /geo/hill5 city
+set kind climb
+set width 100
+set seed 45
+set lot 7.5
+set house 11
+set floors 4
+set cars 0
+set lamps 0
+set trees 26
+set detail mass
+set cell 6
+set near 1
+set far 2
+add geo
+name hill5
+position 100 -31.6 440
+rotate 180 0 1 0
+roughness 0.95
+connect /geo/hill5/geometry /obj/hill5/geometry
+add /geo/hill6 city
+set kind climb
+set width 100
+set seed 52
+set lot 10
+set house 15
+set floors 3
+set cars 0
+set lamps 0
+set trees 40
+set detail mass
+set cell 6
+set near 1
+set far 2
+add geo
+name hill6
+position 200 -30.4 440
+rotate 180 0 1 0
+roughness 0.95
+connect /geo/hill6/geometry /obj/hill6/geometry
+add /geo/hill7 city
+set kind climb
+set width 100
+set seed 59
+set lot 9
+set house 14
+set floors 0
+set cars 0
+set lamps 0
+set trees 18
+set detail mass
+set cell 6
+set near 1
+set far 2
+add geo
+name hill7
+position 300 -32.2 440
+rotate 180 0 1 0
+roughness 0.95
+connect /geo/hill7/geometry /obj/hill7/geometry
+add /geo/hill8 city
+set kind climb
+set width 100
+set seed 66
+set lot 8.5
+set house 13
+set floors 3
+set cars 0
+set lamps 0
+set trees 34
+set detail mass
+set cell 6
+set near 1
+set far 2
+add geo
+name hill8
+position -300 2.5 660
+rotate 180 0 1 0
+roughness 0.95
+connect /geo/hill8/geometry /obj/hill8/geometry
+add /geo/hill8Trees stand
+set kind oak
+set sorts 1
+set seed 8
+set props {"height": 12, "spread": 10, "thickness": 0.22, "rootReach": 0}
+connect /geo/hill8/trees /geo/hill8Trees/points
+add geo
+name hill8Trees
+position -300 2.5 660
+rotate 180 0 1 0
+connect /geo/hill8Trees/geometry /obj/hill8Trees/geometry
+add /geo/hill9 city
+set kind climb
+set width 100
+set seed 73
+set lot 8
+set house 12
+set floors 4
+set cars 0
+set lamps 0
+set trees 22
+set detail mass
+set cell 6
+set near 1
+set far 2
+add geo
+name hill9
+position -200 -1.5 660
+rotate 180 0 1 0
+roughness 0.95
+connect /geo/hill9/geometry /obj/hill9/geometry
+add /geo/hill10 city
+set kind climb
+set width 100
+set seed 80
+set lot 7.5
+set house 11
+set floors 3
+set cars 0
+set lamps 0
+set trees 26
+set detail mass
+set cell 6
+set near 1
+set far 2
+add geo
+name hill10
+position -100 1.0 660
+rotate 180 0 1 0
+roughness 0.95
+connect /geo/hill10/geometry /obj/hill10/geometry
+add /geo/hill11 city
+set kind climb
+set width 100
+set seed 87
+set lot 10
+set house 15
+set floors 0
+set cars 0
+set lamps 0
+set trees 40
+set detail mass
+set cell 6
+set near 1
+set far 2
+add geo
+name hill11
+position 0 0.0 660
+rotate 180 0 1 0
+roughness 0.95
+connect /geo/hill11/geometry /obj/hill11/geometry
+add /geo/hill12 city
+set kind climb
+set width 100
+set seed 94
+set lot 9
+set house 14
+set floors 0
+set cars 0
+set lamps 0
+set trees 18
+set detail mass
+set cell 6
+set near 1
+set far 2
+add geo
+name hill12
+position 100 -1.0 660
+rotate 180 0 1 0
+roughness 0.95
+connect /geo/hill12/geometry /obj/hill12/geometry
+add /geo/hill13 city
+set kind climb
+set width 100
+set seed 101
+set lot 8.5
+set house 13
+set floors 0
+set cars 0
+set lamps 0
+set trees 34
+set detail mass
+set cell 6
+set near 1
+set far 2
+add geo
+name hill13
+position 200 2.0 660
+rotate 180 0 1 0
+roughness 0.95
+connect /geo/hill13/geometry /obj/hill13/geometry
+add /geo/hill13Trees stand
+set kind oak
+set sorts 1
+set seed 13
+set props {"height": 12, "spread": 10, "thickness": 0.22, "rootReach": 0}
+connect /geo/hill13/trees /geo/hill13Trees/points
+add geo
+name hill13Trees
+position 200 2.0 660
+rotate 180 0 1 0
+connect /geo/hill13Trees/geometry /obj/hill13Trees/geometry
+add /geo/hill14 city
+set kind climb
+set width 100
+set seed 108
+set lot 8
+set house 12
+set floors 2
+set cars 0
+set lamps 0
+set trees 22
+set detail mass
+set cell 6
+set near 1
+set far 2
+add geo
+name hill14
+position 300 -2.5 660
+rotate 180 0 1 0
+roughness 0.95
+connect /geo/hill14/geometry /obj/hill14/geometry
+add /geo/hill15 city
+set kind climb
+set width 100
+set seed 115
+set lot 7.5
+set house 11
+set floors 0
+set cars 0
+set lamps 0
+set trees 26
+set detail mass
+set cell 6
+set near 1
+set far 2
+add geo
+name hill15
+position -300 33.7 880
+rotate 180 0 1 0
+roughness 0.95
+connect /geo/hill15/geometry /obj/hill15/geometry
+add /geo/hill16 city
+set kind climb
+set width 100
+set seed 122
+set lot 10
+set house 15
+set floors 0
+set cars 0
+set lamps 0
+set trees 40
+set detail mass
+set cell 6
+set near 1
+set far 2
+add geo
+name hill16
+position -200 29.7 880
+rotate 180 0 1 0
+roughness 0.95
+connect /geo/hill16/geometry /obj/hill16/geometry
+add /geo/hill17 city
+set kind climb
+set width 100
+set seed 129
+set lot 9
+set house 14
+set floors 0
+set cars 0
+set lamps 0
+set trees 18
+set detail mass
+set cell 6
+set near 1
+set far 2
+add geo
+name hill17
+position -100 32.2 880
+rotate 180 0 1 0
+roughness 0.95
+connect /geo/hill17/geometry /obj/hill17/geometry
+add /geo/hill17Trees stand
+set kind oak
+set sorts 1
+set seed 17
+set props {"height": 12, "spread": 10, "thickness": 0.22, "rootReach": 0}
+connect /geo/hill17/trees /geo/hill17Trees/points
+add geo
+name hill17Trees
+position -100 32.2 880
+rotate 180 0 1 0
+connect /geo/hill17Trees/geometry /obj/hill17Trees/geometry
+add /geo/hill18 city
+set kind climb
+set width 100
+set seed 136
+set lot 8.5
+set house 13
+set floors 2
+set cars 0
+set lamps 0
+set trees 34
+set detail mass
+set cell 6
+set near 1
+set far 2
+add geo
+name hill18
+position 0 31.2 880
+rotate 180 0 1 0
+roughness 0.95
+connect /geo/hill18/geometry /obj/hill18/geometry
+add /geo/hill19 city
+set kind climb
+set width 100
+set seed 143
+set lot 8
+set house 12
+set floors 3
+set cars 0
+set lamps 0
+set trees 22
+set detail mass
+set cell 6
+set near 1
+set far 2
+add geo
+name hill19
+position 100 30.2 880
+rotate 180 0 1 0
+roughness 0.95
+connect /geo/hill19/geometry /obj/hill19/geometry
+add /geo/hill20 city
+set kind climb
+set width 100
+set seed 150
+set lot 7.5
+set house 11
+set floors 4
+set cars 0
+set lamps 0
+set trees 26
+set detail mass
+set cell 6
+set near 1
+set far 2
+add geo
+name hill20
+position 200 33.2 880
+rotate 180 0 1 0
+roughness 0.95
+connect /geo/hill20/geometry /obj/hill20/geometry
+add /geo/hill21 city
+set kind climb
+set width 100
+set seed 157
+set lot 10
+set house 15
+set floors 3
+set cars 0
+set lamps 0
+set trees 40
+set detail mass
+set cell 6
+set near 1
+set far 2
+add geo
+name hill21
+position 300 28.7 880
+rotate 180 0 1 0
+roughness 0.95
+connect /geo/hill21/geometry /obj/hill21/geometry
+add /geo/hill21Trees stand
+set kind oak
+set sorts 1
+set seed 21
+set props {"height": 12, "spread": 10, "thickness": 0.22, "rootReach": 0}
+connect /geo/hill21/trees /geo/hill21Trees/points
+add geo
+name hill21Trees
+position 300 28.7 880
+rotate 180 0 1 0
+connect /geo/hill21Trees/geometry /obj/hill21Trees/geometry
+add /geo/hill22 city
+set kind climb
+set width 100
+set seed 164
+set lot 9
+set house 14
+set floors 2
+set cars 0
+set lamps 0
+set trees 18
+set detail mass
+set cell 6
+set near 1
+set far 2
+add geo
+name hill22
+position -200 60.9 1100
+rotate 180 0 1 0
+roughness 0.95
+connect /geo/hill22/geometry /obj/hill22/geometry
+add /geo/hill23 city
+set kind climb
+set width 100
+set seed 171
+set lot 8.5
+set house 13
+set floors 3
+set cars 0
+set lamps 0
+set trees 34
+set detail mass
+set cell 6
+set near 1
+set far 2
+add geo
+name hill23
+position 100 61.4 1100
+rotate 180 0 1 0
+roughness 0.95
+connect /geo/hill23/geometry /obj/hill23/geometry
+add /geo/hill23Trees stand
+set kind oak
+set sorts 1
+set seed 23
+set props {"height": 12, "spread": 10, "thickness": 0.22, "rootReach": 0}
+connect /geo/hill23/trees /geo/hill23Trees/points
+add geo
+name hill23Trees
+position 100 61.4 1100
+rotate 180 0 1 0
+connect /geo/hill23Trees/geometry /obj/hill23Trees/geometry
+add /geo/hill24 city
+set kind climb
+set width 100
+set seed 178
+set lot 8
+set house 12
+set floors 4
+set cars 0
+set lamps 0
+set trees 22
+set detail mass
+set cell 6
+set near 1
+set far 2
+add geo
+name hill24
+position 300 59.9 1100
+rotate 180 0 1 0
+roughness 0.95
+connect /geo/hill24/geometry /obj/hill24/geometry
+add /geo/cross1 surfacePattern
+set kind asphalt
+set width 700
+set depth 11
+add geo
+name cross1
+position 0 2.1 550
+connect /geo/cross1/geometry /obj/cross1/geometry
+add /geo/cross2 surfacePattern
+set kind asphalt
+set width 700
+set depth 11
+add geo
+name cross2
+position 0 33.3 770
+connect /geo/cross2/geometry /obj/cross2/geometry

@@ -1,0 +1,29 @@
+use @constructive-3d/cities
+use @constructive-3d/patterns
+use @constructive-3d/plants
+use @constructive-3d/streets
+
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T14:30:00-07:00
+include skies/clear.c3d
+world haze density 0.0007
+world haze height 500
+view transform standard
+view look film
+display none
+
+# Looking down a San Francisco street and across the valley: the road dips, and climbs away up the far hill
+# between parallel streets of houses. The far hill is twenty-four blocks at the cheapest level of detail, in haze.
+# Try: `world haze density 0.002`, another sky, another hour.
+
+s Cam0
+position -4.9 14.2 38.5
+camera lookat -3.25 10.5 51.8
+fovy 62
+znear 0.5
+zfar 120000
+
+include san-francisco/street.c3d
+include san-francisco/lower-block.c3d
+include san-francisco/far-hill.c3d
