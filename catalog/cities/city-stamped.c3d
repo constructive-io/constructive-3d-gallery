@@ -40,6 +40,10 @@ add geo
 name streets
 roughness 0.9
 connect /geo/city/streets /obj/streets/geometry
+add geo
+name yards
+roughness 0.9
+connect /geo/city/yards /obj/yards/geometry
 
 # The lots: what kind of house each is to be, and which of six of that kind, from the lot's own seed.
 add /geo/lots attributeRandom
@@ -49,9 +53,10 @@ connect /geo/city/sites /geo/lots/points
 add /geo/sorted attributeSet
 set attributes [{"name": "sort", "expression": "@seed % 6 + 1"}]
 connect /geo/lots/points /geo/sorted/points
-add /geo/houses stamp
-set realism fine
+add /geo/houses copy
+set instances on
 set type building
+set props {"realism": "fine"}
 set bind {"seed": "sort", "kind": "kind", "width": "width", "depth": "depth"}
 connect /geo/sorted/points /geo/houses/points
 add geo
@@ -69,8 +74,8 @@ add /geo/spaces attributeRandom
 set seed 5
 set attributes [{"name": "kind", "type": "choice", "choices": ["sedan", "hatchback", "suv", "pickup", "van", "taxi"], "weights": [5, 4, 2, 2, 1, 1]}, {"name": "color", "type": "choice", "choices": ["#8e2f2a", "#2f4a6e", "#d9d6cf", "#2c2d30", "#8d9296", "#3f5f4a", "#b9a57a"]}]
 connect /geo/city/parking /geo/spaces/points
-add /geo/cars stamp
-set realism fine
+add /geo/cars copy
+set instances on
 set type car
 set props {"realism": "fine"}
 set bind {"kind": "kind", "color": "color"}
@@ -84,11 +89,11 @@ add /geo/pits attributeRandom
 set seed 9
 set attributes [{"name": "height", "type": "choice", "choices": [4.6, 5.6, 6.6]}, {"name": "sort", "type": "integer", "min": 1, "max": 4}]
 connect /geo/city/trees /geo/pits/points
-add /geo/trees stamp
-set realism fine
+add /geo/trees copy
+set instances on
 set type plant
 set orient none
-set props {"kind": "tree", "spread": 3.6}
+set props {"kind": "tree", "spread": 3.6, "realism": "fine"}
 set bind {"seed": "sort", "height": "height"}
 connect /geo/pits/points /geo/trees/points
 add geo

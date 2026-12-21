@@ -44,16 +44,12 @@ roughness 0.08
 metalness 0.35
 connect /geo/city/glass /obj/glass/geometry
 
-add /geo/tree plant
+add /geo/trees stand
 set realism fine
-set kind tree
-set height 6
-set spread 3.6
-add /geo/trees copy
-set orient none
-set instances on
+set kind oak
+set seed 3
+set props {"height": 7.5, "spread": 5.5, "thickness": 0.14, "bend": 0.02, "rootReach": 3}
 connect /geo/city/trees /geo/trees/points
-connect /geo/tree/geometry /geo/trees/geometry
 add geo
 name trees
 connect /geo/trees/geometry /obj/trees/geometry
