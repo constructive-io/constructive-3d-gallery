@@ -15,14 +15,14 @@ view transform standard
 view look film
 display none
 
-# A San Francisco neighbourhood: six streets of houses side by side on one hill, each a city of its own with its
-# own seed, so that the back yards of one street meet the back yards of the next.
+# A San Francisco neighbourhood: six streets of houses on one hill, each a city of its own with its own seed,
+# joined into a grid by `cross`: the back yards of one street meet those of the next, and cross streets run between.
 # (Six fine streets are a large scene: it wants a constructive-3d that sends a large scene in pieces.)
 # Try: another `seed` on any street, `set houses ["edwardian"]` on one of them.
 
 s Cam0
-position 70 58 150
-camera lookat -28 22 10
+position 96 78 36
+camera lookat -14 26 -112
 fovy 44
 znear 1
 zfar 120000
@@ -34,8 +34,8 @@ set width 2400
 set depth 2400
 add geo
 name hill
-position 0 30.6 -110
-rotate 8.07 1 0 0
+position 0 13.2 0
+rotate 6.31 1 0 0
 connect /geo/hill/geometry /obj/hill/geometry
 add /geo/ground surfacePattern
 set kind grass
@@ -51,18 +51,20 @@ set realism fine
 set kind climb
 set width 100
 set land none
+set rise 0
+set cross 5
 set seed 6
 set cars 1
 set near 260
 set far 520
 add geo
 name street1
-position -70 0.0 0
+position -68.7 0.0 0
 roughness 0.9
 connect /geo/street1/geometry /obj/street1/geometry
 add geo
 name street1Glass
-position -70 0.0 0
+position -68.7 0.0 0
 roughness 0.08
 metalness 0.35
 connect /geo/street1/glass /obj/street1Glass/geometry
@@ -74,7 +76,7 @@ set props {"height": 7.5, "spread": 5.5, "thickness": 0.14, "rootReach": 0}
 connect /geo/street1/trees /geo/street1Trees/points
 add geo
 name street1Trees
-position -70 0.0 0
+position -68.7 0.0 0
 connect /geo/street1Trees/geometry /obj/street1Trees/geometry
 
 add /geo/street2 city
@@ -82,6 +84,8 @@ set realism fine
 set kind climb
 set width 100
 set land none
+set rise 0
+set cross 5
 set seed 11
 set cars 1
 set near 260
@@ -113,18 +117,20 @@ set realism fine
 set kind climb
 set width 100
 set land none
+set rise 0
+set cross 5
 set seed 16
 set cars 1
 set near 260
 set far 520
 add geo
 name street3
-position 70 0.0 0
+position 68.7 0.0 0
 roughness 0.9
 connect /geo/street3/geometry /obj/street3/geometry
 add geo
 name street3Glass
-position 70 0.0 0
+position 68.7 0.0 0
 roughness 0.08
 metalness 0.35
 connect /geo/street3/glass /obj/street3Glass/geometry
@@ -136,7 +142,7 @@ set props {"height": 7.5, "spread": 5.5, "thickness": 0.14, "rootReach": 0}
 connect /geo/street3/trees /geo/street3Trees/points
 add geo
 name street3Trees
-position 70 0.0 0
+position 68.7 0.0 0
 connect /geo/street3Trees/geometry /obj/street3Trees/geometry
 
 add /geo/street4 city
@@ -144,18 +150,20 @@ set realism fine
 set kind climb
 set width 100
 set land none
+set rise 0
+set cross 5
 set seed 21
 set cars 1
 set near 260
 set far 520
 add geo
 name street4
-position -70 31.2 -220
+position -68.7 26 -235.2
 roughness 0.9
 connect /geo/street4/geometry /obj/street4/geometry
 add geo
 name street4Glass
-position -70 31.2 -220
+position -68.7 26 -235.2
 roughness 0.08
 metalness 0.35
 connect /geo/street4/glass /obj/street4Glass/geometry
@@ -167,7 +175,7 @@ set props {"height": 7.5, "spread": 5.5, "thickness": 0.14, "rootReach": 0}
 connect /geo/street4/trees /geo/street4Trees/points
 add geo
 name street4Trees
-position -70 31.2 -220
+position -68.7 26 -235.2
 connect /geo/street4Trees/geometry /obj/street4Trees/geometry
 
 add /geo/street5 city
@@ -175,18 +183,20 @@ set realism fine
 set kind climb
 set width 100
 set land none
+set rise 0
+set cross 5
 set seed 26
 set cars 1
 set near 260
 set far 520
 add geo
 name street5
-position 0 31.2 -220
+position 0 26 -235.2
 roughness 0.9
 connect /geo/street5/geometry /obj/street5/geometry
 add geo
 name street5Glass
-position 0 31.2 -220
+position 0 26 -235.2
 roughness 0.08
 metalness 0.35
 connect /geo/street5/glass /obj/street5Glass/geometry
@@ -198,7 +208,7 @@ set props {"height": 7.5, "spread": 5.5, "thickness": 0.14, "rootReach": 0}
 connect /geo/street5/trees /geo/street5Trees/points
 add geo
 name street5Trees
-position 0 31.2 -220
+position 0 26 -235.2
 connect /geo/street5Trees/geometry /obj/street5Trees/geometry
 
 add /geo/street6 city
@@ -206,18 +216,20 @@ set realism fine
 set kind climb
 set width 100
 set land none
+set rise 0
+set cross 5
 set seed 31
 set cars 1
 set near 260
 set far 520
 add geo
 name street6
-position 70 31.2 -220
+position 68.7 26 -235.2
 roughness 0.9
 connect /geo/street6/geometry /obj/street6/geometry
 add geo
 name street6Glass
-position 70 31.2 -220
+position 68.7 26 -235.2
 roughness 0.08
 metalness 0.35
 connect /geo/street6/glass /obj/street6Glass/geometry
@@ -229,5 +241,5 @@ set props {"height": 7.5, "spread": 5.5, "thickness": 0.14, "rootReach": 0}
 connect /geo/street6/trees /geo/street6Trees/points
 add geo
 name street6Trees
-position 70 31.2 -220
+position 68.7 26 -235.2
 connect /geo/street6Trees/geometry /obj/street6Trees/geometry

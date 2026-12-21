@@ -49,25 +49,26 @@ In `street-in-motion` one line, `expr /geo/street/time "$T"`, sets the street's 
   </tr>
   <tr>
     <td align="center" width="33%"><a href="scenes/sf-after-dark.c3d"><img src="scenes/sf-after-dark.jpg" alt="A San Francisco street after dark, its rooms and lamps lit" width="280" /></a><br /><sub>A San Francisco street after dark, its rooms and lamps lit · <code>sf-after-dark</code></sub></td>
+    <td align="center" width="33%"><a href="scenes/sf-crossing.c3d"><img src="scenes/sf-crossing.jpg" alt="Standing in a San Francisco cross street, looking down the hill past the corner houses" width="280" /></a><br /><sub>Standing in a San Francisco cross street, looking down the hill past the corner houses · <code>sf-crossing</code></sub></td>
     <td align="center" width="33%"><a href="scenes/sf-from-above.c3d"><img src="scenes/sf-from-above.jpg" alt="A San Francisco street from above, its houses built from the city's lots" width="280" /></a><br /><sub>A San Francisco street from above, its houses built from the city's lots · <code>sf-from-above</code></sub></td>
+  </tr>
+  <tr>
     <td align="center" width="33%"><a href="scenes/sf-hill-street.c3d"><img src="scenes/sf-hill-street.jpg" alt="Down a San Francisco street and up the far hill" width="280" /></a><br /><sub>Down a San Francisco street and up the far hill · <code>sf-hill-street</code></sub></td>
-  </tr>
-  <tr>
     <td align="center" width="33%"><a href="scenes/sf-lifted-slab.c3d"><img src="scenes/sf-lifted-slab.jpg" alt="A sidewalk slab lifted by the root of a street oak" width="280" /></a><br /><sub>A sidewalk slab lifted by the root of a street oak · <code>sf-lifted-slab</code></sub></td>
-    <td align="center" width="33%"><a href="scenes/sf-neighbourhood.c3d"><img src="scenes/sf-neighbourhood.jpg" alt="A San Francisco neighbourhood: six streets side by side on one hill" width="280" /></a><br /><sub>A San Francisco neighbourhood: six streets side by side on one hill · <code>sf-neighbourhood</code></sub></td>
-    <td align="center" width="33%"><a href="scenes/sf-painted-houses.c3d"><img src="scenes/sf-painted-houses.jpg" alt="Painted houses on a San Francisco hill" width="280" /></a><br /><sub>Painted houses on a San Francisco hill · <code>sf-painted-houses</code></sub></td>
+    <td align="center" width="33%"><a href="scenes/sf-neighbourhood.c3d"><img src="scenes/sf-neighbourhood.jpg" alt="A San Francisco neighbourhood: six streets joined into a grid by cross streets, on one hill" width="280" /></a><br /><sub>A San Francisco neighbourhood: six streets joined into a grid by cross streets, on one hill · <code>sf-neighbourhood</code></sub></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="scenes/sf-painted-houses.c3d"><img src="scenes/sf-painted-houses.jpg" alt="Painted houses on a San Francisco hill" width="280" /></a><br /><sub>Painted houses on a San Francisco hill · <code>sf-painted-houses</code></sub></td>
     <td align="center" width="33%"><a href="scenes/sf-planting-strip.c3d"><img src="scenes/sf-planting-strip.jpg" alt="A planting strip along a San Francisco curb" width="280" /></a><br /><sub>A planting strip along a San Francisco curb · <code>sf-planting-strip</code></sub></td>
     <td align="center" width="33%"><a href="scenes/sf-street-oak.c3d"><img src="scenes/sf-street-oak.jpg" alt="A street oak in its well, a slab lifted by its root" width="280" /></a><br /><sub>A street oak in its well, a slab lifted by its root · <code>sf-street-oak</code></sub></td>
-    <td align="center" width="33%"><a href="scenes/sf-uphill.c3d"><img src="scenes/sf-uphill.jpg" alt="Up a San Francisco hill in the early sun" width="280" /></a><br /><sub>Up a San Francisco hill in the early sun · <code>sf-uphill</code></sub></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="scenes/sf-uphill.c3d"><img src="scenes/sf-uphill.jpg" alt="Up a San Francisco hill in the early sun" width="280" /></a><br /><sub>Up a San Francisco hill in the early sun · <code>sf-uphill</code></sub></td>
     <td align="center" width="33%"><a href="scenes/square.c3d"><img src="scenes/square.jpg" alt="A garden square" width="280" /></a><br /><sub>A garden square · <code>square</code></sub></td>
     <td align="center" width="33%"><a href="scenes/street-in-motion.c3d"><img src="scenes/street-in-motion.jpg" alt="A street in motion" width="280" /></a><br /><sub>A street in motion · <code>street-in-motion</code></sub></td>
-    <td align="center" width="33%"><a href="scenes/towers-over-the-sea.c3d"><img src="scenes/towers-over-the-sea.jpg" alt="Towering cumulus over the open sea" width="280" /></a><br /><sub>Towering cumulus over the open sea · <code>towers-over-the-sea</code></sub></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="scenes/towers-over-the-sea.c3d"><img src="scenes/towers-over-the-sea.jpg" alt="Towering cumulus over the open sea" width="280" /></a><br /><sub>Towering cumulus over the open sea · <code>towers-over-the-sea</code></sub></td>
     <td align="center" width="33%"><a href="scenes/town-from-outlines.c3d"><img src="scenes/town-from-outlines.jpg" alt="A town from outlines" width="280" /></a><br /><sub>A town from outlines · <code>town-from-outlines</code></sub></td>
     <td align="center" width="33%"><a href="scenes/town-in-fog.c3d"><img src="scenes/town-in-fog.jpg" alt="A town in fog" width="280" /></a><br /><sub>A town in fog · <code>town-in-fog</code></sub></td>
   </tr>
