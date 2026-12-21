@@ -50,17 +50,27 @@ In `street-in-motion` one line, `expr /geo/street/time "$T"`, sets the street's 
   <tr>
     <td align="center" width="33%"><a href="scenes/sf-after-dark.c3d"><img src="scenes/sf-after-dark.jpg" alt="A San Francisco street after dark, its rooms and lamps lit" width="280" /></a><br /><sub>A San Francisco street after dark, its rooms and lamps lit · <code>sf-after-dark</code></sub></td>
     <td align="center" width="33%"><a href="scenes/sf-crossing.c3d"><img src="scenes/sf-crossing.jpg" alt="Standing in a San Francisco cross street, looking down the hill past the corner houses" width="280" /></a><br /><sub>Standing in a San Francisco cross street, looking down the hill past the corner houses · <code>sf-crossing</code></sub></td>
-    <td align="center" width="33%"><a href="scenes/sf-from-above.c3d"><img src="scenes/sf-from-above.jpg" alt="A San Francisco street from above, its houses built from the city's lots" width="280" /></a><br /><sub>A San Francisco street from above, its houses built from the city's lots · <code>sf-from-above</code></sub></td>
+    <td align="center" width="33%"><a href="scenes/sf-curved-streets.c3d"><img src="scenes/sf-curved-streets.jpg" alt="A quarter with a curved avenue, a crossing and streets that end on others" width="280" /></a><br /><sub>A quarter with a curved avenue, a crossing and streets that end on others · <code>sf-curved-streets</code></sub></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="scenes/sf-four-way-at-night.c3d"><img src="scenes/sf-four-way-at-night.jpg" alt="The same junction after dark, its rooms and lamps lit" width="280" /></a><br /><sub>The same junction after dark, its rooms and lamps lit · <code>sf-four-way-at-night</code></sub></td>
+    <td align="center" width="33%"><a href="scenes/sf-four-way-at-sunset.c3d"><img src="scenes/sf-four-way-at-sunset.jpg" alt="The same junction as the sun goes down" width="280" /></a><br /><sub>The same junction as the sun goes down · <code>sf-four-way-at-sunset</code></sub></td>
+    <td align="center" width="33%"><a href="scenes/sf-four-way.c3d"><img src="scenes/sf-four-way.jpg" alt="A four-way junction in San Francisco: curb ramps, crossings, stop signs and street names" width="280" /></a><br /><sub>A four-way junction in San Francisco: curb ramps, crossings, stop signs and street names · <code>sf-four-way</code></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="33%"><a href="scenes/sf-from-above.c3d"><img src="scenes/sf-from-above.jpg" alt="A San Francisco street from above, its houses built from the city's lots" width="280" /></a><br /><sub>A San Francisco street from above, its houses built from the city's lots · <code>sf-from-above</code></sub></td>
     <td align="center" width="33%"><a href="scenes/sf-hill-street.c3d"><img src="scenes/sf-hill-street.jpg" alt="Down a San Francisco street and up the far hill" width="280" /></a><br /><sub>Down a San Francisco street and up the far hill · <code>sf-hill-street</code></sub></td>
     <td align="center" width="33%"><a href="scenes/sf-lifted-slab.c3d"><img src="scenes/sf-lifted-slab.jpg" alt="A sidewalk slab lifted by the root of a street oak" width="280" /></a><br /><sub>A sidewalk slab lifted by the root of a street oak · <code>sf-lifted-slab</code></sub></td>
-    <td align="center" width="33%"><a href="scenes/sf-neighbourhood.c3d"><img src="scenes/sf-neighbourhood.jpg" alt="A San Francisco neighbourhood: six streets joined into a grid by cross streets, on one hill" width="280" /></a><br /><sub>A San Francisco neighbourhood: six streets joined into a grid by cross streets, on one hill · <code>sf-neighbourhood</code></sub></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="scenes/sf-neighbourhood.c3d"><img src="scenes/sf-neighbourhood.jpg" alt="A San Francisco neighbourhood: six streets joined into a grid by cross streets, on one hill" width="280" /></a><br /><sub>A San Francisco neighbourhood: six streets joined into a grid by cross streets, on one hill · <code>sf-neighbourhood</code></sub></td>
     <td align="center" width="33%"><a href="scenes/sf-painted-houses.c3d"><img src="scenes/sf-painted-houses.jpg" alt="Painted houses on a San Francisco hill" width="280" /></a><br /><sub>Painted houses on a San Francisco hill · <code>sf-painted-houses</code></sub></td>
+    <td align="center" width="33%"><a href="scenes/sf-parked-block.c3d"><img src="scenes/sf-parked-block.jpg" alt="A block with cars parked in the free curb, each chosen to fit its space" width="280" /></a><br /><sub>A block with cars parked in the free curb, each chosen to fit its space · <code>sf-parked-block</code></sub></td>
+  </tr>
+  <tr>
     <td align="center" width="33%"><a href="scenes/sf-planting-strip.c3d"><img src="scenes/sf-planting-strip.jpg" alt="A planting strip along a San Francisco curb" width="280" /></a><br /><sub>A planting strip along a San Francisco curb · <code>sf-planting-strip</code></sub></td>
     <td align="center" width="33%"><a href="scenes/sf-street-oak.c3d"><img src="scenes/sf-street-oak.jpg" alt="A street oak in its well, a slab lifted by its root" width="280" /></a><br /><sub>A street oak in its well, a slab lifted by its root · <code>sf-street-oak</code></sub></td>
+    <td align="center" width="33%"><a href="scenes/sf-town-from-the-air.c3d"><img src="scenes/sf-town-from-the-air.jpg" alt="A grid of streets on a hill, in a town that goes on around it" width="280" /></a><br /><sub>A grid of streets on a hill, in a town that goes on around it · <code>sf-town-from-the-air</code></sub></td>
   </tr>
   <tr>
     <td align="center" width="33%"><a href="scenes/sf-uphill.c3d"><img src="scenes/sf-uphill.jpg" alt="Up a San Francisco hill in the early sun" width="280" /></a><br /><sub>Up a San Francisco hill in the early sun · <code>sf-uphill</code></sub></td>
@@ -407,7 +417,7 @@ Every kind of every asset. Each package's page says what each setting does.
 
 ### Cities
 
-[The page](https://github.com/constructive-io/constructive-3d/blob/main/docs/cities/README.md) · 8 pictures
+[The page](https://github.com/constructive-io/constructive-3d/blob/main/docs/cities/README.md) · 11 pictures
 
 <table>
   <tr>
@@ -416,7 +426,12 @@ Every kind of every asset. Each package's page says what each setting does.
     <td align="center" width="33%"><a href="catalog/cities/city-crescent.c3d"><img src="catalog/cities/city-crescent.jpg" alt="city-crescent" width="280" /></a><br /><sub><code>city-crescent</code></sub></td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="catalog/cities/city-grid.c3d"><img src="catalog/cities/city-grid.jpg" alt="city-grid" width="280" /></a><br /><sub><code>city-grid</code></sub></td>
+    <td align="center" width="33%"><a href="catalog/cities/city-junction.c3d"><img src="catalog/cities/city-junction.jpg" alt="city-junction" width="280" /></a><br /><sub><code>city-junction</code></sub></td>
     <td align="center" width="33%"><a href="catalog/cities/city-modern.c3d"><img src="catalog/cities/city-modern.jpg" alt="city-modern" width="280" /></a><br /><sub><code>city-modern</code></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="33%"><a href="catalog/cities/city-quarter.c3d"><img src="catalog/cities/city-quarter.jpg" alt="city-quarter" width="280" /></a><br /><sub><code>city-quarter</code></sub></td>
     <td align="center" width="33%"><a href="catalog/cities/city-shops.c3d"><img src="catalog/cities/city-shops.jpg" alt="city-shops" width="280" /></a><br /><sub><code>city-shops</code></sub></td>
     <td align="center" width="33%"><a href="catalog/cities/city-stamped.c3d"><img src="catalog/cities/city-stamped.jpg" alt="city-stamped" width="280" /></a><br /><sub><code>city-stamped</code></sub></td>
   </tr>

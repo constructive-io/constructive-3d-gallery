@@ -1,0 +1,38 @@
+use @constructive-3d/buildings
+use @constructive-3d/cities
+use @constructive-3d/patterns
+use @constructive-3d/plants
+use @constructive-3d/streets
+use @constructive-3d/vehicles
+
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T09:20:00-07:00
+include skies/clear.c3d
+world haze density 0.0004
+world haze height 500
+view transform standard
+view look film
+display none
+
+# A four-way junction of a grid of streets: curb ramps with domes, crossings, stop signs, the streets' names, a hydrant.
+# Try: `set crossing ladder`, `set control signals` (and a `trafficSignal` copied to /geo/city/signals).
+
+s Cam0
+position 3.4 20 18.5
+camera lookat -7.5 21 -7
+fovy 62
+znear 0.5
+zfar 120000
+
+add /geo/city city
+set kind grid
+set build lots
+set cars 0.85
+set near 260
+set far 600
+add geo
+name city
+roughness 0.9
+connect /geo/city/geometry /obj/city/geometry
+include san-francisco/neighbourhood.c3d

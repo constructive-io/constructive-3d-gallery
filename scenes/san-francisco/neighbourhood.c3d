@@ -1,0 +1,122 @@
+# A neighbourhood on the lots a city gives: a row of houses, street trees, lamps, a car chosen to fit each space,
+# and what stands at each junction. Include it after a city named /geo/city that is told `set build lots`.
+
+# The houses: a row of the scene's own on the lots the city gives.
+add /geo/row buildingRow
+set realism fine
+connect /geo/city/lots /geo/row/points
+add geo
+name houses
+roughness 0.9
+connect /geo/row/geometry /obj/houses/geometry
+add geo
+name yards
+roughness 0.95
+connect /geo/row/ground /obj/yards/geometry
+add geo
+name glass
+roughness 0.08
+metalness 0.35
+connect /geo/row/glass /obj/glass/geometry
+
+add /geo/trees stand
+set realism fine
+set kind oak
+set sorts 4
+set seed 3
+set props {"height": 7.5, "spread": 5.5, "thickness": 0.14, "bend": 0.02, "rootReach": 3}
+connect /geo/city/trees /geo/trees/points
+add geo
+name trees
+connect /geo/trees/geometry /obj/trees/geometry
+
+add /geo/lamp streetLamp
+set realism fine
+set kind crook
+add /geo/lamps copy
+set orient horizontal
+set instances on
+connect /geo/city/lamps /geo/lamps/points
+connect /geo/lamp/geometry /geo/lamps/geometry
+add geo
+name lamps
+connect /geo/lamps/geometry /obj/lamps/geometry
+
+# A car in each space, chosen to fit it: a space carries its length, and a kind is drawn from those no longer.
+add /geo/spaces attributeRandom
+set seed 5
+set attributes [{"name": "kind", "type": "choice", "choices": ["microcar", "compact", "hatchback", "roadster", "classic", "coupe", "sedan", "suv", "wagon", "crossover", "van", "minivan", "pickup", "taxi"], "sizes": [3.2, 4.4, 4.7, 4.55, 4.85, 5.0, 5.25, 5.3, 5.3, 5.2, 5.5, 5.55, 5.95, 5.25], "weights": [1, 4, 5, 1, 1, 2, 6, 4, 2, 3, 1, 2, 2, 1], "within": "length"}, {"name": "color", "type": "choice", "choices": ["#8e2f2a", "#2f4a6e", "#d9d6cf", "#2c2d30", "#8d9296", "#3f5f4a", "#b9a57a", "#e4e2dc", "#5a5f66"]}]
+connect /geo/city/parking /geo/spaces/points
+add /geo/cars copy
+set instances on
+set type car
+set props {"realism": "fine"}
+set bind {"kind": "kind", "color": "color"}
+connect /geo/spaces/points /geo/cars/points
+add geo
+name cars
+connect /geo/cars/geometry /obj/cars/geometry
+
+# What stands at each junction: stop signs, the streets' names, a hydrant, drains in the gutters and a cover.
+add /geo/stops copy
+set instances on
+set orient horizontal
+set type streetSign
+set props {"kind": "stop"}
+connect /geo/city/signs /geo/stops/points
+add geo
+name stops
+connect /geo/stops/geometry /obj/stops/geometry
+add /geo/names copy
+set instances on
+set orient horizontal
+set type streetSign
+set props {"kind": "name"}
+set bind {"text": "text", "cross": "cross"}
+connect /geo/city/names /geo/names/points
+add geo
+name names
+connect /geo/names/geometry /obj/names/geometry
+add /geo/hydrant hydrant
+add /geo/hydrants copy
+set instances on
+set orient horizontal
+connect /geo/city/hydrants /geo/hydrants/points
+connect /geo/hydrant/geometry /geo/hydrants/geometry
+add geo
+name hydrants
+connect /geo/hydrants/geometry /obj/hydrants/geometry
+add /geo/drain utilityCover
+set kind drain
+add /geo/drains copy
+set instances on
+connect /geo/city/drains /geo/drains/points
+connect /geo/drain/geometry /geo/drains/geometry
+add geo
+name drains
+connect /geo/drains/geometry /obj/drains/geometry
+add /geo/cover utilityCover
+set kind manhole
+add /geo/covers copy
+set instances on
+connect /geo/city/covers /geo/covers/points
+connect /geo/cover/geometry /geo/covers/geometry
+add geo
+name covers
+connect /geo/covers/geometry /obj/covers/geometry
+
+# A tree in some back yards: a kind for each, of the height its place gives, a few of each made.
+add /geo/yards attributeRandom
+set seed 11
+set attributes [{"name": "kind", "type": "choice", "choices": ["tree", "blossom", "citrus", "conifer", "palm"], "weights": [5, 3, 3, 2, 1]}, {"name": "sort", "type": "integer", "min": 1, "max": 3}, {"name": "tall", "type": "choice", "choices": [4, 5.5, 7]}]
+connect /geo/city/gardenTrees /geo/yards/points
+add /geo/gardenTrees copy
+set instances on
+set type plant
+set orient none
+set props {"spread": 3.4, "realism": "fine"}
+set bind {"kind": "kind", "seed": "sort", "height": "tall"}
+connect /geo/yards/points /geo/gardenTrees/points
+add geo
+name gardenTrees
+connect /geo/gardenTrees/geometry /obj/gardenTrees/geometry

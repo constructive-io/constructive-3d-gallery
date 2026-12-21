@@ -1,0 +1,38 @@
+use @constructive-3d/buildings
+use @constructive-3d/cities
+use @constructive-3d/patterns
+use @constructive-3d/plants
+use @constructive-3d/streets
+use @constructive-3d/vehicles
+
+world origin 37.7749 -122.4194 10
+world timezone America/Los_Angeles
+world datetime 2026-06-18T10:30:00-07:00
+include skies/clear.c3d
+world haze density 0.0004
+world haze height 500
+view transform standard
+view look film
+display none
+
+# A block of the grid from its sidewalk: every car stands in curb that is free of driveways, hydrants and junctions, and fits its space.
+# Try: `set cars 0.4` for a quieter street; other `choices` and `sizes` for the cars in san-francisco/neighbourhood.c3d.
+
+s Cam0
+position -6.9 11.2 74
+camera lookat 3 14.6 20
+fovy 58
+znear 0.5
+zfar 120000
+
+add /geo/city city
+set kind grid
+set build lots
+set cars 0.85
+set near 260
+set far 600
+add geo
+name city
+roughness 0.9
+connect /geo/city/geometry /obj/city/geometry
+include san-francisco/neighbourhood.c3d
