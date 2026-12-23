@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Writes README.md from what is in this repository: every picture, linked to the scene that made it.
-import { existsSync, readdirSync, writeFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -84,11 +84,10 @@ page += `## How this repository is kept
 - \`scenes/\` is for larger examples: a scene, and its picture beside it under the same name.
 - \`./index.ts\` regenerates this page with Node.js 22.18 or newer.
 
-## Credits
-
-This gallery grew out of [Vim3D](https://github.com/vim3d/vim3d). Thanks to its contributors for laying the groundwork.
-
-Licensed under [BSD-3-Clause](LICENSE).
 `;
-writeFileSync(join(here, 'README.md'), page);
+const readme = join(here, 'README.md');
+const existing = readFileSync(readme, 'utf8');
+const footer = existing.indexOf('\n## Credits\n');
+if (footer === -1) throw new Error('README.md is missing its Credits section');
+writeFileSync(readme, page + existing.slice(footer + 1));
 console.log('README.md');
